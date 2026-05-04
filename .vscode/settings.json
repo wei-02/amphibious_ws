@@ -1,0 +1,14 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/pc/amphibious_ws/devel/lib/python3/dist-packages",
+        "/home/pc/ws_livox/devel/lib/python3/dist-packages",
+        "/home/pc/Fast-Drone-250/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/pc/amphibious_ws/devel/lib/python3/dist-packages",
+        "/home/pc/ws_livox/devel/lib/python3/dist-packages",
+        "/home/pc/Fast-Drone-250/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ]
+}

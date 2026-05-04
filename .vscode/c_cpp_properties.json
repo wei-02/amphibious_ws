@@ -1,0 +1,40 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/pc/amphibious_ws/devel/include/**",
+        "/home/pc/ws_livox/devel/include/**",
+        "/home/pc/Fast-Drone-250/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/pc/amphibious_ws/src/active_planner/bspline_opt/include/**",
+        "/home/pc/Fast-Drone-250/src/realflight_modules/VINS-Fusion/camera_models/include/**",
+        "/home/pc/amphibious_ws/src/utils/DecompROS/decomp_ros_utils/include/**",
+        "/home/pc/Fast-Drone-250/src/planner/drone_detect/include/**",
+        "/home/pc/amphibious_ws/src/active_planner/plan_manage/include/**",
+        "/home/pc/amphibious_ws/src/realflight_modules/mid360_fastlio/src/FAST_LIO/include/**",
+        "/home/pc/amphibious_ws/src/uav_simulator/mockamap/include/**",
+        "/home/pc/amphibious_ws/src/active_planner/mpc_controller/include/**",
+        "/home/pc/amphibious_ws/src/active_planner/path_searching/include/**",
+        "/home/pc/amphibious_ws/src/active_planner/plan_env/include/**",
+        "/home/pc/amphibious_ws/src/utils/pose_utils/include/**",
+        "/home/pc/amphibious_ws/src/utils/quadrotor_msgs/include/**",
+        "/home/pc/amphibious_ws/src/realflight_modules/realsense-ros/realsense2_camera/include/**",
+        "/home/pc/amphibious_ws/src/uav_simulator/so3_control/include/**",
+        "/home/pc/amphibious_ws/src/uav_simulator/so3_quadrotor_simulator/include/**",
+        "/home/pc/amphibious_ws/src/active_planner/traj_utils/include/**",
+        "/home/pc/amphibious_ws/src/utils/uav_utils/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
