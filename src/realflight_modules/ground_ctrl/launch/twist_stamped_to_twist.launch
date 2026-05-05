@@ -1,0 +1,9 @@
+<launch>
+  <arg name="input_topic" default="/cmd_vel_stamped"/>
+  <arg name="output_topic" default="/vel_cmd"/>
+
+  <node pkg="ground_ctrl" type="twist_stamped_to_twist_node" name="twist_stamped_to_twist" output="screen">
+    <param name="input_topic" value="$(arg input_topic)"/>
+    <param name="output_topic" value="$(arg output_topic)"/>
+  </node>
+</launch>

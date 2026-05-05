@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ground_ctrl</name>
+  <version>0.0.1</version>
+  <description>Ground robot velocity bridge for EGO-Planner commands over TTL serial.</description>
+
+  <maintainer email="user@example.com">vehicle_ws</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>boost</depend>
+  <depend>roscpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>mavros_msgs</depend>
+  <depend>std_msgs</depend>
+</package>

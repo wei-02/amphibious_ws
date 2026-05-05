@@ -1,0 +1,48 @@
+<launch>
+  <arg name="input_topic" default="/vel_cmd"/>
+  <arg name="emergency_stop_topic" default="/emergency_stop"/>
+  <arg name="rc_topic" default="/mavros/rc/in"/>
+  <arg name="port" default="/dev/dji_a_board"/>
+  <arg name="baud_rate" default="115200"/>
+  <arg name="protocol" default="dji_a_board"/>
+  <arg name="parity" default="none"/>
+  <arg name="serial_enabled" default="true"/>
+  <arg name="require_serial" default="true"/>
+  <arg name="rc_enabled" default="true"/>
+  <arg name="rc_link_required" default="false"/>
+  <arg name="rc_kill_channel" default="7"/>
+  <arg name="rc_kill_pwm_threshold" default="1750"/>
+  <arg name="rc_kill_active_high" default="true"/>
+  <arg name="rc_timeout" default="0.5"/>
+
+  <arg name="max_linear_x" default="0.5"/>
+  <arg name="max_angular_z" default="1.5"/>
+  <arg name="min_linear_x" default="0.0"/>
+  <arg name="min_angular_z" default="0.7"/>
+  <arg name="cmd_timeout" default="0.3"/>
+  <arg name="control_rate" default="50.0"/>
+
+  <node pkg="ground_ctrl" type="ground_ctrl_node" name="ground_ctrl" output="screen">
+    <param name="input_topic" value="$(arg input_topic)"/>
+    <param name="emergency_stop_topic" value="$(arg emergency_stop_topic)"/>
+    <param name="rc_topic" value="$(arg rc_topic)"/>
+    <param name="port" value="$(arg port)"/>
+    <param name="baud_rate" value="$(arg baud_rate)" type="int"/>
+    <param name="protocol" value="$(arg protocol)"/>
+    <param name="parity" value="$(arg parity)"/>
+    <param name="serial_enabled" value="$(arg serial_enabled)" type="bool"/>
+    <param name="require_serial" value="$(arg require_serial)" type="bool"/>
+    <param name="rc_enabled" value="$(arg rc_enabled)" type="bool"/>
+    <param name="rc_link_required" value="$(arg rc_link_required)" type="bool"/>
+    <param name="rc_kill_channel" value="$(arg rc_kill_channel)" type="int"/>
+    <param name="rc_kill_pwm_threshold" value="$(arg rc_kill_pwm_threshold)" type="int"/>
+    <param name="rc_kill_active_high" value="$(arg rc_kill_active_high)" type="bool"/>
+    <param name="rc_timeout" value="$(arg rc_timeout)" type="double"/>
+    <param name="max_linear_x" value="$(arg max_linear_x)" type="double"/>
+    <param name="max_angular_z" value="$(arg max_angular_z)" type="double"/>
+    <param name="min_linear_x" value="$(arg min_linear_x)" type="double"/>
+    <param name="min_angular_z" value="$(arg min_angular_z)" type="double"/>
+    <param name="cmd_timeout" value="$(arg cmd_timeout)" type="double"/>
+    <param name="control_rate" value="$(arg control_rate)" type="double"/>
+  </node>
+</launch>
