@@ -2,6 +2,20 @@
 
 # 两栖无人机
 
+## XTDrone 仅飞行模型（第一版）
+
+- 完整模型：`src/urdf/amphibious_flight.sdf`，采用本项目机体、质量与惯量，包含四旋翼和 PX4 仿真插件。
+- 先固定车轮与变形关节，只验证模型替换和飞行；未接入陆空切换、D435i/MID360 或规划器。
+- 安装和运行说明：[XTDrone 模型说明](src/xtdrone/README.zh-CN.md)。只通过离线检查，尚未执行实际 SITL 起飞。
+
+```bash
+python3 src/scripts/check_xtdrone_model.py
+python3 src/scripts/install_xtdrone_model.py --px4-root "$HOME/PX4_Firmware"
+```
+
+在原来已成功运行的 XTDrone launch 中保持 `vehicle=iris`，只改 `sdf=amphibious_flight`。
+不覆盖原 Iris；不要使用本仓库历史 `build`/`devel` 目录作为当前机器的编译结果。
+
 ProjectName and Description
 
 <!-- PROJECT SHIELDS -->
