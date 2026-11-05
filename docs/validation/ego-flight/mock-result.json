@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "scope": "actual EGO + executor against synthetic ideal-motion FCU and sensors, NOT PX4/Gazebo flight",
+  "isolation": "ephemeral port, verified master process ancestry, UUID mock FCU namespace",
+  "checks": [
+    "no startup control or parameter changes",
+    "publisher conflict rejection",
+    "explicit simulation preparation",
+    "explicit OFFBOARD and arm",
+    "vertical takeoff",
+    "actual EGO B-spline following",
+    "90-degree frame alignment",
+    "target arrival",
+    "hold/resume gate",
+    "stale LIO fault",
+    "explicit landing",
+    "pilot override releases control without reclaim"
+  ],
+  "bspline_messages": 15,
+  "setpoint_messages": 1368,
+  "service_calls": [
+    [
+      "mode",
+      "OFFBOARD"
+    ],
+    [
+      "arm",
+      true
+    ],
+    [
+      "mode",
+      "AUTO.LAND"
+    ],
+    [
+      "mode",
+      "OFFBOARD"
+    ],
+    [
+      "arm",
+      true
+    ]
+  ]
+}

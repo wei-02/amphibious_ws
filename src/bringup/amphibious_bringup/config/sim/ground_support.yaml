@@ -1,0 +1,8 @@
+ground_support:
+  resolution: 0.2
+  size: 16.0
+  ttl: 5.0
+  height_tolerance: 0.06
+  drop_threshold: 0.12
+  roughness: 0.08
+  minimum_points: 2

@@ -1,0 +1,8 @@
+frame: camera_init
+segments:
+  - type: ground
+    target: [0.25, 0.0]
+    timeout: 120
+  - type: ground
+    target: [0.4, 0.0]
+    timeout: 120

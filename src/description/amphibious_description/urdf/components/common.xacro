@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="amphibious_mesh_link"
+               params="name mesh mass com ixx ixy ixz iyy iyz izz color:='0.792 0.820 0.933 1'">
+    <link name="${name}">
+      <inertial>
+        <origin xyz="${com}" rpy="0 0 0"/>
+        <mass value="${mass}"/>
+        <inertia ixx="${ixx}" ixy="${ixy}" ixz="${ixz}"
+                 iyy="${iyy}" iyz="${iyz}" izz="${izz}"/>
+      </inertial>
+      <visual>
+        <geometry><mesh filename="package://amphibious_description/meshes/${mesh}"/></geometry>
+        <material name="${name}_material"><color rgba="${color}"/></material>
+      </visual>
+      <collision>
+        <geometry><mesh filename="package://amphibious_description/meshes/${mesh}"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+  <xacro:macro name="amphibious_fixed_sensor_joint" params="name parent child xyz rpy">
+    <joint name="${name}" type="fixed">
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+      <parent link="${parent}"/><child link="${child}"/>
+    </joint>
+  </xacro:macro>
+</robot>

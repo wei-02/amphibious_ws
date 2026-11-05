@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <arg name="mission_watchdog" default="false"/>
+    <arg name="flight" default="true"/>
+    <arg name="planning" default="false"/>
+    <arg name="gui" default="true"/>
+    <arg name="rviz" default="false"/>
+    <arg name="world" default="$(find amphibious_description)/worlds/ego_swarm.world"/>
+    <arg name="landing_speed" default="0.5"/>
+    <arg name="takeoff_height" default="1.0"/>
+    <arg name="takeoff_speed" default="0.5"/>
+    <arg name="mavros" default="/iris_0/mavros"/>
+
+    <include file="$(find amphibious_bringup)/launch/simulation.launch">
+        <arg name="ground_drive" value="true"/>
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="world" value="$(arg world)"/>
+    </include>
+
+    <node name="ground_control" pkg="amphibious_control" type="ground_control.py" output="screen" required="true">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/common/ground_control.yaml"/>
+        <param name="mavros" value="$(arg mavros)"/>
+    </node>
+    <node name="mode_manager" pkg="amphibious_control" type="mode_manager.py" output="screen" required="true">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/common/modes.yaml"/>
+        <param name="flight_available" value="$(arg flight)"/>
+        <param name="mavros" value="$(arg mavros)"/>
+    </node>
+
+    <group if="$(arg flight)">
+        <include file="$(find amphibious_bringup)/launch/fastlio_sim.launch">
+            <arg name="rviz" value="false"/>
+        </include>
+        <include file="$(find amphibious_bringup)/launch/ego_flight_sim.launch">
+            <arg name="mission_watchdog" value="$(arg mission_watchdog)"/>
+            <arg name="settle_before_land" value="true"/>
+            <arg name="landing_speed" value="$(arg landing_speed)"/>
+            <arg name="planning" value="$(arg planning)"/>
+            <arg name="require_mode_authorization" value="true"/>
+            <arg name="rviz" value="$(arg rviz)"/>
+            <arg name="mavros" value="$(arg mavros)"/>
+            <arg name="takeoff_height" value="$(arg takeoff_height)"/>
+            <arg name="takeoff_speed" value="$(arg takeoff_speed)"/>
+        </include>
+    </group>
+</launch>

@@ -1,211 +1,115 @@
+# Amphibious NX Workspace
 
+统一工作空间：`/home/uav1/amphibious_ws`。运行环境为 ROS Noetic、Gazebo 11、PX4 SITL 和 MAVROS。
 
-# 两栖无人机
+当前主线是 TABV 单实例混合规划与自动执行：机器人默认地面行驶，规划轨迹需要越障时自动请求起飞，跟踪空中段，随后自动降落并继续地面段。当前仿真使用 Gazebo 真值定位桥，不代表 FAST-LIO 实机闭环已经完成。
 
-## XTDrone 仅飞行模型（第一版）
-
-- 完整模型：`src/urdf/amphibious_flight.sdf`，采用本项目机体、质量与惯量，包含四旋翼和 PX4 仿真插件。
-- 先固定车轮与变形关节，只验证模型替换和飞行；未接入陆空切换、D435i/MID360 或规划器。
-- 安装和运行说明：[XTDrone 模型说明](src/xtdrone/README.zh-CN.md)。只通过离线检查，尚未执行实际 SITL 起飞。
-
-```bash
-python3 src/scripts/check_xtdrone_model.py
-python3 src/scripts/install_xtdrone_model.py --px4-root "$HOME/PX4_Firmware"
-```
-
-在原来已成功运行的 XTDrone launch 中保持 `vehicle=iris`，只改 `sdf=amphibious_flight`。
-不覆盖原 Iris；不要使用本仓库历史 `build`/`devel` 目录作为当前机器的编译结果。
-
-ProjectName and Description
-
-<!-- PROJECT SHIELDS -->
-
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-<!-- PROJECT LOGO -->
-<br />
-
-<p align="center">
-  <a href="https://github.com/shaojintian/Best_README_template/">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
-  </a>
-
-  <h3 align="center">"完美的"README模板</h3>
-  <p align="center">
-    一个"完美的"README模板去快速开始你的项目！
-    <br />
-    <a href="https://github.com/shaojintian/Best_README_template"><strong>探索本项目的文档 »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/shaojintian/Best_README_template">查看Demo</a>
-    ·
-    <a href="https://github.com/shaojintian/Best_README_template/issues">报告Bug</a>
-    ·
-    <a href="https://github.com/shaojintian/Best_README_template/issues">提出新特性</a>
-  </p>
-
-</p>
-
-
- 本篇README.md面向开发者
- 
 ## 目录
 
-- [上手指南](#上手指南)
-  - [开发前的配置要求](#开发前的配置要求)
-  - [安装步骤](#安装步骤)
-- [文件目录说明](#文件目录说明)
-- [开发的架构](#开发的架构)
-- [部署](#部署)
-- [使用到的框架](#使用到的框架)
-- [贡献者](#贡献者)
-  - [如何参与开源项目](#如何参与开源项目)
-- [版本控制](#版本控制)
-- [作者](#作者)
-- [鸣谢](#鸣谢)
-
-### 上手指南
-
-请将所有链接中的“shaojintian/Best_README_template”改为“your_github_name/your_repository”
-
-
-
-###### 开发前的配置要求
-
-1. xxxxx x.x.x
-2. xxxxx x.x.x
-
-###### **安装步骤**
-
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
-
-```sh
-git clone https://github.com/shaojintian/Best_README_template.git
+```text
+amphibious_ws/
+├── src/
+│   ├── bringup/        统一启动文件、参数、RViz 配置
+│   ├── control/        地面控制、飞行控制、模式管理和混合执行器
+│   ├── description/    模块化 Xacro、网格、场景和 PX4 兼容 SDF
+│   ├── drivers/        MID360 和 D435i ROS 驱动
+│   ├── interfaces/     公共 ROS 消息
+│   ├── localization/   FAST-LIO 与 VINS-Fusion
+│   ├── planning/       TABV、EGO-Planner 与规划适配层
+│   └── simulation/     Gazebo ROS 与 Livox 仿真插件
+├── vendor/PX4_Firmware NX 上已验证的 PX4 SITL runtime 和必要支持模型
+├── tools/              环境、编译和验收脚本
+├── docs/               使用说明、修改记录和验证结果
+├── release/            机械结构生产文件
+├── misc/               实物照片和设计参考图
+├── build/              catkin 构建产物，可重新生成
+├── devel/              catkin 开发空间，可重新生成
+└── logs/               运行日志，可随时清空
 ```
 
-### 文件目录说明
-eg:
+详细职责和关键文件见 `docs/WORKSPACE_STRUCTURE.zh-CN.md`。
 
-```
-filetree 
-├── ARCHITECTURE.md
-├── LICENSE.txt
-├── README.md
-├── /account/
-├── /bbs/
-├── /docs/
-│  ├── /rules/
-│  │  ├── backend.txt
-│  │  └── frontend.txt
-├── manage.py
-├── /oa/
-├── /static/
-├── /templates/
-├── useless.md
-└── /util/
+模型资源统一由 `src/description/amphibious_description` 管理。主模型是
+`urdf/amphibious.urdf.xacro`，底盘、地面机构、MID360 和 D435i 分文件维护；
+已经验证的 `models/amphibious_px4/amphibious_px4.sdf` 仅作为 PX4 SITL 兼容入口保留。
+仓库中的 `vendor/PX4_Firmware` 只提交当前 NX 可运行的 SITL runtime 与 SDF 引用的
+四个支持模型，不复制整套 PX4/NuttX 源码。
 
+## 编译和环境
+
+```bash
+cd /home/uav1/amphibious_ws
+bash tools/build.sh
+source tools/env.sh
 ```
 
+`tools/env.sh` 会先加载 `/opt/ros/noetic`，再加载本工作空间，并设置 PX4/Gazebo 模型和插件路径。不要同时 source 旧的 `catkin_ws`、`REAL_DRONE_400` 或 XTDrone 工作空间。
 
+## 主线仿真
 
+```bash
+source /home/uav1/amphibious_ws/tools/env.sh
+roslaunch amphibious_bringup tabv_hybrid_execute_sim.launch known_flat_ground:=true
+```
 
+在 RViz 使用 `2D Nav Goal` 发布目标。执行器收到一条完整、通过校验的混合轨迹后，会按以下状态自动执行：
 
-### 开发的架构 
+```text
+WAIT_PLAN -> GROUND -> REQUEST_TAKEOFF -> AIR -> REQUEST_LAND -> GROUND -> COMPLETE
+```
 
-请阅读[ARCHITECTURE.md](https://github.com/shaojintian/Best_README_template/blob/master/ARCHITECTURE.md) 查阅为该项目的架构。
+常用检查命令：
 
-### 部署
+```bash
+rostopic echo /tabv_hybrid/execution_status
+rostopic echo /tabv_hybrid/status
+rostopic echo /hybrid/status
+rostopic echo /flight/status
+rosservice call /tabv_hybrid/cancel "{}"
+```
 
-#### 对于无人车部分
+SSH 无界面验证：
 
-1. 启动gazebo
+```bash
+roslaunch amphibious_bringup tabv_hybrid_execute_sim.launch \
+  known_flat_ground:=true gui:=false rviz:=false
+```
 
-    cd ~/amphibious_description
+不要同时启动键盘控制、固定五段任务或其他 setpoint 发布器。更换 world 后，`known_flat_ground:=true` 只能用于已经核对过平面范围的场景。
 
-    source devel/setup.bash
+## 其他入口
 
-    roslaunch amphibious_decription amphibious.launch
+基础仿真和键盘飞行：
 
-2. 打开无人车遥控
+```bash
+roslaunch amphibious_bringup simulation.launch
+rosrun amphibious_control multirotor_communication.py iris 0
+rosrun amphibious_control multirotor_keyboard_control.py iris 1 vel
+```
 
-再启动一个终端
+FAST-LIO 单独查看定位和点云地图：
 
-    cd ~/amphibious_description
+```bash
+roslaunch amphibious_bringup simulation.launch
+roslaunch amphibious_bringup fastlio_sim.launch
+```
 
-    source devel/setup.bash
+实物驱动入口默认全部关闭：
 
-    rosrun amphibious_description teleop.py
+```bash
+roslaunch amphibious_bringup hardware.launch
+```
 
-### 使用到的框架
+启用实物前必须核对 `config/hardware/MID360_config.json`、飞控串口、传感器外参、时间同步和 PX4 外部定位参数。
 
-- [xxxxxxx](https://getbootstrap.com)
-- [xxxxxxx](https://jquery.com)
-- [xxxxxxx](https://laravel.com)
+## 当前边界
 
-### 贡献者
+- TABV 混合规划、地面控制、自动起飞、空中跟踪、自动降落和地面续行已在 `hybrid_arena.world` 跑通。
+- 短时点云/地图波动已做路径保留和输入去抖，但偶发 `NO_PATH` 仍需继续定位根因。
+- 当前混合闭环使用 Gazebo 真值定位桥；FAST-LIO 已能独立运行，但尚未替换主线执行定位。
+- D435i、MID360 模型和 ROS 话题已经接入仿真；VINS 不是当前主线定位。
+- 通过 SSH 无界面启动时，D435i 的 Gazebo 相机插件需要可用的图形上下文；NX 桌面已登录时先执行 `export DISPLAY=:0`。
+- 当前 PX4 兼容 SDF 在 `Ctrl-C` 停止时，`gzserver` 会在插件卸载阶段报告一次段错误；运行期间稳定且退出后无残留进程，卸载问题仍需单独定位。
+- 实物底盘串口/CAN 输出、真实起降安全确认和结构变形尚未完成。
 
-请阅读**CONTRIBUTING.md** 查阅为该项目做出贡献的开发者。
-
-#### 如何参与开源项目
-
-贡献使开源社区成为一个学习、激励和创造的绝佳场所。你所作的任何贡献都是**非常感谢**的。
-
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-
-
-### 版本控制
-
-该项目使用Git进行版本管理。您可以在repository参看当前可用版本。
-
-### 作者
-
-xxx@xxxx
-
-知乎:xxxx  &ensp; qq:xxxxxx    
-
- *您也可以在贡献者名单中参看所有参与该项目的开发者。*
-
-### 版权说明
-
-该项目签署了MIT 授权许可，详情请参阅 [LICENSE.txt](https://github.com/shaojintian/Best_README_template/blob/master/LICENSE.txt)
-
-### 鸣谢
-
-
-- [GitHub Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet)
-- [Img Shields](https://shields.io)
-- [Choose an Open Source License](https://choosealicense.com)
-- [GitHub Pages](https://pages.github.com)
-- [Animate.css](https://daneden.github.io/animate.css)
-- [xxxxxxxxxxxxxx](https://connoratherton.com/loaders)
-
-<!-- links -->
-[your-project-path]:shaojintian/Best_README_template
-[contributors-shield]: https://img.shields.io/github/contributors/shaojintian/Best_README_template.svg?style=flat-square
-[contributors-url]: https://github.com/shaojintian/Best_README_template/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/shaojintian/Best_README_template.svg?style=flat-square
-[forks-url]: https://github.com/shaojintian/Best_README_template/network/members
-[stars-shield]: https://img.shields.io/github/stars/shaojintian/Best_README_template.svg?style=flat-square
-[stars-url]: https://github.com/shaojintian/Best_README_template/stargazers
-[issues-shield]: https://img.shields.io/github/issues/shaojintian/Best_README_template.svg?style=flat-square
-[issues-url]: https://img.shields.io/github/issues/shaojintian/Best_README_template.svg
-[license-shield]: https://img.shields.io/github/license/shaojintian/Best_README_template.svg?style=flat-square
-[license-url]: https://github.com/shaojintian/Best_README_template/blob/master/LICENSE.txt
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=flat-square&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/shaojintian
-
-
-
-
+验证记录见 `docs/validation/`。`logs/`、`build/`、`devel/` 和 Python 缓存都是生成内容，不属于源码。

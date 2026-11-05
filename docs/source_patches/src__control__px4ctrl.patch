@@ -1,0 +1,13 @@
+diff --git a/src/realflight_modules/px4ctrl/launch/run_ctrl.launch b/src/realflight_modules/px4ctrl/launch/run_ctrl.launch
+index 43f7f67..49c78c9 100644
+--- a/src/realflight_modules/px4ctrl/launch/run_ctrl.launch
++++ b/src/realflight_modules/px4ctrl/launch/run_ctrl.launch
+@@ -4,7 +4,7 @@
+         	<!-- <remap from="~odom" to="/vicon_imu_ekf_odom" /> -->
+ 			
+ 			<!-- <remap from="~odom" to="/vins_fusion/imu_propagate" /> -->
+-      <remap from="~odom" to="/Odom_high_freq" />
++      <remap from="~odom" to="/Odometry" />
+ 
+ 		<remap from="~cmd" to="/position_cmd" />
+ 

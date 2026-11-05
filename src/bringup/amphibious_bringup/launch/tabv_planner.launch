@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <arg name="topic_prefix" default="/tabv"/>
+    <arg name="publish_tf" default="true"/>
+    <arg name="source_frame" default="camera_init"/>
+    <arg name="odometry_topic" default="/Odometry"/>
+    <arg name="cloud_topic" default="/cloud_registered"/>
+    <arg name="air_execution" default="false"/>
+    <arg name="ground_execution" default="false"/>
+    <arg name="hybrid_shadow" default="false"/>
+    <arg name="ground_reference" default="optimized"/>
+    <arg name="known_flat_ground" default="false"/>
+    <arg name="flat_prior_world" default=""/>
+    <arg name="rviz_goal_height" default="0.0"/>
+    <arg name="minimum_motion_height" default="-0.06"/>
+    <arg name="trajectory_minimum_height" default="$(arg minimum_motion_height)"/>
+    <arg name="ground_height_reference" default="false"/>
+    <arg name="rviz" default="true"/>
+    <arg name="require_ground_support" default="true"/>
+    <arg name="ground_support_radius" default="0.3"/>
+    <arg name="input_timeout" default="1.5"/>
+    <arg name="input_clear_delay" default="1.0"/>
+    <node name="tabv_planner" pkg="tabv_plan_manage" type="fast_planner_node" output="screen" required="true">
+        <remap from="/tabv/air_bspline" to="$(arg topic_prefix)/air_bspline"/>
+        <remap from="/tabv/bspline" to="$(arg topic_prefix)/bspline"/>
+        <remap from="/tabv/cloud" to="$(arg topic_prefix)/cloud"/>
+        <remap from="/tabv/debug_trajectory" to="$(arg topic_prefix)/debug_trajectory"/>
+        <remap from="/tabv/diagnostics" to="$(arg topic_prefix)/diagnostics"/>
+        <remap from="/tabv/flight_trajectory" to="$(arg topic_prefix)/flight_trajectory"/>
+        <remap from="/tabv/goal_command" to="$(arg topic_prefix)/goal_command"/>
+        <remap from="/tabv/ground_elevation" to="$(arg topic_prefix)/ground_elevation"/>
+        <remap from="/tabv/ground_support" to="$(arg topic_prefix)/ground_support"/>
+        <remap from="/tabv/ground_trajectory" to="$(arg topic_prefix)/ground_trajectory"/>
+        <remap from="/tabv/input_ready" to="$(arg topic_prefix)/input_ready"/>
+        <remap from="/tabv/modes" to="$(arg topic_prefix)/modes"/>
+        <remap from="/tabv/odom" to="$(arg topic_prefix)/odom"/>
+        <remap from="/tabv/planner_status" to="$(arg topic_prefix)/planner_status"/>
+        <remap from="/tabv/requested_goal" to="$(arg topic_prefix)/requested_goal"/>
+        <remap from="/tabv/rviz_goal" to="$(arg topic_prefix)/rviz_goal"/>
+        <remap from="/tabv/search_path" to="$(arg topic_prefix)/search_path"/>
+        <remap from="/tabv/status" to="$(arg topic_prefix)/status"/>
+        <remap from="/tabv/trajectory" to="$(arg topic_prefix)/trajectory"/>
+        <remap from="/tabv/waypoints" to="$(arg topic_prefix)/waypoints"/>
+        <rosparam command="load" file="$(find amphibious_bringup)/config/sim/tabv.yaml"/>
+        <param if="$(arg air_execution)" name="search/flying_cost" value="0.0"/>
+        <param if="$(arg air_execution)" name="search/flying_cost_base" value="0.0"/>
+        <param if="$(arg air_execution)" name="optimization/lambda1" value="1.0"/>
+        <param if="$(arg air_execution)" name="optimization/lambda2" value="40.0"/>
+        <param if="$(arg air_execution)" name="optimization/dist0" value="0.5"/>
+        <param name="search/ground_only" value="$(arg ground_execution)"/>
+        <param name="sdf_map/ground_only" value="$(arg ground_execution)"/>
+        <param if="$(arg ground_execution)" name="manager/max_vel" value="0.25"/>
+        <param if="$(arg ground_execution)" name="manager/minimum_goal_distance" value="0.08"/>
+        <param if="$(arg ground_execution)" name="search/max_vel" value="0.5"/>
+        <param if="$(arg ground_execution)" name="optimization/max_vel" value="0.25"/>
+        <param if="$(arg ground_execution)" name="manager/control_points_distance" value="0.1"/>
+        <param if="$(arg ground_execution)" name="optimization/lambda1" value="1.0"/>
+        <param if="$(arg ground_execution)" name="optimization/lambda2" value="40.0"/>
+        <param if="$(arg ground_execution)" name="optimization/lambda3" value="0.01"/>
+        <param if="$(arg ground_execution)" name="optimization/lambda5" value="20.0"/>
+        <param name="optimization/enforce_height_bounds" value="$(arg air_execution)"/>
+        <param name="optimization/min_height" value="$(arg trajectory_minimum_height)"/>
+        <param name="sdf_map/minimum_motion_height" value="$(arg minimum_motion_height)"/>
+        <param name="sdf_map/require_ground_support" value="$(arg require_ground_support)"/>
+        <param name="sdf_map/support_radius" value="$(arg ground_support_radius)"/>
+        <remap from="/odom_world" to="$(arg topic_prefix)/odom"/>
+        <remap from="/sdf_map/odom" to="$(arg topic_prefix)/odom"/>
+        <remap from="/sdf_map/cloud" to="$(arg topic_prefix)/cloud"/>
+        <remap from="/sdf_map/depth" to="$(arg topic_prefix)/unused_depth"/>
+        <remap from="/sdf_map/pose" to="$(arg topic_prefix)/unused_pose"/>
+        <remap from="/waypoint_generator/waypoints" to="$(arg topic_prefix)/waypoints"/>
+        <remap from="/planning/tabv_bspline" to="$(arg topic_prefix)/bspline"/>
+        <remap from="/planning/replan" to="$(arg topic_prefix)/replan"/>
+        <remap from="/planning/new" to="$(arg topic_prefix)/new"/>
+        <remap from="/planning/polynomial" to="$(arg topic_prefix)/unused_polynomial"/>
+        <remap from="/sdf_map/occupancy" to="$(arg topic_prefix)/map/occupancy"/>
+        <remap from="/sdf_map/occupancy_inflate" to="$(arg topic_prefix)/map/occupancy_inflate"/>
+        <remap from="/sdf_map/esdf" to="$(arg topic_prefix)/map/esdf"/>
+        <remap from="/sdf_map/update_range" to="$(arg topic_prefix)/map/update_range"/>
+        <remap from="/sdf_map/unknown" to="$(arg topic_prefix)/map/unknown"/>
+        <remap from="/sdf_map/depth_cloud" to="$(arg topic_prefix)/map/depth_cloud"/>
+        <remap from="/sdf_map/ground_cloud" to="$(arg topic_prefix)/map/ground_cloud"/>
+        <remap from="/sdf_map/obstacle_cloud" to="$(arg topic_prefix)/map/obstacle_cloud"/>
+        <remap from="/planning_vis/trajectory" to="$(arg topic_prefix)/upstream_vis/trajectory"/>
+        <remap from="/planning_vis/prediction" to="$(arg topic_prefix)/upstream_vis/prediction"/>
+        <remap from="/planning_vis/visib_constraint" to="$(arg topic_prefix)/upstream_vis/visib_constraint"/>
+        <remap from="/planning_vis/frontier" to="$(arg topic_prefix)/upstream_vis/frontier"/>
+        <remap from="/planning_vis/yaw" to="$(arg topic_prefix)/upstream_vis/yaw"/>
+        <remap from="/planning_vis/geoAstar" to="$(arg topic_prefix)/upstream_vis/geoAstar"/>
+    </node>
+    <node name="tabv_preview" pkg="amphibious_tabv" type="tabv_preview.py" output="screen" required="true">
+        <remap from="/tabv/air_bspline" to="$(arg topic_prefix)/air_bspline"/>
+        <remap from="/tabv/bspline" to="$(arg topic_prefix)/bspline"/>
+        <remap from="/tabv/cloud" to="$(arg topic_prefix)/cloud"/>
+        <remap from="/tabv/debug_trajectory" to="$(arg topic_prefix)/debug_trajectory"/>
+        <remap from="/tabv/diagnostics" to="$(arg topic_prefix)/diagnostics"/>
+        <remap from="/tabv/flight_trajectory" to="$(arg topic_prefix)/flight_trajectory"/>
+        <remap from="/tabv/goal_command" to="$(arg topic_prefix)/goal_command"/>
+        <remap from="/tabv/ground_elevation" to="$(arg topic_prefix)/ground_elevation"/>
+        <remap from="/tabv/ground_support" to="$(arg topic_prefix)/ground_support"/>
+        <remap from="/tabv/ground_trajectory" to="$(arg topic_prefix)/ground_trajectory"/>
+        <remap from="/tabv/input_ready" to="$(arg topic_prefix)/input_ready"/>
+        <remap from="/tabv/modes" to="$(arg topic_prefix)/modes"/>
+        <remap from="/tabv/odom" to="$(arg topic_prefix)/odom"/>
+        <remap from="/tabv/planner_status" to="$(arg topic_prefix)/planner_status"/>
+        <remap from="/tabv/requested_goal" to="$(arg topic_prefix)/requested_goal"/>
+        <remap from="/tabv/rviz_goal" to="$(arg topic_prefix)/rviz_goal"/>
+        <remap from="/tabv/search_path" to="$(arg topic_prefix)/search_path"/>
+        <remap from="/tabv/status" to="$(arg topic_prefix)/status"/>
+        <remap from="/tabv/trajectory" to="$(arg topic_prefix)/trajectory"/>
+        <remap from="/tabv/waypoints" to="$(arg topic_prefix)/waypoints"/>
+        <param name="publish_tf" value="$(arg publish_tf)"/>
+        <param name="ground_height_reference" value="$(arg ground_height_reference)"/>
+        <param name="ground_height_maximum_bias" value="0.15"/>
+        <remap from="/Odometry" to="$(arg odometry_topic)"/>
+        <remap from="/cloud_registered" to="$(arg cloud_topic)"/>
+        <param name="source_frame" value="$(arg source_frame)"/>
+        <param name="air_execution" value="$(arg air_execution)"/>
+        <param name="ground_execution" value="$(arg ground_execution)"/>
+        <param name="hybrid_shadow" value="$(arg hybrid_shadow)"/>
+        <param name="ground_reference" value="$(arg ground_reference)"/>
+        <param name="known_flat_ground" value="$(arg known_flat_ground)"/>
+        <param name="flat_prior_world" value="$(arg flat_prior_world)"/>
+        <param name="flat_prior_expected_world" value="$(find amphibious_description)/worlds/hybrid_arena.world"/>
+        <param name="rviz_goal_height" value="$(arg rviz_goal_height)"/>
+        <param name="minimum_air_height" value="$(arg minimum_motion_height)"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+        <param name="require_ground_support" value="$(arg require_ground_support)"/>
+        <param name="input_timeout" value="$(arg input_timeout)"/>
+        <param name="input_clear_delay" value="$(arg input_clear_delay)"/>
+        <param name="execution_status_topic" value="$(arg topic_prefix)/execution_status"/>
+        <param name="floor_z" value="-0.2652"/>
+        <param name="floor_tolerance" value="0.06"/>
+        <rosparam command="load" file="$(find amphibious_bringup)/config/sim/ground_support.yaml"/>
+        <param name="support_radius" value="$(arg ground_support_radius)"/>
+    </node>
+    <node if="$(arg rviz)" name="tabv_rviz" pkg="rviz" type="rviz"
+          args="-d $(find amphibious_bringup)/rviz/tabv.rviz">
+        <remap from="/cloud_registered" to="$(arg cloud_topic)"/>
+    </node>
+</launch>

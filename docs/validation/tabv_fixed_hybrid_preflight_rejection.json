@@ -1,0 +1,6313 @@
+{
+  "start": true,
+  "start_reason": "Accepted fixed ground/takeoff/air/land/ground task; no automatic retry on fault",
+  "final": {
+    "state": "FAULT",
+    "index": 1,
+    "segment": null,
+    "reason": "Existing flight/mode safety protection triggered"
+  },
+  "events": [
+    {
+      "elapsed": 3.17,
+      "mission": {
+        "state": "IDLE",
+        "index": -1,
+        "segment": null,
+        "reason": "Explicit start required"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 3.27,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 4.58,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 7.59,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 17.54,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 18.34,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 59.13,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 59.33,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 74.39,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 87.54,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 112.96,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 113.36,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 115.17,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 117.18,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 121.39,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 134.65,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 135.56,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 135.66,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "STOPPING: Ground authority withdrawn; waiting for confirmed stop",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 138.38,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment"
+      },
+      "hybrid": "TAKING_OFF: Stop confirmed; requesting flight executor",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 138.88,
+      "mission": {
+        "state": "FAULT",
+        "index": 1,
+        "segment": null,
+        "reason": "Existing flight/mode safety protection triggered"
+      },
+      "hybrid": "FAULT: Flight request failed: takeoff: Position is not stationary: LIO=0.001 m, PX4=17.013 m over 1.98 simulation seconds; limit=0.150 m",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    }
+  ],
+  "samples": [
+    {
+      "elapsed": 3.17,
+      "stage": -1,
+      "position": [
+        -0.02873556483524689,
+        0.002395991739432497,
+        3.808517562993441e-05
+      ],
+      "air_position": [
+        -0.02873556483524689,
+        0.002395991739432497,
+        3.808517562993441e-05
+      ],
+      "physical": [
+        -3.029073371524532,
+        -1.997509184785437,
+        0.16523716255965007
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 3.68,
+      "stage": 0,
+      "position": [
+        -0.02869509263676408,
+        0.002462039142204453,
+        -1.3152820095091444e-05
+      ],
+      "air_position": [
+        -0.02869509263676408,
+        0.002462039142204453,
+        -1.3152820095091444e-05
+      ],
+      "physical": [
+        -3.0290329259212037,
+        -1.9974434844554707,
+        0.16518684717990492
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 4.18,
+      "stage": 0,
+      "position": [
+        -0.028632817572291844,
+        0.002537050456799356,
+        4.5350938638388794e-05
+      ],
+      "air_position": [
+        -0.028632817572291844,
+        0.002537050456799356,
+        4.5350938638388794e-05
+      ],
+      "physical": [
+        -3.028970663443795,
+        -1.9973685079304564,
+        0.16524552531295297
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 4.68,
+      "stage": 0,
+      "position": [
+        -0.00721567195683291,
+        0.0034289014059971307,
+        -1.840802982829015e-05
+      ],
+      "air_position": [
+        -0.00721567195683291,
+        0.0034289014059971307,
+        -1.840802982829015e-05
+      ],
+      "physical": [
+        -3.0102930363761065,
+        -1.9965538561986,
+        0.1650565981808965
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 5.18,
+      "stage": 0,
+      "position": [
+        0.05466838096111358,
+        0.0038442888197204273,
+        -2.6430434572899397e-05
+      ],
+      "air_position": [
+        0.05466838096111358,
+        0.0038442888197204273,
+        -2.6430434572899397e-05
+      ],
+      "physical": [
+        -2.938444853759619,
+        -1.9963171769096186,
+        0.165174727893738
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 5.68,
+      "stage": 0,
+      "position": [
+        0.12459827295593599,
+        0.0008425377795081748,
+        -0.00012094989671283807
+      ],
+      "air_position": [
+        0.12459827295593599,
+        0.0008425377795081748,
+        -0.00012094989671283807
+      ],
+      "physical": [
+        -2.8772486292887396,
+        -1.9990022429366987,
+        0.1651690810585732
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 6.19,
+      "stage": 0,
+      "position": [
+        0.1935248008928883,
+        -0.00473761603302936,
+        -2.528449131788957e-06
+      ],
+      "air_position": [
+        0.1935248008928883,
+        -0.00473761603302936,
+        -2.528449131788957e-06
+      ],
+      "physical": [
+        -2.8076097486004272,
+        -2.004569685176615,
+        0.16513193420467898
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 6.69,
+      "stage": 0,
+      "position": [
+        0.2490987151933043,
+        -0.009811253683665038,
+        5.19203456915418e-06
+      ],
+      "air_position": [
+        0.2490987151933043,
+        -0.009811253683665038,
+        5.19203456915418e-06
+      ],
+      "physical": [
+        -2.7507988496492235,
+        -2.009779551919849,
+        0.1652111539122308
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 7.19,
+      "stage": 0,
+      "position": [
+        0.25819402262910784,
+        -0.010596882962986465,
+        -1.7033590875709104e-05
+      ],
+      "air_position": [
+        0.25819402262910784,
+        -0.010596882962986465,
+        -1.7033590875709104e-05
+      ],
+      "physical": [
+        -2.742159166227689,
+        -2.010506573103566,
+        0.1652064069384469
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 7.69,
+      "stage": 0,
+      "position": [
+        0.2581457666466983,
+        -0.010517664589452696,
+        3.86240068210586e-06
+      ],
+      "air_position": [
+        0.2581457666466983,
+        -0.010517664589452696,
+        3.86240068210586e-06
+      ],
+      "physical": [
+        -2.7421836039891105,
+        -2.010410752617223,
+        0.16520182664628708
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 8.19,
+      "stage": 0,
+      "position": [
+        0.2581346378699596,
+        -0.010475765706104817,
+        -5.414067626145769e-05
+      ],
+      "air_position": [
+        0.2581346378699596,
+        -0.010475765706104817,
+        -5.414067626145769e-05
+      ],
+      "physical": [
+        -2.7422305561355027,
+        -2.010369825326494,
+        0.16520537224061105
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 8.7,
+      "stage": 0,
+      "position": [
+        0.25810473023836195,
+        -0.010380015551380609,
+        4.568657925349551e-06
+      ],
+      "air_position": [
+        0.25810473023836195,
+        -0.010380015551380609,
+        4.568657925349551e-06
+      ],
+      "physical": [
+        -2.742226046955934,
+        -2.010310423282398,
+        0.16518457030029457
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 9.2,
+      "stage": 0,
+      "position": [
+        0.25809274404811977,
+        -0.010341776339614266,
+        9.158494877356538e-06
+      ],
+      "air_position": [
+        0.25809274404811977,
+        -0.010341776339614266,
+        9.158494877356538e-06
+      ],
+      "physical": [
+        -2.7422419016624335,
+        -2.0102456862405575,
+        0.16518884948405788
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 9.71,
+      "stage": 0,
+      "position": [
+        0.25809647974513517,
+        -0.010299161076529865,
+        -6.142115919559321e-05
+      ],
+      "air_position": [
+        0.25809647974513517,
+        -0.010299161076529865,
+        -6.142115919559321e-05
+      ],
+      "physical": [
+        -2.7422609947962595,
+        -2.010186286749202,
+        0.1652024551169562
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 10.21,
+      "stage": 0,
+      "position": [
+        0.25808435923502376,
+        -0.010228807680829434,
+        -6.246187252222091e-05
+      ],
+      "air_position": [
+        0.25808435923502376,
+        -0.010228807680829434,
+        -6.246187252222091e-05
+      ],
+      "physical": [
+        -2.7422748938920627,
+        -2.0101637636265877,
+        0.16520508200099437
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 10.71,
+      "stage": 0,
+      "position": [
+        0.2580517089769705,
+        -0.010205445260062165,
+        7.262360060933393e-06
+      ],
+      "air_position": [
+        0.2580517089769705,
+        -0.010205445260062165,
+        7.262360060933393e-06
+      ],
+      "physical": [
+        -2.742282146091622,
+        -2.010051910041127,
+        0.16519984639046506
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 11.21,
+      "stage": 0,
+      "position": [
+        0.25804049154552455,
+        -0.010124282473940425,
+        -8.171583559146711e-06
+      ],
+      "air_position": [
+        0.25804049154552455,
+        -0.010124282473940425,
+        -8.171583559146711e-06
+      ],
+      "physical": [
+        -2.742282297523931,
+        -2.010052103919746,
+        0.16518449679146113
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 11.71,
+      "stage": 0,
+      "position": [
+        0.2580263701833352,
+        -0.010073330312807672,
+        4.77353625281951e-06
+      ],
+      "air_position": [
+        0.2580263701833352,
+        -0.010073330312807672,
+        4.77353625281951e-06
+      ],
+      "physical": [
+        -2.7423114631011045,
+        -2.009978853910483,
+        0.1652047735362528
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 12.22,
+      "stage": 0,
+      "position": [
+        0.25803565055087524,
+        -0.01003028639288815,
+        -5.994590784243192e-05
+      ],
+      "air_position": [
+        0.25803565055087524,
+        -0.01003028639288815,
+        -5.994590784243192e-05
+      ],
+      "physical": [
+        -2.742303250602181,
+        -2.00992059575882,
+        0.16513858361439757
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 12.72,
+      "stage": 0,
+      "position": [
+        0.25800959875996593,
+        -0.009970297761052656,
+        1.4332402042988024e-05
+      ],
+      "air_position": [
+        0.25800959875996593,
+        -0.009970297761052656,
+        1.4332402042988024e-05
+      ],
+      "physical": [
+        -2.7423262563022064,
+        -2.0098583731388837,
+        0.16518884749660745
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 13.22,
+      "stage": 0,
+      "position": [
+        0.25798246366070127,
+        -0.009860822613167739,
+        3.204528276609664e-06
+      ],
+      "air_position": [
+        0.25798246366070127,
+        -0.009860822613167739,
+        3.204528276609664e-06
+      ],
+      "physical": [
+        -2.7423302476671054,
+        -2.0097635157050577,
+        0.16514576083576582
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 13.72,
+      "stage": 0,
+      "position": [
+        0.25797612197501824,
+        -0.009827828067147092,
+        1.593449286933779e-05
+      ],
+      "air_position": [
+        0.25797612197501824,
+        -0.009827828067147092,
+        1.593449286933779e-05
+      ],
+      "physical": [
+        -2.742345295742671,
+        -2.009738582962061,
+        0.16514122616048257
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 14.22,
+      "stage": 0,
+      "position": [
+        0.25795363774914715,
+        -0.009738375970685737,
+        4.787629323044218e-06
+      ],
+      "air_position": [
+        0.25795363774914715,
+        -0.009738375970685737,
+        4.787629323044218e-06
+      ],
+      "physical": [
+        -2.7423617623452863,
+        -2.0096314377787263,
+        0.16513811709554066
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 14.73,
+      "stage": 0,
+      "position": [
+        0.2579469941362213,
+        -0.009671309617777254,
+        9.165116410816965e-06
+      ],
+      "air_position": [
+        0.2579469941362213,
+        -0.009671309617777254,
+        9.165116410816965e-06
+      ],
+      "physical": [
+        -2.7423712296243625,
+        -2.0095956100299017,
+        0.1651453701736192
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 15.23,
+      "stage": 0,
+      "position": [
+        0.2579270774985473,
+        -0.009597113059548289,
+        -9.12928267175761e-06
+      ],
+      "air_position": [
+        0.2579270774985473,
+        -0.009597113059548289,
+        -9.12928267175761e-06
+      ],
+      "physical": [
+        -2.742408662424596,
+        -2.0095045484319907,
+        0.1652014304213644
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 15.73,
+      "stage": 0,
+      "position": [
+        0.25793566486286906,
+        -0.009562920763185045,
+        -5.827010592482362e-05
+      ],
+      "air_position": [
+        0.25793566486286906,
+        -0.009562920763185045,
+        -5.827010592482362e-05
+      ],
+      "physical": [
+        -2.742404152244405,
+        -2.0094594245856974,
+        0.16514069572423198
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 16.23,
+      "stage": 0,
+      "position": [
+        0.257903790146122,
+        -0.009493673166874298,
+        1.5938879325799737e-05
+      ],
+      "air_position": [
+        0.257903790146122,
+        -0.009493673166874298,
+        1.5938879325799737e-05
+      ],
+      "physical": [
+        -2.7424425104676593,
+        -2.0093605167936106,
+        0.16519184718655736
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 16.73,
+      "stage": 0,
+      "position": [
+        0.25788143001964436,
+        -0.009404399442584716,
+        4.798609785763852e-06
+      ],
+      "air_position": [
+        0.25788143001964436,
+        -0.009404399442584716,
+        4.798609785763852e-06
+      ],
+      "physical": [
+        -2.742450662425697,
+        -2.0093222129721,
+        0.1652159417994093
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 17.23,
+      "stage": 0,
+      "position": [
+        0.257871623396305,
+        -0.009297211759237908,
+        -8.747860535951446e-08
+      ],
+      "air_position": [
+        0.257871623396305,
+        -0.009297211759237908,
+        -8.747860535951446e-08
+      ],
+      "physical": [
+        -2.7424717630898114,
+        -2.0092202839775535,
+        0.16519085485530605
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 17.74,
+      "stage": 0,
+      "position": [
+        0.2746531758454096,
+        -0.004076043270959745,
+        -5.731847616531616e-05
+      ],
+      "air_position": [
+        0.2746531758454096,
+        -0.004076043270959745,
+        -5.731847616531616e-05
+      ],
+      "physical": [
+        -2.7257026103180753,
+        -2.0039870943321407,
+        0.16520198784819828
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 18.24,
+      "stage": 0,
+      "position": [
+        0.27459898787758574,
+        -0.0038954160776551025,
+        5.898854215605209e-05
+      ],
+      "air_position": [
+        0.27459898787758574,
+        -0.0038954160776551025,
+        5.898854215605209e-05
+      ],
+      "physical": [
+        -2.725736980784842,
+        -2.0038055915279744,
+        0.16525937844239263
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 18.74,
+      "stage": 0,
+      "position": [
+        0.2746456253082189,
+        -0.003898108260863896,
+        4.556845552555755e-05
+      ],
+      "air_position": [
+        0.2746456253082189,
+        -0.003898108260863896,
+        4.556845552555755e-05
+      ],
+      "physical": [
+        -2.725692559930032,
+        -2.0038037440679215,
+        0.16524573038464355
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 19.25,
+      "stage": 0,
+      "position": [
+        0.27466402192034595,
+        -0.0038729666362584962,
+        -9.419825749812372e-06
+      ],
+      "air_position": [
+        0.27469668345562787,
+        -0.0038445034396855835,
+        -2.2602139651828335e-06
+      ],
+      "physical": [
+        -2.725663321351732,
+        -2.0037647454623837,
+        0.16518366228141815
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 19.75,
+      "stage": 0,
+      "position": [
+        0.2746528568786113,
+        -0.003744538825537997,
+        1.5865509372242625e-06
+      ],
+      "air_position": [
+        0.2746528568786113,
+        -0.003744538825537997,
+        1.5865509372242625e-06
+      ],
+      "physical": [
+        -2.7256849764058284,
+        -2.003650062423213,
+        0.16520158655093722
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 20.25,
+      "stage": 0,
+      "position": [
+        0.2746879740929396,
+        -0.0037544823748766987,
+        -6.217034619078465e-05
+      ],
+      "air_position": [
+        0.2746879740929396,
+        -0.0037544823748766987,
+        -6.217034619078465e-05
+      ],
+      "physical": [
+        -2.725678021284976,
+        -2.003609888877643,
+        0.16520190544295668
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 20.75,
+      "stage": 0,
+      "position": [
+        0.2746704458844187,
+        -0.003659815121704424,
+        4.638135636453322e-05
+      ],
+      "air_position": [
+        0.2746704458844187,
+        -0.003659815121704424,
+        4.638135636453322e-05
+      ],
+      "physical": [
+        -2.725667129753772,
+        -2.003565263271792,
+        0.16524622202657013
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 21.25,
+      "stage": 0,
+      "position": [
+        0.2747032317984911,
+        -0.003604645554555828,
+        1.4621885248519706e-05
+      ],
+      "air_position": [
+        0.2747032317984911,
+        -0.003604645554555828,
+        1.4621885248519706e-05
+      ],
+      "physical": [
+        -2.725611585703116,
+        -2.00351500909789,
+        0.16522082356399093
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 21.76,
+      "stage": 0,
+      "position": [
+        0.2747236242424184,
+        -0.003547991365544445,
+        5.3581026724508485e-05
+      ],
+      "air_position": [
+        0.2747236242424184,
+        -0.003547991365544445,
+        5.3581026724508485e-05
+      ],
+      "physical": [
+        -2.725613534510012,
+        -2.003453472742691,
+        0.16525322791522662
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 22.26,
+      "stage": 0,
+      "position": [
+        0.274747522686682,
+        -0.0035411089759781306,
+        3.7473342090477146e-05
+      ],
+      "air_position": [
+        0.274747522686682,
+        -0.0035411089759781306,
+        3.7473342090477146e-05
+      ],
+      "physical": [
+        -2.725590588682131,
+        -2.0034467825318725,
+        0.16523774412977144
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 22.76,
+      "stage": 0,
+      "position": [
+        0.27474149631519984,
+        -0.003442814120121163,
+        5.166046136442781e-06
+      ],
+      "air_position": [
+        0.27474149631519984,
+        -0.003442814120121163,
+        5.166046136442781e-06
+      ],
+      "physical": [
+        -2.725591243818029,
+        -2.0033814162407664,
+        0.16520818678358762
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 23.26,
+      "stage": 0,
+      "position": [
+        0.274754884682397,
+        -0.0033266202410159526,
+        -8.471703049139911e-05
+      ],
+      "air_position": [
+        0.274754884682397,
+        -0.0033266202410159526,
+        -8.471703049139911e-05
+      ],
+      "physical": [
+        -2.725599276434104,
+        -2.0032104279582166,
+        0.16519628041240872
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 23.77,
+      "stage": 0,
+      "position": [
+        0.27473377491712353,
+        -0.0033086464811168032,
+        -2.4517695705328357e-06
+      ],
+      "air_position": [
+        0.27473377491712353,
+        -0.0033086464811168032,
+        -2.4517695705328357e-06
+      ],
+      "physical": [
+        -2.7256028867640243,
+        -2.0032280370755324,
+        0.1651993614540145
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 24.27,
+      "stage": 0,
+      "position": [
+        0.2747435108797069,
+        -0.003204724133770468,
+        4.951615304209234e-05
+      ],
+      "air_position": [
+        0.2747435108797069,
+        -0.003204724133770468,
+        4.951615304209234e-05
+      ],
+      "physical": [
+        -2.7255919624340463,
+        -2.003109576470302,
+        0.16524849558203397
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 24.77,
+      "stage": 0,
+      "position": [
+        0.27480586294161785,
+        -0.003211485124705823,
+        -4.9033557955130425e-05
+      ],
+      "air_position": [
+        0.27480586294161785,
+        -0.003211485124705823,
+        -4.9033557955130425e-05
+      ],
+      "physical": [
+        -2.725548464366731,
+        -2.0030676148067132,
+        0.16525150363288668
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 25.28,
+      "stage": 0,
+      "position": [
+        0.27481318876697963,
+        -0.0031612103537417458,
+        4.2065714458652814e-05
+      ],
+      "air_position": [
+        0.27481318876697963,
+        -0.0031612103537417458,
+        4.2065714458652814e-05
+      ],
+      "physical": [
+        -2.7255258398079834,
+        -2.0030671726014977,
+        0.16524295481146262
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 25.78,
+      "stage": 0,
+      "position": [
+        0.27482911397893905,
+        -0.003033167177223121,
+        -9.183641965795908e-06
+      ],
+      "air_position": [
+        0.27482911397893905,
+        -0.003033167177223121,
+        -9.183641965795908e-06
+      ],
+      "physical": [
+        -2.725513511514194,
+        -2.002939615895093,
+        0.16520499372243025
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 26.29,
+      "stage": 0,
+      "position": [
+        0.27483701332251864,
+        -0.0029955501770884576,
+        -5.837128990957008e-05
+      ],
+      "air_position": [
+        0.27483701332251864,
+        -0.0029955501770884576,
+        -5.837128990957008e-05
+      ],
+      "physical": [
+        -2.7255066651872313,
+        -2.0028660668705207,
+        0.16517853389519963
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 26.79,
+      "stage": 0,
+      "position": [
+        0.27479393288978093,
+        -0.0028814691817836413,
+        3.7878043800121386e-06
+      ],
+      "air_position": [
+        0.2748051202242429,
+        -0.00287158334813748,
+        -6.207884074897752e-05
+      ],
+      "physical": [
+        -2.725525701603924,
+        -2.0028185318144445,
+        0.16514508364599056
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 27.29,
+      "stage": 0,
+      "position": [
+        0.2748224524116464,
+        -0.0027807293781387738,
+        -5.518855475392104e-05
+      ],
+      "air_position": [
+        0.2748224524116464,
+        -0.0027807293781387738,
+        -5.518855475392104e-05
+      ],
+      "physical": [
+        -2.7255500255850222,
+        -2.002697047955197,
+        0.16520480006147792
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 27.79,
+      "stage": 0,
+      "position": [
+        0.27477399970695565,
+        -0.0027080870227141045,
+        5.9261962948420344e-05
+      ],
+      "air_position": [
+        0.27477399970695565,
+        -0.0027080870227141045,
+        5.9261962948420344e-05
+      ],
+      "physical": [
+        -2.725563324624652,
+        -2.002613616920675,
+        0.1652590670087129
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 28.29,
+      "stage": 0,
+      "position": [
+        0.2748157798397127,
+        -0.002697050398431578,
+        4.137612079245512e-05
+      ],
+      "air_position": [
+        0.2748157798397127,
+        -0.002697050398431578,
+        4.137612079245512e-05
+      ],
+      "physical": [
+        -2.725522053444727,
+        -2.0026025739961066,
+        0.16524137612079245
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 28.79,
+      "stage": 0,
+      "position": [
+        0.27485213489312793,
+        -0.00266267013570551,
+        5.295814981107205e-05
+      ],
+      "air_position": [
+        0.27485213489312793,
+        -0.00266267013570551,
+        5.295814981107205e-05
+      ],
+      "physical": [
+        -2.7254863488112595,
+        -2.0025682277040833,
+        0.16525330130830976
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 29.3,
+      "stage": 0,
+      "position": [
+        0.2748750868609904,
+        -0.002655633388629619,
+        3.7016786802457347e-05
+      ],
+      "air_position": [
+        0.2748750868609904,
+        -0.002655633388629619,
+        3.7016786802457347e-05
+      ],
+      "physical": [
+        -2.7254621183798946,
+        -2.0025609995720814,
+        0.16523602369757678
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 29.8,
+      "stage": 0,
+      "position": [
+        0.27488316074618946,
+        -0.002532674577793295,
+        -1.6822919201159303e-05
+      ],
+      "air_position": [
+        0.27488316074618946,
+        -0.002532674577793295,
+        -1.6822919201159303e-05
+      ],
+      "physical": [
+        -2.7254531699530906,
+        -2.002467810686318,
+        0.16518461390433042
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 30.3,
+      "stage": 0,
+      "position": [
+        0.2748589124342328,
+        -0.0024751589805922266,
+        -2.3066096082616228e-05
+      ],
+      "air_position": [
+        0.2748589124342328,
+        -0.0024751589805922266,
+        -2.3066096082616228e-05
+      ],
+      "physical": [
+        -2.7254837439629798,
+        -2.0023721581941194,
+        0.16517157543635277
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 30.81,
+      "stage": 0,
+      "position": [
+        0.27484063878339055,
+        -0.0023856774149105453,
+        5.42465060984626e-05
+      ],
+      "air_position": [
+        0.27484063878339055,
+        -0.0023856774149105453,
+        5.42465060984626e-05
+      ],
+      "physical": [
+        -2.725496550285454,
+        -2.00229077031805,
+        0.16525387491389135
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 31.31,
+      "stage": 0,
+      "position": [
+        0.27486568810861034,
+        -0.002378163161863139,
+        3.793230419973925e-05
+      ],
+      "air_position": [
+        0.27486568810861034,
+        -0.002378163161863139,
+        3.793230419973925e-05
+      ],
+      "physical": [
+        -2.7254712891641577,
+        -2.002283232978439,
+        0.16523712186443024
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 31.81,
+      "stage": 0,
+      "position": [
+        0.27486769904271524,
+        -0.0023073916260316274,
+        7.663192327408974e-06
+      ],
+      "air_position": [
+        0.27487759548680485,
+        -0.0022848168848310026,
+        -1.542379235001945e-05
+      ],
+      "physical": [
+        -2.7254726671280998,
+        -2.002184093122306,
+        0.1652051721618014
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 32.31,
+      "stage": 0,
+      "position": [
+        0.27485091702428827,
+        -0.0021904866190772493,
+        -2.970436501510687e-05
+      ],
+      "air_position": [
+        0.27485091702428827,
+        -0.0021904866190772493,
+        -2.970436501510687e-05
+      ],
+      "physical": [
+        -2.725469639781158,
+        -2.0021143717765892,
+        0.16506830987826135
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 32.81,
+      "stage": 0,
+      "position": [
+        0.27483511817001804,
+        -0.002165367950587034,
+        7.171534166600102e-06
+      ],
+      "air_position": [
+        0.27483511817001804,
+        -0.002165367950587034,
+        7.171534166600102e-06
+      ],
+      "physical": [
+        -2.7255041842627175,
+        -2.0020576776568695,
+        0.165211928138268
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 33.31,
+      "stage": 0,
+      "position": [
+        0.27482895569384075,
+        -0.00202825794046773,
+        5.8142698648427915e-05
+      ],
+      "air_position": [
+        0.27482895569384075,
+        -0.00202825794046773,
+        5.8142698648427915e-05
+      ],
+      "physical": [
+        -2.725508877590599,
+        -2.001933781538143,
+        0.16525814269864839
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 33.82,
+      "stage": 0,
+      "position": [
+        0.27486979209296397,
+        -0.002016659807949655,
+        4.05185032920502e-05
+      ],
+      "air_position": [
+        0.27486979209296397,
+        -0.002016659807949655,
+        4.05185032920502e-05
+      ],
+      "physical": [
+        -2.7254674180067715,
+        -2.0019219600556957,
+        0.16524022713370137
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 34.32,
+      "stage": 0,
+      "position": [
+        0.27489897840231214,
+        -0.001951200261320958,
+        5.0745382330949496e-05
+      ],
+      "air_position": [
+        0.27489897840231214,
+        -0.001951200261320958,
+        5.0745382330949496e-05
+      ],
+      "physical": [
+        -2.7254372955339288,
+        -2.0018563010947354,
+        0.1652500531679405
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 34.82,
+      "stage": 0,
+      "position": [
+        0.2749298489202109,
+        -0.0019363839703486262,
+        4.246214961595163e-05
+      ],
+      "air_position": [
+        0.2749298489202109,
+        -0.0019363839703486262,
+        4.246214961595163e-05
+      ],
+      "physical": [
+        -2.7254071175606227,
+        -2.0018416751233263,
+        0.16524203687299785
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 35.32,
+      "stage": 0,
+      "position": [
+        0.27496449533078204,
+        -0.0018806817005335252,
+        5.2632781011668905e-05
+      ],
+      "air_position": [
+        0.27496449533078204,
+        -0.0018806817005335252,
+        5.2632781011668905e-05
+      ],
+      "physical": [
+        -2.725373037933448,
+        -2.0017861628820888,
+        0.1652524638153345
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 35.83,
+      "stage": 0,
+      "position": [
+        0.2749776176603925,
+        -0.0018775588942807385,
+        4.420636335500383e-05
+      ],
+      "air_position": [
+        0.2749776176603925,
+        -0.0018775588942807385,
+        4.420636335500383e-05
+      ],
+      "physical": [
+        -2.7253584143165144,
+        -2.001782469559819,
+        0.16524285001147554
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 36.33,
+      "stage": 0,
+      "position": [
+        0.27499494616879244,
+        -0.0018167312407874605,
+        5.819615922182664e-05
+      ],
+      "air_position": [
+        0.2749984672532104,
+        -0.0018148162209285156,
+        5.617260332509144e-05
+      ],
+      "physical": [
+        -2.725340960830967,
+        -2.0017213318575426,
+        0.16525709165907132
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 36.84,
+      "stage": 0,
+      "position": [
+        0.27502076576794016,
+        -0.0018102134438736466,
+        4.145433814632671e-05
+      ],
+      "air_position": [
+        0.27502076576794016,
+        -0.0018102134438736466,
+        4.145433814632671e-05
+      ],
+      "physical": [
+        -2.7253170675164995,
+        -2.001715737041549,
+        0.1652414543381463
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 37.34,
+      "stage": 0,
+      "position": [
+        0.27506162014905206,
+        -0.0017518078862928665,
+        -1.4481032608593125e-06
+      ],
+      "air_position": [
+        0.27506162014905206,
+        -0.0017518078862928665,
+        -1.4481032608593125e-06
+      ],
+      "physical": [
+        -2.7252520402666764,
+        -2.001696405105611,
+        0.165141395514421
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 37.84,
+      "stage": 0,
+      "position": [
+        0.2750914588495555,
+        -0.00167726868899123,
+        -6.378271180415562e-05
+      ],
+      "air_position": [
+        0.2750914588495555,
+        -0.00167726868899123,
+        -6.378271180415562e-05
+      ],
+      "physical": [
+        -2.7252738657577322,
+        -2.0015547485387137,
+        0.16520210347794173
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 38.34,
+      "stage": 0,
+      "position": [
+        0.2750436373603916,
+        -0.0015743679775778556,
+        2.414533881528458e-06
+      ],
+      "air_position": [
+        0.2750436373603916,
+        -0.0015743679775778556,
+        2.414533881528458e-06
+      ],
+      "physical": [
+        -2.725282063617516,
+        -2.0015002197082015,
+        0.16518472563388417
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 38.84,
+      "stage": 0,
+      "position": [
+        0.2750308611884617,
+        -0.0015202105944654724,
+        1.4684246847349036e-05
+      ],
+      "air_position": [
+        0.2750308611884617,
+        -0.0015202105944654724,
+        1.4684246847349036e-05
+      ],
+      "physical": [
+        -2.7252795839111803,
+        -2.0014266724743632,
+        0.16515529611038166
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 39.34,
+      "stage": 0,
+      "position": [
+        0.27502272199389527,
+        -0.001402236731916706,
+        6.249024223231592e-05
+      ],
+      "air_position": [
+        0.27502272199389527,
+        -0.001402236731916706,
+        6.249024223231592e-05
+      ],
+      "physical": [
+        -2.7253117336757353,
+        -2.0013038572772848,
+        0.1652606215115993
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 39.85,
+      "stage": 0,
+      "position": [
+        0.27505717286959264,
+        -0.0013916361609758877,
+        4.7804390996289414e-05
+      ],
+      "air_position": [
+        0.27505717286959264,
+        -0.0013916361609758877,
+        4.7804390996289414e-05
+      ],
+      "physical": [
+        -2.7252780110550563,
+        -2.0012963581186027,
+        0.16524664255024352
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 40.35,
+      "stage": 0,
+      "position": [
+        0.27511800639253575,
+        -0.0013864973929816943,
+        1.4620186828642745e-05
+      ],
+      "air_position": [
+        0.27511800639253575,
+        -0.0013864973929816943,
+        1.4620186828642745e-05
+      ],
+      "physical": [
+        -2.725229428306876,
+        -2.001286514106483,
+        0.16522835173959233
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 40.85,
+      "stage": 0,
+      "position": [
+        0.27511731480895407,
+        -0.0013513849493006144,
+        4.666575939407669e-05
+      ],
+      "air_position": [
+        0.27511731480895407,
+        -0.0013513849493006144,
+        4.666575939407669e-05
+      ],
+      "physical": [
+        -2.7252200314163546,
+        -2.0012567725129466,
+        0.16524634815388814
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 41.35,
+      "stage": 0,
+      "position": [
+        0.27515916033455934,
+        -0.001275472454032799,
+        -6.11820025143428e-05
+      ],
+      "air_position": [
+        0.27515916033455934,
+        -0.001275472454032799,
+        -6.11820025143428e-05
+      ],
+      "physical": [
+        -2.7251874591786938,
+        -2.0012051030214053,
+        0.1651852778301862
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 41.85,
+      "stage": 0,
+      "position": [
+        0.2751344567701602,
+        -0.001216239598735596,
+        -1.867882237216456e-07
+      ],
+      "air_position": [
+        0.2751344567701602,
+        -0.001216239598735596,
+        -1.867882237216456e-07
+      ],
+      "physical": [
+        -2.7252033765142794,
+        -2.001121763196411,
+        0.16519981321177624
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 42.36,
+      "stage": 0,
+      "position": [
+        0.27512487225125837,
+        -0.0011717641133208957,
+        5.517865910381614e-06
+      ],
+      "air_position": [
+        0.27512487225125837,
+        -0.0011717641133208957,
+        5.517865910381614e-06
+      ],
+      "physical": [
+        -2.7251908851522577,
+        -2.001106718805037,
+        0.1651372799961512
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 42.86,
+      "stage": 0,
+      "position": [
+        0.275088512890039,
+        -0.0011274131979983942,
+        5.709225806740936e-06
+      ],
+      "air_position": [
+        0.275088512890039,
+        -0.0011274131979983942,
+        5.709225806740936e-06
+      ],
+      "physical": [
+        -2.7252354535026795,
+        -2.0010169366645596,
+        0.16520879254978807
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 43.36,
+      "stage": 0,
+      "position": [
+        0.2750775062153035,
+        -0.001052124344184292,
+        -1.5294074531352342e-05
+      ],
+      "air_position": [
+        0.2750775062153035,
+        -0.001052124344184292,
+        -1.5294074531352342e-05
+      ],
+      "physical": [
+        -2.725255028375367,
+        -2.0009418687006577,
+        0.16513905117460476
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 43.87,
+      "stage": 0,
+      "position": [
+        0.27504455715247994,
+        -0.0009397999320464617,
+        -1.6958605413466832e-05
+      ],
+      "air_position": [
+        0.27504455715247994,
+        -0.0009397999320464617,
+        -1.6958605413466832e-05
+      ],
+      "physical": [
+        -2.725294880220414,
+        -2.000881359580493,
+        0.16521420683092594
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 44.37,
+      "stage": 0,
+      "position": [
+        0.27503072076702506,
+        -0.0009050718214725626,
+        -6.001051717971495e-05
+      ],
+      "air_position": [
+        0.27503072076702506,
+        -0.0009050718214725626,
+        -6.001051717971495e-05
+      ],
+      "physical": [
+        -2.7253225547544666,
+        -2.0007724114251135,
+        0.16520391116492458
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 44.87,
+      "stage": 0,
+      "position": [
+        0.27498565878202463,
+        -0.0007728864507168403,
+        -2.3070701390959236e-07
+      ],
+      "air_position": [
+        0.27498565878202463,
+        -0.0007728864507168403,
+        -2.3070701390959236e-07
+      ],
+      "physical": [
+        -2.725352174502415,
+        -2.0006784100483923,
+        0.16519976929298608
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 45.37,
+      "stage": 0,
+      "position": [
+        0.27497781635006874,
+        -0.000724406200041431,
+        -6.180264029868876e-05
+      ],
+      "air_position": [
+        0.27497781635006874,
+        -0.000724406200041431,
+        -6.180264029868876e-05
+      ],
+      "physical": [
+        -2.7253819716038667,
+        -2.000661468360754,
+        0.16520732200573793
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 45.87,
+      "stage": 0,
+      "position": [
+        0.27495218339386823,
+        -0.0006586630547456572,
+        -6.20405882224423e-05
+      ],
+      "air_position": [
+        0.27495218339386823,
+        -0.0006586630547456572,
+        -6.20405882224423e-05
+      ],
+      "physical": [
+        -2.7253804995135,
+        -2.000591228222497,
+        0.16514542515340025
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 46.37,
+      "stage": 0,
+      "position": [
+        0.27490565617044155,
+        -0.0006268233464233243,
+        7.753557985407111e-06
+      ],
+      "air_position": [
+        0.27490565617044155,
+        -0.0006268233464233243,
+        7.753557985407111e-06
+      ],
+      "physical": [
+        -2.725413063382914,
+        -2.0004844359224774,
+        0.16513796292118718
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 46.88,
+      "stage": 0,
+      "position": [
+        0.27487960884734497,
+        -0.0005213516332862318,
+        -9.782778623249055e-06
+      ],
+      "air_position": [
+        0.27487960884734497,
+        -0.0005213516332862318,
+        -9.782778623249055e-06
+      ],
+      "physical": [
+        -2.725437962501054,
+        -2.000449730682541,
+        0.1651415971523114
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 47.38,
+      "stage": 0,
+      "position": [
+        0.2748747234318674,
+        -0.0004643432319672322,
+        -5.416659942765467e-05
+      ],
+      "air_position": [
+        0.2748747234318674,
+        -0.0004643432319672322,
+        -5.416659942765467e-05
+      ],
+      "physical": [
+        -2.7254754594910913,
+        -2.000362517073977,
+        0.16518453866581273
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 47.88,
+      "stage": 0,
+      "position": [
+        0.27483471321677494,
+        -0.00035324474813575686,
+        -1.7562327248699106e-05
+      ],
+      "air_position": [
+        0.2748325022461234,
+        -0.00034655511285968884,
+        8.835459956058056e-06
+      ],
+      "physical": [
+        -2.725506606859611,
+        -2.00025262468316,
+        0.16519938818108848
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 48.38,
+      "stage": 0,
+      "position": [
+        0.27482334112209084,
+        -0.0002689538327186229,
+        -1.8735853367382593e-05
+      ],
+      "air_position": [
+        0.2748236256336664,
+        -0.0003072823748349751,
+        -6.092075440139455e-05
+      ],
+      "physical": [
+        -2.7255142076507735,
+        -2.0002128059725104,
+        0.16513907924559862
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 48.88,
+      "stage": 0,
+      "position": [
+        0.2748082807971227,
+        -0.000238774164369899,
+        -6.089450980505118e-05
+      ],
+      "air_position": [
+        0.2748082807971227,
+        -0.000238774164369899,
+        -6.089450980505118e-05
+      ],
+      "physical": [
+        -2.7255325299882833,
+        -2.000133893879986,
+        0.16517792716724067
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 49.39,
+      "stage": 0,
+      "position": [
+        0.2747692145507287,
+        -0.00018008142740456236,
+        1.4251105614371262e-05
+      ],
+      "air_position": [
+        0.2747692145507287,
+        -0.00018008142740456236,
+        1.4251105614371262e-05
+      ],
+      "physical": [
+        -2.725566374179075,
+        -2.0000684749463393,
+        0.1651887546333037
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 49.89,
+      "stage": 0,
+      "position": [
+        0.274760226527017,
+        -3.118997998262933e-05,
+        -6.24052305191608e-05
+      ],
+      "air_position": [
+        0.274760226527017,
+        -3.118997998262933e-05,
+        -6.24052305191608e-05
+      ],
+      "physical": [
+        -2.7255977635507476,
+        -1.9999778885915673,
+        0.1652066740716969
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 50.39,
+      "stage": 0,
+      "position": [
+        0.2747353248678081,
+        2.7119433272172482e-06,
+        7.4572060324989975e-06
+      ],
+      "air_position": [
+        0.2747353248678081,
+        2.7119433272172482e-06,
+        7.4572060324989975e-06
+      ],
+      "physical": [
+        -2.725605181848302,
+        -1.9998740527469936,
+        0.16520492704027345
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 50.89,
+      "stage": 0,
+      "position": [
+        0.27471421113258016,
+        0.00015661256086642818,
+        -8.154928254761051e-06
+      ],
+      "air_position": [
+        0.27471421113258016,
+        0.00015661256086642818,
+        -8.154928254761051e-06
+      ],
+      "physical": [
+        -2.7256213126771267,
+        -1.9997502997361343,
+        0.16520246485112552
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 51.39,
+      "stage": 0,
+      "position": [
+        0.2747072881424731,
+        0.00021689058980894348,
+        4.935395472707715e-06
+      ],
+      "air_position": [
+        0.2747072881424731,
+        0.00021689058980894348,
+        4.935395472707715e-06
+      ],
+      "physical": [
+        -2.725623532275726,
+        -1.999658589687175,
+        0.16519965999699993
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 51.9,
+      "stage": 0,
+      "position": [
+        0.2747145051193236,
+        0.00029291997124397803,
+        -1.4329503945767486e-05
+      ],
+      "air_position": [
+        0.2747145051193236,
+        0.00029291997124397803,
+        -1.4329503945767486e-05
+      ],
+      "physical": [
+        -2.7256122901035025,
+        -1.9996269031026868,
+        0.16513839276540987
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 52.4,
+      "stage": 0,
+      "position": [
+        0.2747338309319408,
+        0.00035418459938052986,
+        -6.255592193370185e-05
+      ],
+      "air_position": [
+        0.2747338309319408,
+        0.00035418459938052986,
+        -6.255592193370185e-05
+      ],
+      "physical": [
+        -2.725620990023787,
+        -1.9995746394954452,
+        0.16520741326186508
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 52.9,
+      "stage": 0,
+      "position": [
+        0.27470640387712875,
+        0.00041689374374494567,
+        -6.24232372790634e-05
+      ],
+      "air_position": [
+        0.27470640387712875,
+        0.00041689374374494567,
+        -6.24232372790634e-05
+      ],
+      "physical": [
+        -2.725629627570719,
+        -1.99947889509187,
+        0.16514532331569554
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 53.4,
+      "stage": 0,
+      "position": [
+        0.27469125884075046,
+        0.00047238147637346933,
+        -1.5597806427763983e-05
+      ],
+      "air_position": [
+        0.27469125884075046,
+        0.00047238147637346933,
+        -1.5597806427763983e-05
+      ],
+      "physical": [
+        -2.725659810470728,
+        -1.999407710064401,
+        0.16520396593567205
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 53.91,
+      "stage": 0,
+      "position": [
+        0.2746792764607819,
+        0.0005178210632200752,
+        5.720228151984141e-06
+      ],
+      "air_position": [
+        0.2746792764607819,
+        0.0005178210632200752,
+        5.720228151984141e-06
+      ],
+      "physical": [
+        -2.7256378338127836,
+        -1.9993799159486882,
+        0.16513915152311343
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 54.41,
+      "stage": 0,
+      "position": [
+        0.2746736582281103,
+        0.0006223039332366137,
+        8.208903294268377e-06
+      ],
+      "air_position": [
+        0.2746736582281103,
+        0.0006223039332366137,
+        8.208903294268377e-06
+      ],
+      "physical": [
+        -2.725635212139133,
+        -1.9992964517611906,
+        0.16518581034613075
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 54.91,
+      "stage": 0,
+      "position": [
+        0.27466560807768214,
+        0.0006700946213630611,
+        9.130861124598266e-06
+      ],
+      "air_position": [
+        0.27466560807768214,
+        0.0006700946213630611,
+        9.130861124598266e-06
+      ],
+      "physical": [
+        -2.725656030423955,
+        -1.99925536222362,
+        0.165141673494818
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 55.41,
+      "stage": 0,
+      "position": [
+        0.2746547509975219,
+        0.0007541946087715072,
+        -8.844696442578126e-06
+      ],
+      "air_position": [
+        0.2746547509975219,
+        0.0007541946087715072,
+        -8.844696442578126e-06
+      ],
+      "physical": [
+        -2.725683082286918,
+        -1.9991513289889038,
+        0.16519115530355738
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 55.91,
+      "stage": 0,
+      "position": [
+        0.27464696317437937,
+        0.0007850444520871229,
+        -8.730677156620903e-06
+      ],
+      "air_position": [
+        0.27464696317437937,
+        0.0007850444520871229,
+        -8.730677156620903e-06
+      ],
+      "physical": [
+        -2.725672812058928,
+        -1.99910705230594,
+        0.16513839772447
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 56.42,
+      "stage": 0,
+      "position": [
+        0.2746418199974781,
+        0.0008537322879877346,
+        8.414463320963184e-06
+      ],
+      "air_position": [
+        0.2746418199974781,
+        0.0008537322879877346,
+        8.414463320963184e-06
+      ],
+      "physical": [
+        -2.725674673939645,
+        -1.9990364364443642,
+        0.16514120256436718
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 56.92,
+      "stage": 0,
+      "position": [
+        0.27463976393794065,
+        0.0009406455660066034,
+        -5.461945815754543e-05
+      ],
+      "air_position": [
+        0.27463976393794065,
+        0.0009406455660066034,
+        -5.461945815754543e-05
+      ],
+      "physical": [
+        -2.725711963812936,
+        -1.9989628110247335,
+        0.16518306748717038
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 57.42,
+      "stage": 0,
+      "position": [
+        0.274613241210793,
+        0.0009753019104955748,
+        -9.753022140734924e-06
+      ],
+      "air_position": [
+        0.274613241210793,
+        0.0009753019104955748,
+        -9.753022140734924e-06
+      ],
+      "physical": [
+        -2.7257245920736466,
+        -1.9989302216871796,
+        0.16519024697785928
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 57.92,
+      "stage": 0,
+      "position": [
+        0.27458043288026807,
+        0.001080531402064699,
+        5.006002294277723e-06
+      ],
+      "air_position": [
+        0.27458043288026807,
+        0.001080531402064699,
+        5.006002294277723e-06
+      ],
+      "physical": [
+        -2.72573587403381,
+        -1.9987957576862296,
+        0.16513749808916522
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 58.42,
+      "stage": 0,
+      "position": [
+        0.2746047708373137,
+        0.0011423429130745619,
+        -5.445079748434001e-05
+      ],
+      "air_position": [
+        0.2746047708373137,
+        0.0011423429130745619,
+        -5.445079748434001e-05
+      ],
+      "physical": [
+        -2.7257381689294498,
+        -1.9987555186587012,
+        0.16514087850949236
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 58.93,
+      "stage": 0,
+      "position": [
+        0.2745973485469398,
+        0.0012208127640656978,
+        -5.773656926773285e-05
+      ],
+      "air_position": [
+        0.2745973485469398,
+        0.0012208127640656978,
+        -5.773656926773285e-05
+      ],
+      "physical": [
+        -2.725767561792691,
+        -1.9986505015532485,
+        0.16519955390931876
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 59.43,
+      "stage": 0,
+      "position": [
+        0.2745547656486547,
+        0.0012779244319706898,
+        -1.4944570368130572e-05
+      ],
+      "air_position": [
+        0.2745547656486547,
+        0.0012779244319706898,
+        -1.4944570368130572e-05
+      ],
+      "physical": [
+        -2.725771366059502,
+        -1.998634884842066,
+        0.16514561069845807
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 59.93,
+      "stage": 0,
+      "position": [
+        0.2745547657255262,
+        0.0013239586655648676,
+        -5.476396382281257e-05
+      ],
+      "air_position": [
+        0.2745547657255262,
+        0.0013239586655648676,
+        -5.476396382281257e-05
+      ],
+      "physical": [
+        -2.7258133916219767,
+        -1.9985334650493667,
+        0.1652037387899716
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 60.43,
+      "stage": 0,
+      "position": [
+        0.27452512646973076,
+        0.0014189875083871067,
+        1.688273250459449e-05
+      ],
+      "air_position": [
+        0.27452512646973076,
+        0.0014189875083871067,
+        1.688273250459449e-05
+      ],
+      "physical": [
+        -2.7258089234128784,
+        -1.9984632375857379,
+        0.1651997809582388
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 60.93,
+      "stage": 0,
+      "position": [
+        0.27453462083477714,
+        0.0015155409808383917,
+        6.1884073693924124e-06
+      ],
+      "air_position": [
+        0.27453462083477714,
+        0.0015155409808383917,
+        6.1884073693924124e-06
+      ],
+      "physical": [
+        -2.725787176221566,
+        -1.9984038853844377,
+        0.16511602199175715
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 61.43,
+      "stage": 0,
+      "position": [
+        0.2744988354514136,
+        0.001550313613950124,
+        4.775297951453705e-06
+      ],
+      "air_position": [
+        0.2744988354514136,
+        0.001550313613950124,
+        4.775297951453705e-06
+      ],
+      "physical": [
+        -2.7258332360753466,
+        -1.9983670108059783,
+        0.16521588612265015
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 61.94,
+      "stage": 0,
+      "position": [
+        0.27451361109336536,
+        0.0015992393592403733,
+        -5.9428560783503226e-05
+      ],
+      "air_position": [
+        0.27451361109336536,
+        0.0015992393592403733,
+        -5.9428560783503226e-05
+      ],
+      "physical": [
+        -2.725847381750632,
+        -1.998301419451872,
+        0.16520564347496944
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 62.44,
+      "stage": 0,
+      "position": [
+        0.2744860800960964,
+        0.001707366080515087,
+        4.5709081159944764e-06
+      ],
+      "air_position": [
+        0.2744860800960964,
+        0.001707366080515087,
+        4.5709081159944764e-06
+      ],
+      "physical": [
+        -2.7258517531883433,
+        -1.9981981575171601,
+        0.16520457090811597
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 62.94,
+      "stage": 0,
+      "position": [
+        0.27446852939724464,
+        0.0017799336760371508,
+        3.2931983717093827e-06
+      ],
+      "air_position": [
+        0.27446852939724464,
+        0.0017799336760371508,
+        3.2931983717093827e-06
+      ],
+      "physical": [
+        -2.7258673867266565,
+        -1.9981309320884975,
+        0.1651919094144908
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 63.44,
+      "stage": 0,
+      "position": [
+        0.27449932845213676,
+        0.0018165048467125781,
+        -1.408155107741893e-05
+      ],
+      "air_position": [
+        0.27449932845213676,
+        0.0018165048467125781,
+        -1.408155107741893e-05
+      ],
+      "physical": [
+        -2.7258586297147174,
+        -1.9980569640319281,
+        0.16520206821143238
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 63.95,
+      "stage": 0,
+      "position": [
+        0.27447624011133853,
+        0.0018805717486688228,
+        -6.076746635556851e-05
+      ],
+      "air_position": [
+        0.27447624011133853,
+        0.0018805717486688228,
+        -6.076746635556851e-05
+      ],
+      "physical": [
+        -2.7258814631059884,
+        -1.998007703027826,
+        0.16520169618649858
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 64.45,
+      "stage": 0,
+      "position": [
+        0.274448238557775,
+        0.001928566654410204,
+        7.167074287606212e-06
+      ],
+      "air_position": [
+        0.274448238557775,
+        0.001928566654410204,
+        7.167074287606212e-06
+      ],
+      "physical": [
+        -2.725880689467446,
+        -1.9979218193615402,
+        0.16518352692512323
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 64.95,
+      "stage": 0,
+      "position": [
+        0.2744440870574204,
+        0.0020494218919290064,
+        -1.74866038866045e-05
+      ],
+      "air_position": [
+        0.2744440870574204,
+        0.0020494218919290064,
+        -1.74866038866045e-05
+      ],
+      "physical": [
+        -2.725904398973654,
+        -1.9978380125976194,
+        0.16518780431545893
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 65.45,
+      "stage": 0,
+      "position": [
+        0.2744259601772948,
+        0.002077685880829634,
+        1.6038861324632614e-05
+      ],
+      "air_position": [
+        0.2744259601772948,
+        0.002077685880829634,
+        1.6038861324632614e-05
+      ],
+      "physical": [
+        -2.7258929002024286,
+        -1.9978314147745908,
+        0.16514577502855685
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 65.95,
+      "stage": 0,
+      "position": [
+        0.27440315990034403,
+        0.0021692401066067467,
+        4.701540282148198e-06
+      ],
+      "air_position": [
+        0.27440315990034403,
+        0.0021692401066067467,
+        4.701540282148198e-06
+      ],
+      "physical": [
+        -2.7259143463814706,
+        -1.9977311512483005,
+        0.16517959937908464
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 66.46,
+      "stage": 0,
+      "position": [
+        0.27441448893048137,
+        0.002220103079777072,
+        -1.0796220044836935e-05
+      ],
+      "air_position": [
+        0.27441448893048137,
+        0.002220103079777072,
+        -1.0796220044836935e-05
+      ],
+      "physical": [
+        -2.7259254029089095,
+        -1.997702817105236,
+        0.1652146258460721
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 66.96,
+      "stage": 0,
+      "position": [
+        0.27440034479856434,
+        0.0023049848360176526,
+        -1.748402912474245e-05
+      ],
+      "air_position": [
+        0.27440034479856434,
+        0.0023049848360176526,
+        -1.748402912474245e-05
+      ],
+      "physical": [
+        -2.7259382920138977,
+        -1.9976126152882663,
+        0.16520820578756845
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 67.46,
+      "stage": 0,
+      "position": [
+        0.27439942966377495,
+        0.0023551013028551716,
+        -6.132177346376833e-05
+      ],
+      "air_position": [
+        0.27439942966377495,
+        0.0023551013028551716,
+        -6.132177346376833e-05
+      ],
+      "physical": [
+        -2.7259592859105917,
+        -1.9975731131442311,
+        0.1652067138249076
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 67.96,
+      "stage": 0,
+      "position": [
+        0.27438181845647264,
+        0.002497615655555926,
+        -8.508207139237833e-05
+      ],
+      "air_position": [
+        0.27438181845647264,
+        0.002497615655555926,
+        -8.508207139237833e-05
+      ],
+      "physical": [
+        -2.7259562476562516,
+        -1.997401649569028,
+        0.16513467920766978
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 68.47,
+      "stage": 0,
+      "position": [
+        0.27425853752722557,
+        0.0025645901825815986,
+        -0.00011387396309231468
+      ],
+      "air_position": [
+        0.27425853752722557,
+        0.0025645901825815986,
+        -0.00011387396309231468
+      ],
+      "physical": [
+        -2.7261111752473717,
+        -1.9973121018225537,
+        0.16519263769146753
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 68.97,
+      "stage": 0,
+      "position": [
+        0.2742200443355914,
+        0.002663097723418541,
+        5.413013139395073e-05
+      ],
+      "air_position": [
+        0.2742200443355914,
+        0.002663097723418541,
+        5.413013139395073e-05
+      ],
+      "physical": [
+        -2.7261139685110707,
+        -1.997242037984928,
+        0.165251977615928
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 69.47,
+      "stage": 0,
+      "position": [
+        0.2742382085168346,
+        0.002663122186168047,
+        3.821586949336042e-05
+      ],
+      "air_position": [
+        0.2742382085168346,
+        0.002663122186168047,
+        3.821586949336042e-05
+      ],
+      "physical": [
+        -2.7261003188002952,
+        -1.9972309496346512,
+        0.16524164589433088
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 69.97,
+      "stage": 0,
+      "position": [
+        0.2742733215271461,
+        0.002784635672705811,
+        1.98021572123952e-05
+      ],
+      "air_position": [
+        0.2742733215271461,
+        0.002784635672705811,
+        1.98021572123952e-05
+      ],
+      "physical": [
+        -2.726071658025674,
+        -1.9971087508717005,
+        0.16520204181390954
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 70.47,
+      "stage": 0,
+      "position": [
+        0.2742326800725806,
+        0.0028185058809012545,
+        1.5008570461216841e-05
+      ],
+      "air_position": [
+        0.2742326800725806,
+        0.0028185058809012545,
+        1.5008570461216841e-05
+      ],
+      "physical": [
+        -2.7261148378856297,
+        -1.9970779893670625,
+        0.16520667665710032
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 70.97,
+      "stage": 0,
+      "position": [
+        0.27423245700308857,
+        0.0028909167377324527,
+        -5.823017184129753e-05
+      ],
+      "air_position": [
+        0.27423245700308857,
+        0.0028909167377324527,
+        -5.823017184129753e-05
+      ],
+      "physical": [
+        -2.7261073359335817,
+        -1.9970055772877158,
+        0.16514073287129327
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 71.48,
+      "stage": 0,
+      "position": [
+        0.2742291162275616,
+        0.0029812308245893643,
+        -5.7194235020610606e-05
+      ],
+      "air_position": [
+        0.2742291162275616,
+        0.0029812308245893643,
+        -5.7194235020610606e-05
+      ],
+      "physical": [
+        -2.726109627395817,
+        -1.9968896643139928,
+        0.16514571606556258
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 71.98,
+      "stage": 0,
+      "position": [
+        0.27423150060118556,
+        0.003134502518709915,
+        -3.685977750869651e-06
+      ],
+      "air_position": [
+        0.27423150060118556,
+        0.003134502518709915,
+        -3.685977750869651e-06
+      ],
+      "physical": [
+        -2.726104488091106,
+        -1.9968117834697412,
+        0.16520624397704314
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 72.48,
+      "stage": 0,
+      "position": [
+        0.27419044071080195,
+        0.0031747106111940904,
+        2.3644212274326337e-06
+      ],
+      "air_position": [
+        0.27419044071080195,
+        0.0031747106111940904,
+        2.3644212274326337e-06
+      ],
+      "physical": [
+        -2.7261426781170304,
+        -1.9967403676932831,
+        0.16520980871838753
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 72.98,
+      "stage": 0,
+      "position": [
+        0.27418879844545996,
+        0.0032166269654629,
+        -1.0936809683032012e-05
+      ],
+      "air_position": [
+        0.27418879844545996,
+        0.0032166269654629,
+        -1.0936809683032012e-05
+      ],
+      "physical": [
+        -2.7261522129298372,
+        -1.9966904839092794,
+        0.16520940307192145
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 73.48,
+      "stage": 0,
+      "position": [
+        0.27417501625086743,
+        0.0033009759658707265,
+        -1.7475863708482642e-05
+      ],
+      "air_position": [
+        0.27417501625086743,
+        0.0033009759658707265,
+        -1.7475863708482642e-05
+      ],
+      "physical": [
+        -2.726170100039478,
+        -1.9966169766260178,
+        0.16520160313720364
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 73.99,
+      "stage": 0,
+      "position": [
+        0.27415235589044445,
+        0.003323706441812675,
+        7.73045545710005e-06
+      ],
+      "air_position": [
+        0.27415235589044445,
+        0.003323706441812675,
+        7.73045545710005e-06
+      ],
+      "physical": [
+        -2.7261898123383386,
+        -1.9965655461636282,
+        0.1652057646760966
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 74.49,
+      "stage": 0,
+      "position": [
+        0.2901200322183684,
+        0.008480108637400691,
+        -4.930165379400664e-05
+      ],
+      "air_position": [
+        0.2901200322183684,
+        0.008480108637400691,
+        -4.930165379400664e-05
+      ],
+      "physical": [
+        -2.707808635445843,
+        -1.9907982079272115,
+        0.16517015723680897
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 74.99,
+      "stage": 0,
+      "position": [
+        0.3804719718840235,
+        0.028666627524349637,
+        -5.4902617380489516e-05
+      ],
+      "air_position": [
+        0.3804719718840235,
+        0.028666627524349637,
+        -5.4902617380489516e-05
+      ],
+      "physical": [
+        -2.622237850718026,
+        -1.97171691153923,
+        0.1652295982826154
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 75.49,
+      "stage": 0,
+      "position": [
+        0.45118634401538626,
+        0.04500160619204987,
+        -1.3224851930643267e-05
+      ],
+      "air_position": [
+        0.45118634401538626,
+        0.04500160619204987,
+        -1.3224851930643267e-05
+      ],
+      "physical": [
+        -2.5422084269956735,
+        -1.953170016671122,
+        0.16520170051585667
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 75.99,
+      "stage": 0,
+      "position": [
+        0.5424119418477205,
+        0.06667488711365345,
+        -7.434360113106608e-06
+      ],
+      "air_position": [
+        0.5424119418477205,
+        0.06667488711365345,
+        -7.434360113106608e-06
+      ],
+      "physical": [
+        -2.45634855919582,
+        -1.9328787223137487,
+        0.16517516748778566
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 76.5,
+      "stage": 0,
+      "position": [
+        0.6134265180172034,
+        0.08334335418341522,
+        -3.8370445722107904e-05
+      ],
+      "air_position": [
+        0.6134265180172034,
+        0.08334335418341522,
+        -3.8370445722107904e-05
+      ],
+      "physical": [
+        -2.3822122898348246,
+        -1.9154368842485703,
+        0.16517252618968933
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 77.0,
+      "stage": 0,
+      "position": [
+        0.6949415682234703,
+        0.10085695071781452,
+        -1.8000555965708154e-05
+      ],
+      "air_position": [
+        0.6949415682234703,
+        0.10085695071781452,
+        -1.8000555965708154e-05
+      ],
+      "physical": [
+        -2.301484476153538,
+        -1.8982922583016788,
+        0.16509253106087388
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 77.5,
+      "stage": 0,
+      "position": [
+        0.7767245855564766,
+        0.1154343768059718,
+        -6.60645405676924e-05
+      ],
+      "air_position": [
+        0.7767245855564766,
+        0.1154343768059718,
+        -6.60645405676924e-05
+      ],
+      "physical": [
+        -2.218142030750627,
+        -1.883423400455905,
+        0.16515853170515327
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 78.0,
+      "stage": 0,
+      "position": [
+        0.8578811263473406,
+        0.13206745734946732,
+        -1.0411792195186287e-05
+      ],
+      "air_position": [
+        0.8578811263473406,
+        0.13206745734946732,
+        -1.0411792195186287e-05
+      ],
+      "physical": [
+        -2.1370333385293114,
+        -1.866652506587529,
+        0.16517793410221174
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 78.51,
+      "stage": 0,
+      "position": [
+        0.9177078429740518,
+        0.1443956597353933,
+        -0.00012443393428583638
+      ],
+      "air_position": [
+        0.9177078429740518,
+        0.1443956597353933,
+        -0.00012443393428583638
+      ],
+      "physical": [
+        -2.0765212784259766,
+        -1.854461123713127,
+        0.1651081195978545
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 79.01,
+      "stage": 0,
+      "position": [
+        0.9864047763869295,
+        0.1555594662114605,
+        -2.272027250796449e-06
+      ],
+      "air_position": [
+        0.9864047763869295,
+        0.1555594662114605,
+        -2.272027250796449e-06
+      ],
+      "physical": [
+        -2.0109314941231164,
+        -1.8437779516090065,
+        0.1652432153087923
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 79.51,
+      "stage": 0,
+      "position": [
+        1.0345430527602117,
+        0.15780475334008784,
+        -0.000147292079324568
+      ],
+      "air_position": [
+        1.0345430527602117,
+        0.15780475334008784,
+        -0.000147292079324568
+      ],
+      "physical": [
+        -1.9654025275921352,
+        -1.842732508701115,
+        0.1651360231424824
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 80.01,
+      "stage": 0,
+      "position": [
+        1.0445009306177562,
+        0.14491286598269676,
+        -0.00010898810350781774
+      ],
+      "air_position": [
+        1.0445009306177562,
+        0.14491286598269676,
+        -0.00010898810350781774
+      ],
+      "physical": [
+        -1.9552760818612998,
+        -1.855618439299382,
+        0.16515493561294226
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 80.52,
+      "stage": 0,
+      "position": [
+        1.0738747939003825,
+        0.15933626315010782,
+        -9.58101411145107e-05
+      ],
+      "air_position": [
+        1.0738747939003825,
+        0.15933626315010782,
+        -9.58101411145107e-05
+      ],
+      "physical": [
+        -1.9236770319046712,
+        -1.838028197973494,
+        0.1651452149444286
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 81.02,
+      "stage": 0,
+      "position": [
+        1.1306975000284798,
+        0.2156302835912116,
+        -0.00011339836022118688
+      ],
+      "air_position": [
+        1.1306975000284798,
+        0.2156302835912116,
+        -0.00011339836022118688
+      ],
+      "physical": [
+        -1.8711799135110165,
+        -1.786014844149347,
+        0.16517066410526077
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 81.52,
+      "stage": 0,
+      "position": [
+        1.1740060028102377,
+        0.27222245836471964,
+        -7.60064900014179e-05
+      ],
+      "air_position": [
+        1.1795375891273236,
+        0.28087174436191636,
+        -7.116656579664316e-05
+      ],
+      "physical": [
+        -1.8220817464978165,
+        -1.7209918902738304,
+        0.16512475212284836
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 82.02,
+      "stage": 0,
+      "position": [
+        1.2107654162747026,
+        0.3459051385601949,
+        -4.937476102229166e-05
+      ],
+      "air_position": [
+        1.2107654162747026,
+        0.3459051385601949,
+        -4.937476102229166e-05
+      ],
+      "physical": [
+        -1.7890684695708972,
+        -1.6524909628051447,
+        0.16521650494973258
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 82.52,
+      "stage": 0,
+      "position": [
+        1.228671375285544,
+        0.4266035815420181,
+        1.2309958238879148e-05
+      ],
+      "air_position": [
+        1.228671375285544,
+        0.4266035815420181,
+        1.2309958238879148e-05
+      ],
+      "physical": [
+        -1.7714536074930958,
+        -1.5717112344825557,
+        0.16517071788583665
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 83.02,
+      "stage": 0,
+      "position": [
+        1.2377566982376196,
+        0.49805636163429673,
+        -0.00010157957883040469
+      ],
+      "air_position": [
+        1.2377566982376196,
+        0.49805636163429673,
+        -0.00010157957883040469
+      ],
+      "physical": [
+        -1.7621974812332768,
+        -1.4979202209934848,
+        0.16515524680951954
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 83.53,
+      "stage": 0,
+      "position": [
+        1.24348860381041,
+        0.5702661675639996,
+        -0.00015306038796143728
+      ],
+      "air_position": [
+        1.24348860381041,
+        0.5702661675639996,
+        -0.00015306038796143728
+      ],
+      "physical": [
+        -1.7560734124235224,
+        -1.4224391579043094,
+        0.16500921219195389
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 84.03,
+      "stage": 0,
+      "position": [
+        1.25700316167823,
+        0.641692291259883,
+        -5.427838966128029e-05
+      ],
+      "air_position": [
+        1.25700316167823,
+        0.641692291259883,
+        -5.427838966128029e-05
+      ],
+      "physical": [
+        -1.7419163358893222,
+        -1.352870438663025,
+        0.16517560664276948
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 84.53,
+      "stage": 0,
+      "position": [
+        1.2737661054682867,
+        0.7012402603001524,
+        -9.998396456635528e-05
+      ],
+      "air_position": [
+        1.2737661054682867,
+        0.7012402603001524,
+        -9.998396456635528e-05
+      ],
+      "physical": [
+        -1.7250801109201461,
+        -1.2933137144317919,
+        0.16516051399524823
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 85.03,
+      "stage": 0,
+      "position": [
+        1.2870874551867812,
+        0.7508801807791629,
+        -7.58566410937328e-05
+      ],
+      "air_position": [
+        1.2870874551867812,
+        0.7508801807791629,
+        -7.58566410937328e-05
+      ],
+      "physical": [
+        -1.7128502051316314,
+        -1.247534817849652,
+        0.16510220921688762
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 85.53,
+      "stage": 0,
+      "position": [
+        1.292753910886024,
+        0.7914635542575333,
+        -1.5480264686451584e-05
+      ],
+      "air_position": [
+        1.292753910886024,
+        0.7914635542575333,
+        -1.5480264686451584e-05
+      ],
+      "physical": [
+        -1.7077576735384217,
+        -1.2082863045387564,
+        0.16518141126682062
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 86.04,
+      "stage": 0,
+      "position": [
+        1.300600836325815,
+        0.817474682029325,
+        -8.429966887599227e-05
+      ],
+      "air_position": [
+        1.300600836325815,
+        0.817474682029325,
+        -8.429966887599227e-05
+      ],
+      "physical": [
+        -1.6970333124622468,
+        -1.1786624330168705,
+        0.16513457535313875
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 86.54,
+      "stage": 0,
+      "position": [
+        1.32638149331489,
+        0.8564820207437199,
+        -3.8010437394014884e-05
+      ],
+      "air_position": [
+        1.32638149331489,
+        0.8564820207437199,
+        -3.8010437394014884e-05
+      ],
+      "physical": [
+        -1.6741439194692267,
+        -1.1438556783786984,
+        0.1651500189429111
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 87.04,
+      "stage": 0,
+      "position": [
+        1.3273344694599223,
+        0.866386731726753,
+        -2.146141851411265e-05
+      ],
+      "air_position": [
+        1.3273344694599223,
+        0.866386731726753,
+        -2.146141851411265e-05
+      ],
+      "physical": [
+        -1.6730033638245174,
+        -1.1335187918709222,
+        0.16517853858148585
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 87.54,
+      "stage": 0,
+      "position": [
+        1.327284205561529,
+        0.8663874814003754,
+        6.944838553882282e-05
+      ],
+      "air_position": [
+        1.327284205561529,
+        0.8663874814003754,
+        6.944838553882282e-05
+      ],
+      "physical": [
+        -1.6730548558023999,
+        -1.1335208488634347,
+        0.16526848407334874
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 88.05,
+      "stage": 0,
+      "position": [
+        1.3272697388246388,
+        0.8663589419990955,
+        6.073924156892174e-05
+      ],
+      "air_position": [
+        1.3272697388246388,
+        0.8663589419990955,
+        6.073924156892174e-05
+      ],
+      "physical": [
+        -1.6730703120992718,
+        -1.1335504146613737,
+        0.16525972685975604
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 88.55,
+      "stage": 0,
+      "position": [
+        1.3272507071170492,
+        0.8663181612804081,
+        5.003120668851946e-05
+      ],
+      "air_position": [
+        1.3272507071170492,
+        0.8663181612804081,
+        5.003120668851946e-05
+      ],
+      "physical": [
+        -1.6730871867313537,
+        -1.1335877142343842,
+        0.1652499180916755
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 89.05,
+      "stage": 0,
+      "position": [
+        1.327108522515651,
+        0.8664764003712313,
+        1.8014132413327055e-05
+      ],
+      "air_position": [
+        1.327108522515651,
+        0.8664764003712313,
+        1.8014132413327055e-05
+      ],
+      "physical": [
+        -1.6732293107687888,
+        -1.133429123226444,
+        0.16521801413241333
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 89.55,
+      "stage": 0,
+      "position": [
+        1.3271334432886823,
+        0.8665604191865857,
+        7.177859189588798e-05
+      ],
+      "air_position": [
+        1.3271334432886823,
+        0.8665604191865857,
+        7.177859189588798e-05
+      ],
+      "physical": [
+        -1.673203378663536,
+        -1.1333442432462,
+        0.1652710138164049
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 90.05,
+      "stage": 0,
+      "position": [
+        1.3271053605991192,
+        0.8665217784548727,
+        6.177141199401048e-05
+      ],
+      "air_position": [
+        1.3271053605991192,
+        0.8665217784548727,
+        6.177141199401048e-05
+      ],
+      "physical": [
+        -1.673232224790943,
+        -1.1333833308094168,
+        0.16526187456778618
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 90.56,
+      "stage": 0,
+      "position": [
+        1.327090751141817,
+        0.8664802083694391,
+        5.0069404050459565e-05
+      ],
+      "air_position": [
+        1.327090862566712,
+        0.8664844578056587,
+        5.167920169510398e-05
+      ],
+      "physical": [
+        -1.6732471036641334,
+        -1.1334234097244529,
+        0.16525081947374778
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 91.06,
+      "stage": 0,
+      "position": [
+        1.32705689462369,
+        0.8664873875847541,
+        7.336934336318879e-05
+      ],
+      "air_position": [
+        1.32705689462369,
+        0.8664873875847541,
+        7.336934336318879e-05
+      ],
+      "physical": [
+        -1.6732845178425508,
+        -1.1334192210393719,
+        0.1652744060137143
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 91.56,
+      "stage": 0,
+      "position": [
+        1.3270354492896665,
+        0.8664533477285502,
+        6.281285976879325e-05
+      ],
+      "air_position": [
+        1.3270354492896665,
+        0.8664533477285502,
+        6.281285976879325e-05
+      ],
+      "physical": [
+        -1.6733019702935312,
+        -1.1334514164371015,
+        0.16526302607997265
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 92.06,
+      "stage": 0,
+      "position": [
+        1.3270160999811331,
+        0.8664172649960447,
+        5.352442618640485e-05
+      ],
+      "air_position": [
+        1.3270160999811331,
+        0.8664172649960447,
+        5.352442618640485e-05
+      ],
+      "physical": [
+        -1.6733220942221263,
+        -1.1334894658457635,
+        0.16525319425324758
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 92.57,
+      "stage": 0,
+      "position": [
+        1.3270514017838573,
+        0.8663905060446709,
+        -0.0001654285778914938
+      ],
+      "air_position": [
+        1.3270152181586026,
+        0.8663925277139446,
+        4.338097323086654e-05
+      ],
+      "physical": [
+        -1.673313086850044,
+        -1.133511864477904,
+        0.16514185763917275
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 93.07,
+      "stage": 0,
+      "position": [
+        1.3269023982311638,
+        0.8665470218994413,
+        5.6671711721481555e-05
+      ],
+      "air_position": [
+        1.3269023982311638,
+        0.8665470218994413,
+        5.6671711721481555e-05
+      ],
+      "physical": [
+        -1.6733915836302604,
+        -1.1333599804614758,
+        0.16519969548159763
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 93.57,
+      "stage": 0,
+      "position": [
+        1.3268863911305275,
+        0.86665443952323,
+        7.209638872722468e-05
+      ],
+      "air_position": [
+        1.3268863911305275,
+        0.86665443952323,
+        7.209638872722468e-05
+      ],
+      "physical": [
+        -1.673452018392071,
+        -1.1332535418012961,
+        0.16527131164329156
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 94.08,
+      "stage": 0,
+      "position": [
+        1.326868128304323,
+        0.8666180327088039,
+        6.176923371745136e-05
+      ],
+      "air_position": [
+        1.326868128304323,
+        0.8666180327088039,
+        6.176923371745136e-05
+      ],
+      "physical": [
+        -1.6734714197186613,
+        -1.1332903642849534,
+        0.16526105247389522
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 94.58,
+      "stage": 0,
+      "position": [
+        1.3268538014373386,
+        0.866580940625305,
+        5.1677439790218105e-05
+      ],
+      "air_position": [
+        1.3268538014373386,
+        0.866580940625305,
+        5.1677439790218105e-05
+      ],
+      "physical": [
+        -1.6734841231069433,
+        -1.1333259299950522,
+        0.16525118808171518
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 95.08,
+      "stage": 0,
+      "position": [
+        1.3268667119221058,
+        0.8666171684823405,
+        -5.369518596426426e-05
+      ],
+      "air_position": [
+        1.3268667119221058,
+        0.8666171684823405,
+        -5.369518596426426e-05
+      ],
+      "physical": [
+        -1.6734912534944928,
+        -1.1333132856850636,
+        0.16521214039487916
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 95.58,
+      "stage": 0,
+      "position": [
+        1.326813176950486,
+        0.8666286568299305,
+        6.79247647853154e-05
+      ],
+      "air_position": [
+        1.3268104953693276,
+        0.8666235185835232,
+        6.643892336832824e-05
+      ],
+      "physical": [
+        -1.673527337915112,
+        -1.133282005014152,
+        0.1652664389233683
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 96.09,
+      "stage": 0,
+      "position": [
+        1.3267922550792162,
+        0.8665916318657013,
+        5.820788546999356e-05
+      ],
+      "air_position": [
+        1.3267922550792162,
+        0.8665916318657013,
+        5.820788546999356e-05
+      ],
+      "physical": [
+        -1.6735464262157247,
+        -1.1333161216796495,
+        0.16525764203346677
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 96.59,
+      "stage": 0,
+      "position": [
+        1.3267877173061216,
+        0.8665590034262364,
+        4.718993188396192e-05
+      ],
+      "air_position": [
+        1.3267877173061216,
+        0.8665590034262364,
+        4.718993188396192e-05
+      ],
+      "physical": [
+        -1.673550496431764,
+        -1.133345568616877,
+        0.16524773752747698
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 97.09,
+      "stage": 0,
+      "position": [
+        1.3267814048530349,
+        0.866570478968755,
+        7.283891379898655e-05
+      ],
+      "air_position": [
+        1.3267814048530349,
+        0.866570478968755,
+        7.283891379898655e-05
+      ],
+      "physical": [
+        -1.6735564284314048,
+        -1.13333504462892,
+        0.165272838913799
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 97.59,
+      "stage": 0,
+      "position": [
+        1.3267594307554371,
+        0.8665282599350533,
+        6.111297848111763e-05
+      ],
+      "air_position": [
+        1.3267594307554371,
+        0.8665282599350533,
+        6.111297848111763e-05
+      ],
+      "physical": [
+        -1.6735786526596286,
+        -1.1333776775344446,
+        0.165261012171243
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 98.09,
+      "stage": 0,
+      "position": [
+        1.326749018205643,
+        0.8664883003654387,
+        4.888455502408129e-05
+      ],
+      "air_position": [
+        1.326749018205643,
+        0.8664883003654387,
+        4.888455502408129e-05
+      ],
+      "physical": [
+        -1.6735888150787968,
+        -1.1334172232322366,
+        0.1652488845550241
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 98.59,
+      "stage": 0,
+      "position": [
+        1.3267465332487063,
+        0.86648569480677,
+        -5.218394834323459e-05
+      ],
+      "air_position": [
+        1.3267465332487063,
+        0.86648569480677,
+        -5.218394834323459e-05
+      ],
+      "physical": [
+        -1.673562710865709,
+        -1.1334259688207649,
+        0.16504556626957353
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 99.1,
+      "stage": 0,
+      "position": [
+        1.3266540626382903,
+        0.8666284106918948,
+        4.825365829595751e-05
+      ],
+      "air_position": [
+        1.3266540626382903,
+        0.8666284106918948,
+        4.825365829595751e-05
+      ],
+      "physical": [
+        -1.673686133348002,
+        -1.1332778564946782,
+        0.1652509427033676
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 99.6,
+      "stage": 0,
+      "position": [
+        1.3266069861475742,
+        0.8666334500386084,
+        6.704908997477721e-05
+      ],
+      "air_position": [
+        1.3266069861475742,
+        0.8666334500386084,
+        6.704908997477721e-05
+      ],
+      "physical": [
+        -1.6737323634583021,
+        -1.1332752565222157,
+        0.1652660112761147
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 100.11,
+      "stage": 0,
+      "position": [
+        1.326585481713859,
+        0.8665948101907416,
+        5.6221476054441055e-05
+      ],
+      "air_position": [
+        1.326585481713859,
+        0.8665948101907416,
+        5.6221476054441055e-05
+      ],
+      "physical": [
+        -1.6737530816299315,
+        -1.1333118619539155,
+        0.16525593987268933
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 100.61,
+      "stage": 0,
+      "position": [
+        1.3265773909647918,
+        0.8665673526914743,
+        4.992993813837665e-05
+      ],
+      "air_position": [
+        1.3265773909647918,
+        0.8665673526914743,
+        4.992993813837665e-05
+      ],
+      "physical": [
+        -1.6737442100053948,
+        -1.1333428493033884,
+        0.16521642830592154
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 101.11,
+      "stage": 0,
+      "position": [
+        1.3264413058928723,
+        0.8666656541804156,
+        5.832260533095157e-05
+      ],
+      "air_position": [
+        1.3264413058928723,
+        0.8666656541804156,
+        5.832260533095157e-05
+      ],
+      "physical": [
+        -1.6738955728454452,
+        -1.1332381441416832,
+        0.16525882151666638
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 101.62,
+      "stage": 0,
+      "position": [
+        1.326437195725459,
+        0.8666381774816551,
+        2.1799316016035686e-05
+      ],
+      "air_position": [
+        1.326437195725459,
+        0.8666381774816551,
+        2.1799316016035686e-05
+      ],
+      "physical": [
+        -1.673945530604247,
+        -1.1332343139117542,
+        0.16521524838053123
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 102.13,
+      "stage": 0,
+      "position": [
+        1.326379750602302,
+        0.8666389818482658,
+        6.608871491703416e-05
+      ],
+      "air_position": [
+        1.326379750602302,
+        0.8666389818482658,
+        6.608871491703416e-05
+      ],
+      "physical": [
+        -1.6739589444727403,
+        -1.1332683119343623,
+        0.16526551924461147
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 102.63,
+      "stage": 0,
+      "position": [
+        1.326357898681049,
+        0.8666003319261182,
+        5.541109061661664e-05
+      ],
+      "air_position": [
+        1.326357898681049,
+        0.8666003319261182,
+        5.541109061661664e-05
+      ],
+      "physical": [
+        -1.6739819311089035,
+        -1.133309680835427,
+        0.16525423638242442
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 103.13,
+      "stage": 0,
+      "position": [
+        1.3263729441325454,
+        0.8665646260100603,
+        -8.386636222627863e-05
+      ],
+      "air_position": [
+        1.3263729441325454,
+        0.8665646260100603,
+        -8.386636222627863e-05
+      ],
+      "physical": [
+        -1.673990602690054,
+        -1.1333054616887464,
+        0.16502104993814945
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 103.63,
+      "stage": 0,
+      "position": [
+        1.3262506863043353,
+        0.8667296596841306,
+        4.758082991851431e-05
+      ],
+      "air_position": [
+        1.3262506863043353,
+        0.8667296596841306,
+        4.758082991851431e-05
+      ],
+      "physical": [
+        -1.674089131533845,
+        -1.1331697303933022,
+        0.1652537061138346
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 104.13,
+      "stage": 0,
+      "position": [
+        1.326204800907966,
+        0.8667349841131897,
+        6.622548816173635e-05
+      ],
+      "air_position": [
+        1.326204800907966,
+        0.8667349841131897,
+        6.622548816173635e-05
+      ],
+      "physical": [
+        -1.6741328669413762,
+        -1.1331701881125056,
+        0.16526634041719637
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 104.64,
+      "stage": 0,
+      "position": [
+        1.3261830076346512,
+        0.866696343563637,
+        5.552141599378391e-05
+      ],
+      "air_position": [
+        1.3261830076346512,
+        0.866696343563637,
+        5.552141599378391e-05
+      ],
+      "physical": [
+        -1.674155436357972,
+        -1.1332103732307488,
+        0.16525520480987738
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 105.14,
+      "stage": 0,
+      "position": [
+        1.3262008622659218,
+        0.8666543103625458,
+        -2.6865664556730007e-05
+      ],
+      "air_position": [
+        1.3262008622659218,
+        0.8666543103625458,
+        -2.6865664556730007e-05
+      ],
+      "physical": [
+        -1.674140055169643,
+        -1.133239620116997,
+        0.16501464133190816
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 105.64,
+      "stage": 0,
+      "position": [
+        1.3260905473048687,
+        0.8668320346946048,
+        4.4255793455030834e-05
+      ],
+      "air_position": [
+        1.3260905473048687,
+        0.8668320346946048,
+        4.4255793455030834e-05
+      ],
+      "physical": [
+        -1.6742461931797232,
+        -1.1330729859872855,
+        0.16524276138917432
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 106.14,
+      "stage": 0,
+      "position": [
+        1.3260395188176026,
+        0.8668432316763096,
+        6.952077699690085e-05
+      ],
+      "air_position": [
+        1.3260395188176026,
+        0.8668432316763096,
+        6.952077699690085e-05
+      ],
+      "physical": [
+        -1.6742993166392361,
+        -1.133064672739722,
+        0.1652686727986905
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 106.64,
+      "stage": 0,
+      "position": [
+        1.3260200746735695,
+        0.8668057351607835,
+        5.8184337613703674e-05
+      ],
+      "air_position": [
+        1.3260200746735695,
+        0.8668057351607835,
+        5.8184337613703674e-05
+      ],
+      "physical": [
+        -1.6743198231785215,
+        -1.133103193946662,
+        0.16525731580972575
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 107.14,
+      "stage": 0,
+      "position": [
+        1.3260084784826442,
+        0.8667644993764104,
+        4.5189701852424435e-05
+      ],
+      "air_position": [
+        1.3260084784826442,
+        0.8667644993764104,
+        4.5189701852424435e-05
+      ],
+      "physical": [
+        -1.6743292397782599,
+        -1.1331412925446893,
+        0.1652448799883969
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 107.64,
+      "stage": 0,
+      "position": [
+        1.3259245932242067,
+        0.8669315250515669,
+        4.0818044784965424e-05
+      ],
+      "air_position": [
+        1.3259245932242067,
+        0.8669315250515669,
+        4.0818044784965424e-05
+      ],
+      "physical": [
+        -1.6744120003776597,
+        -1.13297004407856,
+        0.16522669641574253
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 108.15,
+      "stage": 0,
+      "position": [
+        1.325870131462254,
+        0.8669380972490913,
+        6.817967359051824e-05
+      ],
+      "air_position": [
+        1.325870131462254,
+        0.8669380972490913,
+        6.817967359051824e-05
+      ],
+      "physical": [
+        -1.6744677018221856,
+        -1.1329674263485838,
+        0.1652681796735905
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 108.65,
+      "stage": 0,
+      "position": [
+        1.325855746219373,
+        0.8669101399815946,
+        5.965500112151134e-05
+      ],
+      "air_position": [
+        1.325855746219373,
+        0.8669101399815946,
+        5.965500112151134e-05
+      ],
+      "physical": [
+        -1.6744827443275512,
+        -1.1329965040532364,
+        0.16525935449534754
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 109.15,
+      "stage": 0,
+      "position": [
+        1.3258403971103003,
+        0.8668753880810899,
+        5.023837515238938e-05
+      ],
+      "air_position": [
+        1.3258403971103003,
+        0.8668753880810899,
+        5.023837515238938e-05
+      ],
+      "physical": [
+        -1.6744977226710465,
+        -1.1330324835353782,
+        0.16524944101239222
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 109.65,
+      "stage": 0,
+      "position": [
+        1.3257628563020922,
+        0.8669745270600514,
+        -4.111125008766925e-05
+      ],
+      "air_position": [
+        1.3257628563020922,
+        0.8669745270600514,
+        -4.111125008766925e-05
+      ],
+      "physical": [
+        -1.6745877333898007,
+        -1.1329402170739076,
+        0.16516892482782536
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 110.15,
+      "stage": 0,
+      "position": [
+        1.325760799196573,
+        0.8670224728257996,
+        1.7880532617239875e-05
+      ],
+      "air_position": [
+        1.325760799196573,
+        0.8670224728257996,
+        1.7880532617239875e-05
+      ],
+      "physical": [
+        -1.6745799853801293,
+        -1.1328850656724698,
+        0.1651776902870548
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 110.66,
+      "stage": 0,
+      "position": [
+        1.3256997984039194,
+        0.8670288790373716,
+        6.538298889569027e-05
+      ],
+      "air_position": [
+        1.3256997984039194,
+        0.8670288790373716,
+        6.538298889569027e-05
+      ],
+      "physical": [
+        -1.6746385532680987,
+        -1.1328777019054583,
+        0.1652650463007889
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 111.16,
+      "stage": 0,
+      "position": [
+        1.3256783249389175,
+        0.8669904145333768,
+        5.4724420513171945e-05
+      ],
+      "air_position": [
+        1.3256783249389175,
+        0.8669904145333768,
+        5.4724420513171945e-05
+      ],
+      "physical": [
+        -1.6746595083455222,
+        -1.1329151090642984,
+        0.16525472442051317
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 111.66,
+      "stage": 0,
+      "position": [
+        1.3256744448090902,
+        0.8669638218630592,
+        4.5823210819126436e-05
+      ],
+      "air_position": [
+        1.3256744448090902,
+        0.8669638218630592,
+        4.5823210819126436e-05
+      ],
+      "physical": [
+        -1.6746632325412676,
+        -1.1329421808552516,
+        0.1652455457897661
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 112.16,
+      "stage": 0,
+      "position": [
+        1.3255374798130903,
+        0.8671237716182207,
+        -8.398114934811407e-05
+      ],
+      "air_position": [
+        1.3255374798130903,
+        0.8671237716182207,
+        -8.398114934811407e-05
+      ],
+      "physical": [
+        -1.6748088982649614,
+        -1.1327646687112984,
+        0.16521079595907118
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 112.66,
+      "stage": 0,
+      "position": [
+        1.325557289400223,
+        0.8671493253944957,
+        -4.5589711094112806e-05
+      ],
+      "air_position": [
+        1.325557289400223,
+        0.8671493253944957,
+        -4.5589711094112806e-05
+      ],
+      "physical": [
+        -1.6747914146855525,
+        -1.1327292869809344,
+        0.1651992395624438
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 113.16,
+      "stage": 0,
+      "position": [
+        1.3243575156179817,
+        0.8688536232606265,
+        -2.4780686994491097e-06
+      ],
+      "air_position": [
+        1.324451181924304,
+        0.8687177283129437,
+        9.538840661807435e-06
+      ],
+      "physical": [
+        -1.6758949010046116,
+        -1.1311611920830285,
+        0.16517486323562394
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 113.66,
+      "stage": 0,
+      "position": [
+        1.3244447716151633,
+        0.8688007911969342,
+        5.218878641635727e-05
+      ],
+      "air_position": [
+        1.3244447716151633,
+        0.8688007911969342,
+        5.218878641635727e-05
+      ],
+      "physical": [
+        -1.6758591065500328,
+        -1.1311172296152185,
+        0.16519759428854525
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 114.17,
+      "stage": 0,
+      "position": [
+        1.324380804490436,
+        0.8690156607968965,
+        5.6069227025376533e-05
+      ],
+      "air_position": [
+        1.324380804490436,
+        0.8690156607968965,
+        5.6069227025376533e-05
+      ],
+      "physical": [
+        -1.6759570287940038,
+        -1.1308898628007786,
+        0.16525606922702535
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 114.67,
+      "stage": 0,
+      "position": [
+        1.3244383804959154,
+        0.8690399497858868,
+        4.856023520435904e-05
+      ],
+      "air_position": [
+        1.3244383804959154,
+        0.8690399497858868,
+        4.856023520435904e-05
+      ],
+      "physical": [
+        -1.675898699606554,
+        -1.130869792305481,
+        0.16524759333463246
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 115.17,
+      "stage": 0,
+      "position": [
+        1.3236978317068928,
+        0.870134875952688,
+        -0.00017323323478311836
+      ],
+      "air_position": [
+        1.3236978317068928,
+        0.870134875952688,
+        -0.00017323323478311836
+      ],
+      "physical": [
+        -1.6765793549452983,
+        -1.1298945844383848,
+        0.1650935835946351
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 115.67,
+      "stage": 0,
+      "position": [
+        1.323934282389906,
+        0.8774531559942971,
+        -0.0002195754643924408
+      ],
+      "air_position": [
+        1.323934282389906,
+        0.8774531559942971,
+        -0.0002195754643924408
+      ],
+      "physical": [
+        -1.6764760334110949,
+        -1.1219762291175837,
+        0.16513348621500962
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 116.17,
+      "stage": 0,
+      "position": [
+        1.3319259357191566,
+        0.8963096720997781,
+        -3.7524403815686336e-05
+      ],
+      "air_position": [
+        1.3319259357191566,
+        0.8963096720997781,
+        -3.7524403815686336e-05
+      ],
+      "physical": [
+        -1.6687519900669199,
+        -1.104079607431093,
+        0.16515967089285014
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 116.67,
+      "stage": 0,
+      "position": [
+        1.332220421464429,
+        0.9030298528030996,
+        -3.564677331856225e-05
+      ],
+      "air_position": [
+        1.332220421464429,
+        0.9030298528030996,
+        -3.564677331856225e-05
+      ],
+      "physical": [
+        -1.6681362500460641,
+        -1.0968399996545215,
+        0.16515929079080977
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 117.18,
+      "stage": 0,
+      "position": [
+        1.3321617349948491,
+        0.9031763577572041,
+        5.6753025772363075e-05
+      ],
+      "air_position": [
+        1.3321617349948491,
+        0.9031763577572041,
+        5.6753025772363075e-05
+      ],
+      "physical": [
+        -1.6681721497528708,
+        -1.096728044662536,
+        0.16525543255932545
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 117.68,
+      "stage": 0,
+      "position": [
+        1.332189748810984,
+        0.9031847514695106,
+        4.658543767427359e-05
+      ],
+      "air_position": [
+        1.332189748810984,
+        0.9031847514695106,
+        4.658543767427359e-05
+      ],
+      "physical": [
+        -1.6681460354588402,
+        -1.096720049979584,
+        0.16524571675978622
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 118.18,
+      "stage": 0,
+      "position": [
+        1.3322723170513753,
+        0.9031860947143434,
+        -5.9541597574652716e-05
+      ],
+      "air_position": [
+        1.3322723170513753,
+        0.9031860947143434,
+        -5.9541597574652716e-05
+      ],
+      "physical": [
+        -1.6680751463716774,
+        -1.0966873197975262,
+        0.1651354143649612
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 118.68,
+      "stage": 0,
+      "position": [
+        1.33218805437685,
+        0.9033651748575486,
+        1.8168696048759259e-06
+      ],
+      "air_position": [
+        1.33218805437685,
+        0.9033651748575486,
+        1.8168696048759259e-06
+      ],
+      "physical": [
+        -1.6681517554802918,
+        -1.096525274335465,
+        0.16520146872407157
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 119.19,
+      "stage": 0,
+      "position": [
+        1.3322016575421338,
+        0.9033731005347421,
+        5.7757990207962795e-05
+      ],
+      "air_position": [
+        1.3322016575421338,
+        0.9033731005347421,
+        5.7757990207962795e-05
+      ],
+      "physical": [
+        -1.6681343466903567,
+        -1.096532581778875,
+        0.16525706774992277
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 119.69,
+      "stage": 0,
+      "position": [
+        1.3322232853348475,
+        0.903369021543077,
+        4.788659137090756e-05
+      ],
+      "air_position": [
+        1.3322232853348475,
+        0.903369021543077,
+        4.788659137090756e-05
+      ],
+      "physical": [
+        -1.6681137814329758,
+        -1.0965367789630887,
+        0.16524743373178566
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 120.19,
+      "stage": 0,
+      "position": [
+        1.3322439835832787,
+        0.903365055165183,
+        3.5045371088504584e-05
+      ],
+      "air_position": [
+        1.3322439835832787,
+        0.903365055165183,
+        3.5045371088504584e-05
+      ],
+      "physical": [
+        -1.6680933938510265,
+        -1.096540587354079,
+        0.16523459732888449
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 120.69,
+      "stage": 0,
+      "position": [
+        1.3322391677197583,
+        0.9035744031816625,
+        2.147552558701138e-06
+      ],
+      "air_position": [
+        1.3322391677197583,
+        0.9035744031816625,
+        2.147552558701138e-06
+      ],
+      "physical": [
+        -1.6680820933107736,
+        -1.0963817957380768,
+        0.16520782396011738
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 121.19,
+      "stage": 0,
+      "position": [
+        1.3321861054565145,
+        0.9036959360896833,
+        -7.277669045023527e-05
+      ],
+      "air_position": [
+        1.3321861054565145,
+        0.9036959360896833,
+        -7.277669045023527e-05
+      ],
+      "physical": [
+        -1.6681307015640738,
+        -1.0961927453210625,
+        0.1652171238025623
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 121.69,
+      "stage": 0,
+      "position": [
+        1.3441246922347414,
+        0.9095699242203368,
+        -2.5197388232922613e-05
+      ],
+      "air_position": [
+        1.3441246922347414,
+        0.9095699242203368,
+        -2.5197388232922613e-05
+      ],
+      "physical": [
+        -1.6527694959010089,
+        -1.0889028113478776,
+        0.1651431676261565
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 122.2,
+      "stage": 0,
+      "position": [
+        1.40608742860462,
+        0.9354023954759161,
+        -5.491689651430931e-05
+      ],
+      "air_position": [
+        1.40608742860462,
+        0.9354023954759161,
+        -5.491689651430931e-05
+      ],
+      "physical": [
+        -1.5862745779368495,
+        -1.061039788078624,
+        0.1651977913241444
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 122.7,
+      "stage": 0,
+      "position": [
+        1.4738416890574384,
+        0.9759192792975372,
+        -9.739581219858628e-07
+      ],
+      "air_position": [
+        1.4738416890574384,
+        0.9759192792975372,
+        -9.739581219858628e-07
+      ],
+      "physical": [
+        -1.5229361088499052,
+        -1.021468005264558,
+        0.16505228169009406
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 123.2,
+      "stage": 0,
+      "position": [
+        1.4997918338999727,
+        1.0012555162403842,
+        -0.0001392995537403685
+      ],
+      "air_position": [
+        1.4997918338999727,
+        1.0012555162403842,
+        -0.0001392995537403685
+      ],
+      "physical": [
+        -1.4992375363743577,
+        -0.9971731000116879,
+        0.16506303468049696
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 123.71,
+      "stage": 0,
+      "position": [
+        1.5477878296841172,
+        1.036312829466544,
+        -6.373077672949812e-05
+      ],
+      "air_position": [
+        1.5477878296841172,
+        1.036312829466544,
+        -6.373077672949812e-05
+      ],
+      "physical": [
+        -1.4518971948986168,
+        -0.963148569668702,
+        0.1651254540170345
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 124.21,
+      "stage": 0,
+      "position": [
+        1.6105999595176181,
+        1.074787958613728,
+        -7.441061463125953e-05
+      ],
+      "air_position": [
+        1.6105999595176181,
+        1.074787958613728,
+        -7.441061463125953e-05
+      ],
+      "physical": [
+        -1.3830766274311883,
+        -0.9219615586253994,
+        0.16517731250834627
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 124.71,
+      "stage": 0,
+      "position": [
+        1.6908252920235425,
+        1.094417293927224,
+        1.0853423110884775e-05
+      ],
+      "air_position": [
+        1.6908252920235425,
+        1.094417293927224,
+        1.0853423110884775e-05
+      ],
+      "physical": [
+        -1.3087550992375234,
+        -0.9053812834875334,
+        0.16514504596716562
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 125.21,
+      "stage": 0,
+      "position": [
+        1.7715896240281102,
+        1.1088956584708223,
+        -6.840509895278402e-05
+      ],
+      "air_position": [
+        1.7715896240281102,
+        1.1088956584708223,
+        -6.840509895278402e-05
+      ],
+      "physical": [
+        -1.2302963644530391,
+        -0.8913983262289497,
+        0.16512719437752066
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 125.72,
+      "stage": 0,
+      "position": [
+        1.8518568503992083,
+        1.1282212962436085,
+        -2.9868919013312234e-05
+      ],
+      "air_position": [
+        1.8518568503992083,
+        1.1282212962436085,
+        -2.9868919013312234e-05
+      ],
+      "physical": [
+        -1.1462030171809725,
+        -0.8710857788086536,
+        0.16515380415047295
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 126.22,
+      "stage": 0,
+      "position": [
+        1.93297301765271,
+        1.146545121826111,
+        -9.89230357011095e-06
+      ],
+      "air_position": [
+        1.93297301765271,
+        1.146545121826111,
+        -9.89230357011095e-06
+      ],
+      "physical": [
+        -1.0633910079197526,
+        -0.8526815494823492,
+        0.16518717511972425
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 126.72,
+      "stage": 0,
+      "position": [
+        2.0156160228210322,
+        1.156302958428981,
+        2.197455329015774e-05
+      ],
+      "air_position": [
+        2.0156160228210322,
+        1.156302958428981,
+        2.197455329015774e-05
+      ],
+      "physical": [
+        -0.9815505532022717,
+        -0.843252757693201,
+        0.1652373211094818
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 127.23,
+      "stage": 0,
+      "position": [
+        2.0878695717195193,
+        1.1641314272525092,
+        -5.895196819390158e-05
+      ],
+      "air_position": [
+        2.0878695717195193,
+        1.1641314272525092,
+        -5.895196819390158e-05
+      ],
+      "physical": [
+        -0.9093122383358863,
+        -0.835407317273146,
+        0.16518591188090853
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 127.73,
+      "stage": 0,
+      "position": [
+        2.1709359474647028,
+        1.1728739485151427,
+        1.2807000381725997e-05
+      ],
+      "air_position": [
+        2.1709359474647028,
+        1.1728739485151427,
+        1.2807000381725997e-05
+      ],
+      "physical": [
+        -0.822199083231302,
+        -0.82636414229974,
+        0.16523327791626105
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 128.23,
+      "stage": 0,
+      "position": [
+        2.2540554829829227,
+        1.180106808335725,
+        -3.3381949109734244e-05
+      ],
+      "air_position": [
+        2.2540554829829227,
+        1.180106808335725,
+        -3.3381949109734244e-05
+      ],
+      "physical": [
+        -0.7438878729503111,
+        -0.8195557499640337,
+        0.16511977666395106
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 128.73,
+      "stage": 0,
+      "position": [
+        2.3371480972118737,
+        1.1861926192896626,
+        -6.426584800670043e-06
+      ],
+      "air_position": [
+        2.3371480972118737,
+        1.1861926192896626,
+        -6.426584800670043e-06
+      ],
+      "physical": [
+        -0.6615833528048066,
+        -0.8135985976409836,
+        0.16511230993687862
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 129.23,
+      "stage": 0,
+      "position": [
+        2.399438512271158,
+        1.190381660962102,
+        -0.00010620082103014739
+      ],
+      "air_position": [
+        2.399438512271158,
+        1.190381660962102,
+        -0.00010620082103014739
+      ],
+      "physical": [
+        -0.6000852837635999,
+        -0.8094637694945903,
+        0.16518663561708583
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 129.73,
+      "stage": 0,
+      "position": [
+        2.4514942498812275,
+        1.1931435522960399,
+        -3.6708275453767314e-05
+      ],
+      "air_position": [
+        2.4514942498812275,
+        1.1931435522960399,
+        -3.6708275453767314e-05
+      ],
+      "physical": [
+        -0.5480412449226538,
+        -0.8067078193773551,
+        0.16520092680960388
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 130.24,
+      "stage": 0,
+      "position": [
+        2.5138959446560607,
+        1.1962506732460743,
+        2.017325612294063e-05
+      ],
+      "air_position": [
+        2.5138959446560607,
+        1.1962506732460743,
+        2.017325612294063e-05
+      ],
+      "physical": [
+        -0.48403168896038157,
+        -0.8035568948009061,
+        0.16518590913401623
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 130.74,
+      "stage": 0,
+      "position": [
+        2.5971669164541216,
+        1.200025633813078,
+        -3.527940130175489e-05
+      ],
+      "air_position": [
+        2.5971669164541216,
+        1.200025633813078,
+        -3.527940130175489e-05
+      ],
+      "physical": [
+        -0.40477049162323253,
+        -0.799953801256103,
+        0.16513936166320986
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 131.24,
+      "stage": 0,
+      "position": [
+        2.670069252128844,
+        1.2025411220737405,
+        -2.7296832036186047e-05
+      ],
+      "air_position": [
+        2.670069252128844,
+        1.2025411220737405,
+        -2.7296832036186047e-05
+      ],
+      "physical": [
+        -0.32547280894977687,
+        -0.7971729707930337,
+        0.16517595862204598
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 131.74,
+      "stage": 0,
+      "position": [
+        2.7533817515831567,
+        1.2045439743543216,
+        -5.906109321149322e-05
+      ],
+      "air_position": [
+        2.7533817515831567,
+        1.2045439743543216,
+        -5.906109321149322e-05
+      ],
+      "physical": [
+        -0.24534394117970212,
+        -0.7953537941095368,
+        0.16519925112686498
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 132.24,
+      "stage": 0,
+      "position": [
+        2.836725114131559,
+        1.206114808420305,
+        -8.580886140288624e-05
+      ],
+      "air_position": [
+        2.836725114131559,
+        1.206114808420305,
+        -8.580886140288624e-05
+      ],
+      "physical": [
+        -0.16284175436048764,
+        -0.7937837143518229,
+        0.1651834568195794
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 132.74,
+      "stage": 0,
+      "position": [
+        2.9200921434895313,
+        1.207208342422594,
+        -4.263944483814952e-06
+      ],
+      "air_position": [
+        2.9200921434895313,
+        1.207208342422594,
+        -4.263944483814952e-06
+      ],
+      "physical": [
+        -0.08185425772788461,
+        -0.7927042870093274,
+        0.16513082677824603
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 133.25,
+      "stage": 0,
+      "position": [
+        2.9887661197383757,
+        1.2074580202007854,
+        -9.770103631301374e-05
+      ],
+      "air_position": [
+        2.9887661197383757,
+        1.2074580202007854,
+        -9.770103631301374e-05
+      ],
+      "physical": [
+        -0.00835114641661201,
+        -0.7924384228991449,
+        0.1651305345441917
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 133.75,
+      "stage": 0,
+      "position": [
+        3.047982387854829,
+        1.2071334696096352,
+        -1.726912777497147e-05
+      ],
+      "air_position": [
+        3.047982387854829,
+        1.2071334696096352,
+        -1.726912777497147e-05
+      ],
+      "physical": [
+        0.05087156603536265,
+        -0.7926921809733253,
+        0.16518692920777356
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 134.25,
+      "stage": 0,
+      "position": [
+        3.0667247298436715,
+        1.2074176153504452,
+        5.668562567814894e-05
+      ],
+      "air_position": [
+        3.0667247298436715,
+        1.2074176153504452,
+        5.668562567814894e-05
+      ],
+      "physical": [
+        0.06638626263634663,
+        -0.7924863173463467,
+        0.1652559126768754
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 134.76,
+      "stage": 0,
+      "position": [
+        3.0667052023888632,
+        1.2074236597044339,
+        3.7761167694383424e-05
+      ],
+      "air_position": [
+        3.0667052023888632,
+        1.2074236597044339,
+        3.7761167694383424e-05
+      ],
+      "physical": [
+        0.06636661369151603,
+        -0.7924816163598232,
+        0.16523716184002774
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 135.26,
+      "stage": 0,
+      "position": [
+        3.0667315049657686,
+        1.2075042994390854,
+        4.909064046380862e-05
+      ],
+      "air_position": [
+        3.0667311227755993,
+        1.207505108900283,
+        4.664198460242741e-05
+      ],
+      "physical": [
+        0.06639351935838042,
+        -0.7924006556628792,
+        0.16524812111839016
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 135.76,
+      "stage": 1,
+      "position": [
+        3.06671534730398,
+        1.2075251720946798,
+        -4.913026719674529e-05
+      ],
+      "air_position": [
+        3.0667253353667085,
+        1.2075313392062967,
+        -6.004379700083606e-05
+      ],
+      "physical": [
+        0.06640711708456938,
+        -0.792342643952528,
+        0.16519869947136603
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 136.26,
+      "stage": 1,
+      "position": [
+        3.0668412780770096,
+        1.207709902783859,
+        -1.4610284126706508e-05
+      ],
+      "air_position": [
+        3.0668412780770096,
+        1.207709902783859,
+        -1.4610284126706508e-05
+      ],
+      "physical": [
+        0.06650061972288561,
+        -0.7922401890364548,
+        0.1651733795659202
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 136.77,
+      "stage": 1,
+      "position": [
+        3.0668742029940472,
+        1.20778826452719,
+        4.123770763700407e-05
+      ],
+      "air_position": [
+        3.0668742029940472,
+        1.20778826452719,
+        4.123770763700407e-05
+      ],
+      "physical": [
+        0.06653648051446638,
+        -0.7921173629487274,
+        0.1652415631723601
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 137.27,
+      "stage": 1,
+      "position": [
+        3.066931627676672,
+        1.2078591941536758,
+        -1.8002919198650824e-05
+      ],
+      "air_position": [
+        3.066931627676672,
+        1.2078591941536758,
+        -1.8002919198650824e-05
+      ],
+      "physical": [
+        0.06658929651647412,
+        -0.7920694278629773,
+        0.16504379351839765
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 137.77,
+      "stage": 1,
+      "position": [
+        3.0669388198956864,
+        1.2079568830879073,
+        4.479686120274773e-05
+      ],
+      "air_position": [
+        3.0669388198956864,
+        1.2079568830879073,
+        4.479686120274773e-05
+      ],
+      "physical": [
+        0.06660057145858854,
+        -0.7919481800613476,
+        0.16524325828002023
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 138.28,
+      "stage": 1,
+      "position": [
+        3.0669797503174356,
+        1.207950734352868,
+        -3.3170467257509495e-06
+      ],
+      "air_position": [
+        3.0669797503174356,
+        1.207950734352868,
+        -3.3170467257509495e-06
+      ],
+      "physical": [
+        0.0666419170329958,
+        -0.7919547892448076,
+        0.16519668295327422
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 138.78,
+      "stage": 1,
+      "position": [
+        3.0670241161354994,
+        1.2084160859153634,
+        -0.0001449156254994255
+      ],
+      "air_position": [
+        3.067035925376501,
+        1.2084393657435564,
+        -1.2966823571922137e-05
+      ],
+      "physical": [
+        0.06667583584424594,
+        -0.7914717725705323,
+        0.1651463219655951
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    }
+  ]
+}

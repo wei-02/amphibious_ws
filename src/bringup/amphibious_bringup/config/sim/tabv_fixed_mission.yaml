@@ -1,0 +1,16 @@
+frame: tabv_map
+takeoff_height: 1.4
+segments:
+  - type: ground
+    target: [3.2, 1.2]
+    timeout: 180.0
+  - type: takeoff
+    timeout: 90.0
+  - type: air
+    target: [5.4, 1.2, 1.4]
+    timeout: 180.0
+  - type: land
+    timeout: 100.0
+  - type: ground
+    target: [6.0, 1.2]
+    timeout: 180.0

@@ -1,0 +1,58 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/Tool Properties
+    Name: Tool Properties
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: camera_init
+    Background Color: 35; 35; 35
+  Displays:
+    - Class: rviz/Grid
+      Name: Grid
+      Enabled: true
+      Plane Cell Count: 40
+    - Class: rviz/PointCloud2
+      Name: FAST-LIO Cloud
+      Enabled: true
+      Topic: /cloud_registered
+      Color Transformer: AxisColor
+      Size (m): 0.025
+      Style: Points
+    - Class: rviz/Map
+      Name: Ground Traversability
+      Enabled: true
+      Topic: /ground_nav/map
+      Alpha: 0.65
+      Color Scheme: map
+    - Class: rviz/Path
+      Name: Ground Path
+      Enabled: true
+      Topic: /ground_nav/path
+      Color: 50; 255; 80
+    - Class: rviz/Pose
+      Name: Requested Ground Goal
+      Enabled: true
+      Topic: /ground_nav/requested_goal
+      Shape: Axes
+    - Class: rviz/Odometry
+      Name: FAST-LIO Odometry
+      Enabled: true
+      Topic: /Odometry
+      Keep: 1
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/SetGoal
+      Topic: /move_base_simple/goal
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 12
+      Pitch: 0.9
+      Yaw: 0.7
+Window Geometry:
+  Width: 1200
+  Height: 800

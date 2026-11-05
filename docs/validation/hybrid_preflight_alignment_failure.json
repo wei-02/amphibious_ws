@@ -1,0 +1,4226 @@
+{
+  "start": true,
+  "start_reason": "Accepted fixed ground/takeoff/air/land/ground task; no automatic retry on fault",
+  "cancel_test": {
+    "success": true,
+    "mission": {
+      "state": "CANCELED",
+      "index": 0,
+      "segment": null,
+      "reason": "Explicit cancel; ground stopped, airborne controller holds; inspect then explicitly land",
+      "air_goal_retries": 0
+    },
+    "command": [
+      0.0,
+      0.0
+    ],
+    "armed": false
+  },
+  "final": {
+    "state": "FAULT",
+    "index": 1,
+    "segment": null,
+    "reason": "Existing flight/mode safety protection triggered",
+    "air_goal_retries": 0
+  },
+  "events": [
+    {
+      "elapsed": 12.63,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 13.84,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 47.91,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 48.81,
+      "mission": {
+        "state": "RUNNING",
+        "index": 0,
+        "segment": {
+          "type": "ground",
+          "target": [
+            3.2,
+            1.2
+          ],
+          "timeout": 180.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "GROUND_DRIVING: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 49.11,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "GROUND_IDLE: Ground control ready; waiting for a new command",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 54.84,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "STOPPING: Ground authority withdrawn; waiting for confirmed stop",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 59.96,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "TAKING_OFF: Stop confirmed; requesting flight executor",
+      "flight": "IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "elapsed": 60.56,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "TAKING_OFF: Stop confirmed; requesting flight executor",
+      "flight": "PRESTREAM: Explicit takeoff requested; streaming ground hold first"
+    },
+    {
+      "elapsed": 63.17,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "TAKING_OFF: Stop confirmed; requesting flight executor",
+      "flight": "STARTING: Requesting OFFBOARD, then arming"
+    },
+    {
+      "elapsed": 65.48,
+      "mission": {
+        "state": "RUNNING",
+        "index": 1,
+        "segment": {
+          "type": "takeoff",
+          "target": null,
+          "timeout": 90.0
+        },
+        "reason": "Executing segment",
+        "air_goal_retries": 0
+      },
+      "hybrid": "TAKING_OFF: Stop confirmed; requesting flight executor",
+      "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned"
+    },
+    {
+      "elapsed": 71.81,
+      "mission": {
+        "state": "FAULT",
+        "index": 1,
+        "segment": null,
+        "reason": "Existing flight/mode safety protection triggered",
+        "air_goal_retries": 0
+      },
+      "hybrid": "FAULT: Flight executor failed during takeoff",
+      "flight": "FAULT: LIO/PX4 disagreement exceeds limit; check localization; holding PX4 position, land or inspect"
+    }
+  ],
+  "samples": [
+    {
+      "elapsed": 12.63,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.09281931072473526,
+        -0.0027728057466447353,
+        -0.008202491328120232
+      ],
+      "position": [
+        -0.03142072816951687,
+        -0.00925221749646323,
+        -4.92787255420013e-05
+      ],
+      "yaw": 0.519180068475873,
+      "air_position": [
+        -0.03142072816951687,
+        -0.00925221749646323,
+        -4.92787255420013e-05
+      ],
+      "physical": [
+        -3.0319189593939777,
+        -2.0090744518312356,
+        0.16506882282456312
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 13.13,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.1492735892534256,
+        -0.00881436001509428,
+        -0.007370276842266321
+      ],
+      "position": [
+        -0.031943214125212,
+        -0.00861495014461612,
+        -2.79737361459087e-05
+      ],
+      "yaw": 0.5213509583720204,
+      "air_position": [
+        -0.031943214125212,
+        -0.00861495014461612,
+        -2.79737361459087e-05
+      ],
+      "physical": [
+        -3.032473368807215,
+        -2.0084270959630417,
+        0.16515067053624752
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 13.63,
+      "stage": 0,
+      "command": [
+        0.19583952113853542,
+        0.4086555553068181
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.18705497682094574,
+        -0.014177684672176838,
+        -0.006929587572813034
+      ],
+      "position": [
+        -0.032297366258749974,
+        -0.008144895671380097,
+        -3.574664977093467e-05
+      ],
+      "yaw": 0.5229620360886077,
+      "air_position": [
+        -0.032297366258749974,
+        -0.008144895671380097,
+        -3.574664977093467e-05
+      ],
+      "physical": [
+        -3.0326840667579886,
+        -2.0078627959206896,
+        0.1651625711283616
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 14.14,
+      "stage": 0,
+      "command": [
+        0.19680311675657525,
+        0.3580746543581357
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.240601047873497,
+        -0.004106115084141493,
+        -0.007785274647176266
+      ],
+      "position": [
+        -0.004468570203891978,
+        0.009987838357325734,
+        -0.00016395571973380763
+      ],
+      "yaw": 0.5644027865493298,
+      "air_position": [
+        -0.004468570203891978,
+        0.009987838357325734,
+        -0.00016395571973380763
+      ],
+      "physical": [
+        -3.0049826053174313,
+        -1.9898332346510224,
+        0.1650360442802662
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 14.64,
+      "stage": 0,
+      "command": [
+        0.19309521329475354,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.31965601444244385,
+        0.022638268768787384,
+        -0.009924199432134628
+      ],
+      "position": [
+        0.03844843581335075,
+        0.038065269318393845,
+        1.5827102555224237e-05
+      ],
+      "yaw": 0.6186752150765631,
+      "air_position": [
+        0.03844843581335075,
+        0.038065269318393845,
+        1.5827102555224237e-05
+      ],
+      "physical": [
+        -2.9607706511427043,
+        -1.96087528919264,
+        0.16510989395033177
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 15.14,
+      "stage": 0,
+      "command": [
+        0.19561545587852008,
+        0.4195549370882723
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.3777294456958771,
+        0.048219576478004456,
+        -0.011350550688803196
+      ],
+      "position": [
+        0.08041409002711644,
+        0.06605148624774837,
+        -3.559016110171731e-05
+      ],
+      "yaw": 0.7017550601666468,
+      "air_position": [
+        0.08041409002711644,
+        0.06605148624774837,
+        -3.559016110171731e-05
+      ],
+      "physical": [
+        -2.9122436634204933,
+        -1.9286759351047298,
+        0.16514309281437112
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 15.64,
+      "stage": 0,
+      "command": [
+        0.1976776127347032,
+        0.30508332001639427
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.4277389645576477,
+        0.08890944719314575,
+        -0.012114569544792175
+      ],
+      "position": [
+        0.1387952734413739,
+        0.10798217804095708,
+        -4.819638448039232e-05
+      ],
+      "yaw": 0.8052175934759993,
+      "air_position": [
+        0.1387952734413739,
+        0.10798217804095708,
+        -4.819638448039232e-05
+      ],
+      "physical": [
+        -2.8563701533099684,
+        -1.8870905165537188,
+        0.16519141830477027
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 16.15,
+      "stage": 0,
+      "command": [
+        0.1993353537118882,
+        0.16309687226941105
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.4402344822883606,
+        0.13461802899837494,
+        -0.011579586192965508
+      ],
+      "position": [
+        0.18868573323063556,
+        0.16014527363900405,
+        -0.00014545333528812043
+      ],
+      "yaw": 0.8620876341893815,
+      "air_position": [
+        0.18868573323063556,
+        0.16014527363900405,
+        -0.00014545333528812043
+      ],
+      "physical": [
+        -2.8103086077727104,
+        -1.8378285913399115,
+        0.16505444244865805
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 16.65,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.41985949873924255,
+        0.18211592733860016,
+        -0.010328716598451138
+      ],
+      "position": [
+        0.22839062742386612,
+        0.21047793529008932,
+        -5.360525236790259e-05
+      ],
+      "yaw": 0.8800122629720701,
+      "air_position": [
+        0.22839062742386612,
+        0.21047793529008932,
+        -5.360525236790259e-05
+      ],
+      "physical": [
+        -2.772227401768272,
+        -1.7893575762544918,
+        0.1650767615996606
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 17.15,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.34513023495674133,
+        0.1784217357635498,
+        -0.011060497723519802
+      ],
+      "position": [
+        0.22584249319096036,
+        0.2126005602061856,
+        -0.0002990047698575582
+      ],
+      "yaw": 0.8105923999799456,
+      "air_position": [
+        0.22584249319096036,
+        0.2126005602061856,
+        -0.0002990047698575582
+      ],
+      "physical": [
+        -2.7746234150724924,
+        -1.7872700054354602,
+        0.16502106306381537
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 17.66,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.2873603105545044,
+        0.19787250459194183,
+        -0.013080205768346786
+      ],
+      "position": [
+        0.23316073211728472,
+        0.23203983385337107,
+        -9.522676799582352e-05
+      ],
+      "yaw": 0.6515479329746573,
+      "air_position": [
+        0.23316073211728472,
+        0.23203983385337107,
+        -9.522676799582352e-05
+      ],
+      "physical": [
+        -2.767766698654121,
+        -1.768251893179178,
+        0.16511097345335396
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 18.16,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.2654518485069275,
+        0.22830349206924438,
+        -0.01265743002295494
+      ],
+      "position": [
+        0.24024288784615447,
+        0.2567765526705715,
+        -0.0002068841087541351
+      ],
+      "yaw": 0.5108611710866888,
+      "air_position": [
+        0.24024288784615447,
+        0.2567765526705715,
+        -0.0002068841087541351
+      ],
+      "physical": [
+        -2.7603828143790707,
+        -1.7429182891800508,
+        0.1650783635329229
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 18.66,
+      "stage": 0,
+      "command": [
+        0.19482260164264642,
+        -0.4560654222056733
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.25327596068382263,
+        0.25282520055770874,
+        -0.012007148936390877
+      ],
+      "position": [
+        0.23451916035186032,
+        0.2717534283151024,
+        -9.051438626372921e-05
+      ],
+      "yaw": 0.3706123531334211,
+      "air_position": [
+        0.23451916035186032,
+        0.2717534283151024,
+        -9.051438626372921e-05
+      ],
+      "physical": [
+        -2.765263636011172,
+        -1.7265429657347773,
+        0.16509831791222648
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 19.16,
+      "stage": 0,
+      "command": [
+        0.1965042767919868,
+        -0.3744838763648941
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.3186579644680023,
+        0.28597491979599,
+        -0.011454966850578785
+      ],
+      "position": [
+        0.2806590909445706,
+        0.30077794497446436,
+        -6.344625760867917e-05
+      ],
+      "yaw": 0.25486645927502743,
+      "air_position": [
+        0.2806590909445706,
+        0.30077794497446436,
+        -6.344625760867917e-05
+      ],
+      "physical": [
+        -2.7133819116507385,
+        -1.6959082302689208,
+        0.16510178911708043
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 19.66,
+      "stage": 0,
+      "command": [
+        0.1995239172974154,
+        0.1380248820354047
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.44037342071533203,
+        0.3186102509498596,
+        -0.01068435050547123
+      ],
+      "position": [
+        0.35766085386603097,
+        0.3323850190062951,
+        -0.0001259595107950956
+      ],
+      "yaw": 0.14773854859975402,
+      "air_position": [
+        0.35766085386603097,
+        0.3323850190062951,
+        -0.0001259595107950956
+      ],
+      "physical": [
+        -2.6351985685024553,
+        -1.6651446868870907,
+        0.1651890944659818
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 20.16,
+      "stage": 0,
+      "command": [
+        0.1990351559287011,
+        0.19653201682306742
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.5421774387359619,
+        0.332470178604126,
+        -0.009446469135582447
+      ],
+      "position": [
+        0.43919738782759066,
+        0.34710713020037176,
+        -4.683995448745426e-05
+      ],
+      "yaw": 0.11960225147052281,
+      "air_position": [
+        0.43919738782759066,
+        0.34710713020037176,
+        -4.683995448745426e-05
+      ],
+      "physical": [
+        -2.5597320588044914,
+        -1.6525066642923938,
+        0.165204864049384
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 20.67,
+      "stage": 0,
+      "command": [
+        0.19912954398943852,
+        0.18666420715262655
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.6171319484710693,
+        0.3552244305610657,
+        -0.007911407388746738
+      ],
+      "position": [
+        0.5209468279764019,
+        0.360567492013065,
+        -7.879736475786825e-05
+      ],
+      "yaw": 0.15892285244860904,
+      "air_position": [
+        0.5209468279764019,
+        0.360567492013065,
+        -7.879736475786825e-05
+      ],
+      "physical": [
+        -2.481916924067052,
+        -1.6397125024354966,
+        0.1650880810112869
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 21.17,
+      "stage": 0,
+      "command": [
+        0.19703902032029583,
+        0.34457596140553975
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.6582844257354736,
+        0.38164088129997253,
+        -0.00543584069237113
+      ],
+      "position": [
+        0.5816338499262554,
+        0.37230981184150647,
+        -7.2632519624443725e-06
+      ],
+      "yaw": 0.20070155333838272,
+      "air_position": [
+        0.5816338499262554,
+        0.37230981184150647,
+        -7.2632519624443725e-06
+      ],
+      "physical": [
+        -2.412675984076632,
+        -1.6261729051907214,
+        0.16509127226947418
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 21.67,
+      "stage": 0,
+      "command": [
+        0.19768700754176502,
+        -0.30446441744603336
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.7018303871154785,
+        0.41569146513938904,
+        -0.004039577674120665
+      ],
+      "position": [
+        0.661534025439219,
+        0.3893443518019338,
+        -4.327134098910945e-05
+      ],
+      "yaw": 0.30555528557506195,
+      "air_position": [
+        0.661534025439219,
+        0.3893443518019338,
+        -4.327134098910945e-05
+      ],
+      "physical": [
+        -2.3389800096743203,
+        -1.6104767212064144,
+        0.16515672865901088
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 22.18,
+      "stage": 0,
+      "command": [
+        0.19251829703653559,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.7464433908462524,
+        0.455526739358902,
+        -0.0020692620892077684
+      ],
+      "position": [
+        0.7389014118789733,
+        0.4132441035402247,
+        -1.5332315513663652e-05
+      ],
+      "yaw": 0.3487975688748146,
+      "air_position": [
+        0.7389014118789733,
+        0.4132441035402247,
+        -1.5332315513663652e-05
+      ],
+      "physical": [
+        -2.261612623234566,
+        -1.5865769694681233,
+        0.1651846676844863
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 22.68,
+      "stage": 0,
+      "command": [
+        0.19856915599876782,
+        0.23937864224484184
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.78324955701828,
+        0.48931071162223816,
+        -0.001036236179061234
+      ],
+      "position": [
+        0.7950872731857437,
+        0.43659525797429777,
+        -0.00011059399454571572
+      ],
+      "yaw": 0.28619505869402784,
+      "air_position": [
+        0.7950872731857437,
+        0.43659525797429777,
+        -0.00011059399454571572
+      ],
+      "physical": [
+        -2.201092345678568,
+        -1.561239099642773,
+        0.1651782685202762
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 23.18,
+      "stage": 0,
+      "command": [
+        0.19031287991347012,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.8349587917327881,
+        0.5188556909561157,
+        -0.0004079581703990698
+      ],
+      "position": [
+        0.8725785653429545,
+        0.46304046348433286,
+        -5.079757358057713e-05
+      ],
+      "yaw": 0.23893322352968854,
+      "air_position": [
+        0.863019487895134,
+        0.46032094971012677,
+        -5.9461071693564516e-05
+      ],
+      "physical": [
+        -2.128662363783838,
+        -1.5369888958720743,
+        0.165235650910603
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 23.68,
+      "stage": 0,
+      "command": [
+        0.19167768108561428,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.8812316060066223,
+        0.5346238017082214,
+        -0.0007961278897710145
+      ],
+      "position": [
+        0.9209182608329419,
+        0.475483243339633,
+        -1.3860499781442881e-05
+      ],
+      "yaw": 0.302027561565822,
+      "air_position": [
+        0.9209182608329419,
+        0.475483243339633,
+        -1.3860499781442881e-05
+      ],
+      "physical": [
+        -2.0791030202848497,
+        -1.5243283411808395,
+        0.16506112487634364
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 24.18,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.9305344820022583,
+        0.5429592728614807,
+        -0.002156498609110713
+      ],
+      "position": [
+        0.9744251886950052,
+        0.4855824794131694,
+        -3.17444460130184e-05
+      ],
+      "yaw": 0.4606958815023618,
+      "air_position": [
+        0.9744251886950052,
+        0.4855824794131694,
+        -3.17444460130184e-05
+      ],
+      "physical": [
+        -2.022401062416365,
+        -1.5133588752323894,
+        0.1651547296380851
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 24.69,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.9668858051300049,
+        0.5386503338813782,
+        -0.002447834238409996
+      ],
+      "position": [
+        1.009715141285586,
+        0.48289566295390607,
+        3.333883644758562e-05
+      ],
+      "yaw": 0.6247481416089271,
+      "air_position": [
+        1.009715141285586,
+        0.48289566295390607,
+        3.333883644758562e-05
+      ],
+      "physical": [
+        -1.9915980068906387,
+        -1.5165114876829147,
+        0.16521487740571142
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 25.19,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.9701048731803894,
+        0.5223788022994995,
+        -0.0025793013628572226
+      ],
+      "position": [
+        1.0185089675563264,
+        0.47269529054378673,
+        -0.00010777696064501185
+      ],
+      "yaw": 0.7653923229802719,
+      "air_position": [
+        1.0185089675563264,
+        0.47269529054378673,
+        -0.00010777696064501185
+      ],
+      "physical": [
+        -1.9818266454985005,
+        -1.5273475858637602,
+        0.1651367510501961
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 25.69,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.960771381855011,
+        0.5083675980567932,
+        -0.0004593569610733539
+      ],
+      "position": [
+        1.0286346803679465,
+        0.4632582169954162,
+        -2.4953696038457207e-05
+      ],
+      "yaw": 0.924823960249779,
+      "air_position": [
+        1.0286346803679465,
+        0.4632582169954162,
+        -2.4953696038457207e-05
+      ],
+      "physical": [
+        -1.9719945019676082,
+        -1.536493034110306,
+        0.1650921855485072
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 26.19,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.9420520067214966,
+        0.4935865104198456,
+        0.0020967673044651747
+      ],
+      "position": [
+        1.039464319643111,
+        0.4558541744513204,
+        3.6944862895779695e-05
+      ],
+      "yaw": 1.0841197841780081,
+      "air_position": [
+        1.039464319643111,
+        0.4558541744513204,
+        3.6944862895779695e-05
+      ],
+      "physical": [
+        -1.9610497154704285,
+        -1.5439668985570276,
+        0.16523694486289578
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 26.7,
+      "stage": 0,
+      "command": [
+        0.1882956225844922,
+        0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.9303661584854126,
+        0.4930488169193268,
+        0.004136695526540279
+      ],
+      "position": [
+        1.0594875030645894,
+        0.4742393912720949,
+        -5.913641076847609e-05
+      ],
+      "yaw": 1.2436366581512508,
+      "air_position": [
+        1.0553706057729206,
+        0.46689781262558977,
+        -5.677440027572478e-05
+      ],
+      "physical": [
+        -1.9429993313195006,
+        -1.5291963297436664,
+        0.16521566778423685
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 27.2,
+      "stage": 0,
+      "command": [
+        0.19997841264504707,
+        0.029385536108123222
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.9418591260910034,
+        0.5483006834983826,
+        0.00582932960242033
+      ],
+      "position": [
+        1.0862362608339113,
+        0.5411110930961688,
+        9.926489343267675e-06
+      ],
+      "yaw": 1.3265660119405451,
+      "air_position": [
+        1.0862362608339113,
+        0.5411110930961688,
+        9.926489343267675e-06
+      ],
+      "physical": [
+        -1.9130636125404825,
+        -1.453245222792026,
+        0.1651921379388145
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 27.7,
+      "stage": 0,
+      "command": [
+        0.19968850867603863,
+        0.11163730796887039
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        0.964707612991333,
+        0.6080675721168518,
+        0.00722778495401144
+      ],
+      "position": [
+        1.105184639973674,
+        0.6219590584111533,
+        -8.28849051471986e-05
+      ],
+      "yaw": 1.330262330312643,
+      "air_position": [
+        1.105184639973674,
+        0.6219590584111533,
+        -8.28849051471986e-05
+      ],
+      "physical": [
+        -1.8951871235615902,
+        -1.3770585218098739,
+        0.16516349041468198
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 28.2,
+      "stage": 0,
+      "command": [
+        0.19997397963603203,
+        0.032262007503359946
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.003220796585083,
+        0.6723085045814514,
+        0.006011184770613909
+      ],
+      "position": [
+        1.1232076490120304,
+        0.7029721649757635,
+        1.3683757595375767e-05
+      ],
+      "yaw": 1.3419320136716397,
+      "air_position": [
+        1.1232076490120304,
+        0.7029721649757635,
+        1.3683757595375767e-05
+      ],
+      "physical": [
+        -1.8773063861015091,
+        -1.2968489080325847,
+        0.16521368375759538
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 28.71,
+      "stage": 0,
+      "command": [
+        0.19998439585101035,
+        -0.024983476060591592
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.0557701587677002,
+        0.7496748566627502,
+        0.0029833740554749966
+      ],
+      "position": [
+        1.1391463888412063,
+        0.7740049874470278,
+        -6.718305465663876e-05
+      ],
+      "yaw": 1.3436370130240287,
+      "air_position": [
+        1.1391463888412063,
+        0.7740049874470278,
+        -6.718305465663876e-05
+      ],
+      "physical": [
+        -1.859688465336706,
+        -1.2180191187420948,
+        0.16520354081358082
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 29.21,
+      "stage": 0,
+      "command": [
+        0.19972711008615648,
+        -0.10448961553266978
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.0944247245788574,
+        0.8095209002494812,
+        0.0009591827401891351
+      ],
+      "position": [
+        1.1531619617972457,
+        0.8348687436085843,
+        4.715387555170869e-06
+      ],
+      "yaw": 1.3435895007496454,
+      "air_position": [
+        1.1531619617972457,
+        0.8348687436085843,
+        4.715387555170869e-06
+      ],
+      "physical": [
+        -1.8464341584053388,
+        -1.161048447847156,
+        0.1652188468941955
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 29.72,
+      "stage": 0,
+      "command": [
+        0.19921435997400794,
+        -0.17733075582269775
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.141562819480896,
+        0.8967941403388977,
+        -0.0027323442045599222
+      ],
+      "position": [
+        1.1708078570802196,
+        0.9160273868224172,
+        -9.062783121974172e-05
+      ],
+      "yaw": 1.3136339651560391,
+      "air_position": [
+        1.1708078570802196,
+        0.9160273868224172,
+        -9.062783121974172e-05
+      ],
+      "physical": [
+        -1.82900245996839,
+        -1.080693793622275,
+        0.16519815816291594
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 30.22,
+      "stage": 0,
+      "command": [
+        0.19983353142730598,
+        -0.08160678182010495
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.175214171409607,
+        0.9718955159187317,
+        -0.005504923406988382
+      ],
+      "position": [
+        1.1892930011155292,
+        0.986222713297685,
+        6.316072485271218e-05
+      ],
+      "yaw": 1.3007660311193932,
+      "air_position": [
+        1.186516641671414,
+        0.9762107261786905,
+        6.52233372391009e-05
+      ],
+      "physical": [
+        -1.8114344992791578,
+        -1.0143685151953439,
+        0.16526329379420013
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 30.72,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.2050347328186035,
+        1.0623677968978882,
+        -0.009759686887264252
+      ],
+      "position": [
+        1.2079133514727196,
+        1.0562549119981288,
+        -0.00010298645476174151
+      ],
+      "yaw": 1.2782947673277263,
+      "air_position": [
+        1.2079133514727196,
+        1.0562549119981288,
+        -0.00010298645476174151
+      ],
+      "physical": [
+        -1.79132615644452,
+        -0.9383722870456601,
+        0.16517269409620122
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 31.22,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.2051520347595215,
+        1.1190357208251953,
+        -0.014428438618779182
+      ],
+      "position": [
+        1.2088258202354072,
+        1.100004294899898,
+        -0.00013942826253623974
+      ],
+      "yaw": 1.1395991115577562,
+      "air_position": [
+        1.2088258202354072,
+        1.100004294899898,
+        -0.00013942826253623974
+      ],
+      "physical": [
+        -1.7920018530946902,
+        -0.8996807585966135,
+        0.16502256874911778
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 31.73,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.181752324104309,
+        1.138685941696167,
+        -0.01819463260471821
+      ],
+      "position": [
+        1.1949886556763012,
+        1.1078212844857993,
+        -8.690788333358401e-05
+      ],
+      "yaw": 1.001052069608326,
+      "air_position": [
+        1.1949886556763012,
+        1.1078212844857993,
+        -8.690788333358401e-05
+      ],
+      "physical": [
+        -1.8059685178153217,
+        -0.891752276840289,
+        0.16506171621020113
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 32.23,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.1593061685562134,
+        1.154378890991211,
+        -0.02123919129371643
+      ],
+      "position": [
+        1.1812210239307113,
+        1.1190219904743668,
+        -0.00013656776004106197
+      ],
+      "yaw": 0.8442822921453578,
+      "air_position": [
+        1.1812210239307113,
+        1.1190219904743668,
+        -0.00013656776004106197
+      ],
+      "physical": [
+        -1.8205959801972795,
+        -0.879660796094798,
+        0.16509387988362056
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 32.73,
+      "stage": 0,
+      "command": [
+        0.186055054324267,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.144242763519287,
+        1.1636005640029907,
+        -0.02165967971086502
+      ],
+      "position": [
+        1.1712076149509725,
+        1.1305551674859269,
+        -9.197293324834932e-05
+      ],
+      "yaw": 0.7071247491842897,
+      "air_position": [
+        1.1712076149509725,
+        1.1305551674859269,
+        -9.197293324834932e-05
+      ],
+      "physical": [
+        -1.8294293402170099,
+        -0.8702525969187072,
+        0.16510260915882013
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 33.23,
+      "stage": 0,
+      "command": [
+        0.1934735875517201,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.180234670639038,
+        1.210652470588684,
+        -0.020702702924609184
+      ],
+      "position": [
+        1.2175636045115632,
+        1.1859665419914895,
+        -0.00011644433688387523
+      ],
+      "yaw": 0.553836402854653,
+      "air_position": [
+        1.2175636045115632,
+        1.1859665419914895,
+        -0.00011644433688387523
+      ],
+      "physical": [
+        -1.7835169294173279,
+        -0.8144139651511468,
+        0.16514201458373753
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 33.73,
+      "stage": 0,
+      "command": [
+        0.19386597333374628,
+        -0.49661417230436455
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.2309010028839111,
+        1.2597779035568237,
+        -0.018933581188321114
+      ],
+      "position": [
+        1.2704286837946035,
+        1.2362549174737403,
+        -3.036667917251379e-05
+      ],
+      "yaw": 0.413056691507016,
+      "air_position": [
+        1.2704286837946035,
+        1.2362549174737403,
+        -3.036667917251379e-05
+      ],
+      "physical": [
+        -1.7251655086478663,
+        -0.7593428207529969,
+        0.1650408039195964
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 34.24,
+      "stage": 0,
+      "command": [
+        0.0,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.2483476400375366,
+        1.2872151136398315,
+        -0.01730373315513134
+      ],
+      "position": [
+        1.297802777508964,
+        1.2676822960728233,
+        -5.2078760385168565e-05
+      ],
+      "yaw": 0.28900160019238785,
+      "air_position": [
+        1.297802777508964,
+        1.2676822960728233,
+        -5.2078760385168565e-05
+      ],
+      "physical": [
+        -1.7028907466210823,
+        -0.7298517822220917,
+        0.16506889707985076
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 34.74,
+      "stage": 0,
+      "command": [
+        0.18827878734188946,
+        -0.5
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.248265266418457,
+        1.3065599203109741,
+        -0.015889009460806847
+      ],
+      "position": [
+        1.3119284192833869,
+        1.2915479460195385,
+        -4.0911761367334876e-05
+      ],
+      "yaw": 0.13024521742326703,
+      "air_position": [
+        1.3119284192833869,
+        1.2915479460195385,
+        -4.0911761367334876e-05
+      ],
+      "physical": [
+        -1.6874349856823818,
+        -0.7077403626960469,
+        0.16513907780495218
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 35.25,
+      "stage": 0,
+      "command": [
+        0.1992105567022,
+        0.17775974749742884
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.2867521047592163,
+        1.317336916923523,
+        -0.0143046323210001
+      ],
+      "position": [
+        1.3607717722562918,
+        1.3050969474032117,
+        -0.0001546633409001824
+      ],
+      "yaw": 0.06818345845142747,
+      "air_position": [
+        1.3607717722562918,
+        1.3050969474032117,
+        -0.0001546633409001824
+      ],
+      "physical": [
+        -1.6445110899652333,
+        -0.6952991763761498,
+        0.16518946690802677
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 35.75,
+      "stage": 0,
+      "command": [
+        0.19927061580490701,
+        0.17085993809752636
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.3619699478149414,
+        1.3211085796356201,
+        -0.010737091302871704
+      ],
+      "position": [
+        1.4328583715799599,
+        1.3113616530628192,
+        -0.00010701125455302163
+      ],
+      "yaw": 0.0907177237090344,
+      "air_position": [
+        1.4328583715799599,
+        1.3113616530628192,
+        -0.00010701125455302163
+      ],
+      "physical": [
+        -1.565287697535122,
+        -0.6881735245420763,
+        0.16509481742567877
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 36.25,
+      "stage": 0,
+      "command": [
+        0.19965842893766753,
+        -0.1169048043999815
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.4445902109146118,
+        1.3275868892669678,
+        -0.007523184176534414
+      ],
+      "position": [
+        1.5151814549466633,
+        1.321705310003975,
+        9.27576333918656e-06
+      ],
+      "yaw": 0.0987016133180031,
+      "air_position": [
+        1.5151814549466633,
+        1.321705310003975,
+        9.27576333918656e-06
+      ],
+      "physical": [
+        -1.4885002406507946,
+        -0.6785023671290848,
+        0.1651951358632462
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 36.75,
+      "stage": 0,
+      "command": [
+        0.19974606424273272,
+        -0.10079474422993258
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.5504717826843262,
+        1.334643840789795,
+        -0.004554724786430597
+      ],
+      "position": [
+        1.5980167473479068,
+        1.3308675215370633,
+        1.87483509494768e-05
+      ],
+      "yaw": 0.07500436733013802,
+      "air_position": [
+        1.5980167473479068,
+        1.3308675215370633,
+        1.87483509494768e-05
+      ],
+      "physical": [
+        -1.405699562769671,
+        -0.6692739273218172,
+        0.16520809276112475
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 37.25,
+      "stage": 0,
+      "command": [
+        0.19998704807441509,
+        -0.022761428233734296
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.6509296894073486,
+        1.3414908647537231,
+        -0.0033111993689090014
+      ],
+      "position": [
+        1.6706834494188436,
+        1.336442012070823,
+        1.1620186472605099e-05
+      ],
+      "yaw": 0.06973917420331188,
+      "air_position": [
+        1.6706834494188436,
+        1.336442012070823,
+        1.1620186472605099e-05
+      ],
+      "physical": [
+        -1.3226154753507857,
+        -0.662944900633163,
+        0.16521529742844762
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 37.76,
+      "stage": 0,
+      "command": [
+        0.19998175383670924,
+        -0.027015877356036274
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.7276396751403809,
+        1.3481638431549072,
+        -0.002614695578813553
+      ],
+      "position": [
+        1.7332184119804794,
+        1.3403144396894522,
+        3.107297914771434e-05
+      ],
+      "yaw": 0.06987737067397241,
+      "air_position": [
+        1.7332184119804794,
+        1.3403144396894522,
+        3.107297914771434e-05
+      ],
+      "physical": [
+        -1.2624833851997521,
+        -0.6592156251403616,
+        0.1652041183377513
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 38.26,
+      "stage": 0,
+      "command": [
+        0.1998804054362945,
+        -0.06916834092449826
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.8092410564422607,
+        1.3589067459106445,
+        -0.0029143604915589094
+      ],
+      "position": [
+        1.795604277735266,
+        1.3448684350560753,
+        -1.6088273613296122e-05
+      ],
+      "yaw": 0.06610358348243948,
+      "air_position": [
+        1.795604277735266,
+        1.3448684350560753,
+        -1.6088273613296122e-05
+      ],
+      "physical": [
+        -1.1961125079843293,
+        -0.6541370739971842,
+        0.16516330335514198
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 38.76,
+      "stage": 0,
+      "command": [
+        0.19986316036669016,
+        -0.07398790182056222
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.8918064832687378,
+        1.3709882497787476,
+        -0.004719653632491827
+      ],
+      "position": [
+        1.878783848170443,
+        1.3508275302043606,
+        1.1042810557429505e-05
+      ],
+      "yaw": 0.05334580754428972,
+      "air_position": [
+        1.878783848170443,
+        1.3508275302043606,
+        1.1042810557429505e-05
+      ],
+      "physical": [
+        -1.1217301869430965,
+        -0.6489935428039876,
+        0.1652110428105574
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 39.26,
+      "stage": 0,
+      "command": [
+        0.1999059723769061,
+        -0.06133025083246425
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        1.9589629173278809,
+        1.3824260234832764,
+        -0.005835338030010462
+      ],
+      "position": [
+        1.930771415411819,
+        1.354063776621981,
+        -1.8081391552904336e-05
+      ],
+      "yaw": 0.04627979335982732,
+      "air_position": [
+        1.930771415411819,
+        1.354063776621981,
+        -1.8081391552904336e-05
+      ],
+      "physical": [
+        -1.060130545671042,
+        -0.6451850295215007,
+        0.16512872301995274
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 39.77,
+      "stage": 0,
+      "command": [
+        0.19984491755948797,
+        -0.07876610611004507
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.0221877098083496,
+        1.394416093826294,
+        -0.005996236111968756
+      ],
+      "position": [
+        1.993196690788438,
+        1.3573801024435428,
+        -1.0947910503017466e-06
+      ],
+      "yaw": 0.0368065614131143,
+      "air_position": [
+        1.993196690788438,
+        1.3573801024435428,
+        -1.0947910503017466e-06
+      ],
+      "physical": [
+        -1.0033409250444432,
+        -0.6422276970710489,
+        0.16511975200313775
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 40.27,
+      "stage": 0,
+      "command": [
+        0.19990060827652692,
+        -0.0630555173879206
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.1059296131134033,
+        1.410683274269104,
+        -0.005484984256327152
+      ],
+      "position": [
+        2.0764855174634524,
+        1.3607011129875624,
+        -1.9904876529419635e-05
+      ],
+      "yaw": 0.02437391128213511,
+      "air_position": [
+        2.0764855174634524,
+        1.3607011129875624,
+        -1.9904876529419635e-05
+      ],
+      "physical": [
+        -0.9240285176500866,
+        -0.6391199600207857,
+        0.16518009512347057
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 40.77,
+      "stage": 0,
+      "command": [
+        0.19978557194178745,
+        -0.09262103116057722
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.188070297241211,
+        1.4258897304534912,
+        -0.004634038545191288
+      ],
+      "position": [
+        2.1597352791737774,
+        1.3634692848672578,
+        -6.091652853812413e-07
+      ],
+      "yaw": 0.0111748195216857,
+      "air_position": [
+        2.1597352791737774,
+        1.3634692848672578,
+        -6.091652853812413e-07
+      ],
+      "physical": [
+        -0.8407787559397624,
+        -0.6363517881410903,
+        0.1651993908347146
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 41.27,
+      "stage": 0,
+      "command": [
+        0.1989100566034896,
+        -0.20889565033659918
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.262899160385132,
+        1.4396474361419678,
+        -0.0038202176801860332
+      ],
+      "position": [
+        2.2326053699355386,
+        1.366021406850785,
+        -1.2355430840604864e-05
+      ],
+      "yaw": -0.022404050445685633,
+      "air_position": [
+        2.2326053699355386,
+        1.366021406850785,
+        -1.2355430840604864e-05
+      ],
+      "physical": [
+        -0.7719060872252079,
+        -0.6339593495514462,
+        0.16517107026167077
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 41.78,
+      "stage": 0,
+      "command": [
+        0.1989815287321476,
+        -0.20192442613080674
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.3293395042419434,
+        1.4498018026351929,
+        -0.003120176261290908
+      ],
+      "position": [
+        2.2950429669857924,
+        1.3676098911975687,
+        -7.200465183390681e-05
+      ],
+      "yaw": -0.05988771968354713,
+      "air_position": [
+        2.2950429669857924,
+        1.3676098911975687,
+        -7.200465183390681e-05
+      ],
+      "physical": [
+        -0.7030719305553595,
+        -0.6322094973693005,
+        0.16515357365423308
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 42.28,
+      "stage": 0,
+      "command": [
+        0.19957857119595282,
+        -0.1298579052858349
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.4043779373168945,
+        1.4535959959030151,
+        -0.003759823739528656
+      ],
+      "position": [
+        2.378155672565366,
+        1.3646700091189004,
+        -5.745532601959813e-05
+      ],
+      "yaw": -0.09441891422334125,
+      "air_position": [
+        2.378155672565366,
+        1.3646700091189004,
+        -5.745532601959813e-05
+      ],
+      "physical": [
+        -0.6223583625481736,
+        -0.6351510638894478,
+        0.16514254467398037
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 42.78,
+      "stage": 0,
+      "command": [
+        0.19949593008401398,
+        -0.14202560292329036
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.477910041809082,
+        1.4486430883407593,
+        -0.0027024259325116873
+      ],
+      "position": [
+        2.4510045322153617,
+        1.359702253731154,
+        -3.295941645972689e-05
+      ],
+      "yaw": -0.11918007099835536,
+      "air_position": [
+        2.4510045322153617,
+        1.359702253731154,
+        -3.295941645972689e-05
+      ],
+      "physical": [
+        -0.5415058401021838,
+        -0.6407280770355053,
+        0.1651817312515225
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 43.28,
+      "stage": 0,
+      "command": [
+        0.1996790332582148,
+        -0.1133230123588026
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.540130138397217,
+        1.433655023574829,
+        -0.0018631339771673083
+      ],
+      "position": [
+        2.52360200580998,
+        1.352429412459581,
+        -1.697504201007838e-05
+      ],
+      "yaw": -0.14124236783436905,
+      "air_position": [
+        2.52360200580998,
+        1.352429412459581,
+        -1.697504201007838e-05
+      ],
+      "physical": [
+        -0.4793180466144459,
+        -0.6471446858723069,
+        0.16519174217168392
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 43.79,
+      "stage": 0,
+      "command": [
+        0.19962312506396324,
+        -0.12279956967585148
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.615492343902588,
+        1.4044864177703857,
+        -0.002109937835484743
+      ],
+      "position": [
+        2.6063808001846023,
+        1.3422817528636393,
+        -1.3294162334517856e-05
+      ],
+      "yaw": -0.1649674981570637,
+      "air_position": [
+        2.6063808001846023,
+        1.3422817528636393,
+        -1.3294162334517856e-05
+      ],
+      "physical": [
+        -0.394133234928937,
+        -0.657539320144709,
+        0.16518670583766548
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 44.29,
+      "stage": 0,
+      "command": [
+        0.19970724377843468,
+        -0.10822710774941662
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.68585467338562,
+        1.3724240064620972,
+        -0.0030470769852399826
+      ],
+      "position": [
+        2.6783207967158273,
+        1.3315897061632005,
+        -4.4610769757147395e-05
+      ],
+      "yaw": -0.18211080737845384,
+      "air_position": [
+        2.6783207967158273,
+        1.3315897061632005,
+        -4.4610769757147395e-05
+      ],
+      "physical": [
+        -0.3277173393583466,
+        -0.6673879337584098,
+        0.16519024113945416
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 44.79,
+      "stage": 0,
+      "command": [
+        0.1996838317983296,
+        -0.11247249241444673
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7545993328094482,
+        1.340579867362976,
+        -0.005259127821773291
+      ],
+      "position": [
+        2.7400121264219415,
+        1.3211558277880413,
+        -4.067182250905299e-05
+      ],
+      "yaw": -0.19884940211200863,
+      "air_position": [
+        2.7400121264219415,
+        1.3211558277880413,
+        -4.067182250905299e-05
+      ],
+      "physical": [
+        -0.2597203415250821,
+        -0.6788218883514615,
+        0.16519579292839787
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 45.29,
+      "stage": 0,
+      "command": [
+        0.199735092471784,
+        -0.10294970206451293
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.845066547393799,
+        1.299960732460022,
+        -0.00718350987881422
+      ],
+      "position": [
+        2.8218803346120658,
+        1.3057973311939506,
+        -3.6514490336508887e-06
+      ],
+      "yaw": -0.21894179669744293,
+      "air_position": [
+        2.8218803346120658,
+        1.3057973311939506,
+        -3.6514490336508887e-06
+      ],
+      "physical": [
+        -0.1755086340891402,
+        -0.6946764407351285,
+        0.16521963383714688
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 45.8,
+      "stage": 0,
+      "command": [
+        0.19972106799831368,
+        -0.10564030702243038
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.9301810264587402,
+        1.2649632692337036,
+        -0.008646748960018158
+      ],
+      "position": [
+        2.9035483014514356,
+        1.2888044145276234,
+        -3.9007926251499736e-05
+      ],
+      "yaw": -0.23809522766079425,
+      "air_position": [
+        2.9035483014514356,
+        1.2888044145276234,
+        -3.9007926251499736e-05
+      ],
+      "physical": [
+        -0.09774895910716642,
+        -0.7108674908671909,
+        0.16520434230364792
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 46.3,
+      "stage": 0,
+      "command": [
+        0.17307406035804965,
+        -0.11332275901046651
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.9993181228637695,
+        1.2388442754745483,
+        -0.010322864167392254
+      ],
+      "position": [
+        2.964093891432534,
+        1.2753451536685139,
+        -8.94268571302731e-05
+      ],
+      "yaw": -0.252484673355539,
+      "air_position": [
+        2.964093891432534,
+        1.2753451536685139,
+        -8.94268571302731e-05
+      ],
+      "physical": [
+        -0.028562188326793945,
+        -0.7263860471175814,
+        0.16513221285226096
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 46.8,
+      "stage": 0,
+      "command": [
+        0.13135778833988945,
+        -0.12476705977533119
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        3.0623960494995117,
+        1.211925745010376,
+        -0.011273695155978203
+      ],
+      "position": [
+        3.0294044660779313,
+        1.2600169606339262,
+        -5.139529515039987e-05
+      ],
+      "yaw": -0.2748338346712141,
+      "air_position": [
+        3.0294044660779313,
+        1.2600169606339262,
+        -5.139529515039987e-05
+      ],
+      "physical": [
+        0.026208650078268975,
+        -0.7391712593831211,
+        0.16518405077425435
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 47.31,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        3.0965166091918945,
+        1.193994164466858,
+        -0.010441155172884464
+      ],
+      "position": [
+        3.066905638666372,
+        1.250866197885547,
+        -8.019209235807234e-05
+      ],
+      "yaw": -0.292774417129715,
+      "air_position": [
+        3.066905638666372,
+        1.250866197885547,
+        -8.019209235807234e-05
+      ],
+      "physical": [
+        0.06640344431184192,
+        -0.7489605945976299,
+        0.16519693163183036
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 47.81,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        3.0879290103912354,
+        1.192878246307373,
+        -0.00915159098803997
+      ],
+      "position": [
+        3.066933253375075,
+        1.2510203903779211,
+        -5.260132095187553e-05
+      ],
+      "yaw": -0.2933207544098721,
+      "air_position": [
+        3.066964816187609,
+        1.2509874047925624,
+        1.2578912602867476e-05
+      ],
+      "physical": [
+        0.06643612369949994,
+        -0.7488247789058149,
+        0.1651921975532231
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 48.31,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        3.064927101135254,
+        1.2017213106155396,
+        -0.0083033237606287
+      ],
+      "position": [
+        3.0669955670580973,
+        1.2511419500594305,
+        7.787417846155664e-06
+      ],
+      "yaw": -0.29367191157019884,
+      "air_position": [
+        3.0669955670580973,
+        1.2511419500594305,
+        7.787417846155664e-06
+      ],
+      "physical": [
+        0.06646198993493277,
+        -0.7486752174298118,
+        0.16514847446851466
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 48.81,
+      "stage": 0,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        3.0225255489349365,
+        1.220622181892395,
+        -0.007780904415994883
+      ],
+      "position": [
+        3.0670187480849225,
+        1.2512943257211528,
+        -4.961300581236838e-05
+      ],
+      "yaw": -0.2942339440890145,
+      "air_position": [
+        3.0670187480849225,
+        1.2512943257211528,
+        -4.961300581236838e-05
+      ],
+      "physical": [
+        0.06651984413489385,
+        -0.748512029132065,
+        0.16519037954508375
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 49.31,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.959233045578003,
+        1.2482967376708984,
+        -0.00781500618904829
+      ],
+      "position": [
+        3.0670403788496374,
+        1.2514398552685322,
+        -5.105659585680211e-05
+      ],
+      "yaw": -0.2947784099871635,
+      "air_position": [
+        3.0670403788496374,
+        1.2514398552685322,
+        -5.105659585680211e-05
+      ],
+      "physical": [
+        0.06652634373609831,
+        -0.7483812177398161,
+        0.16514894340414316
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 49.82,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.9003212451934814,
+        1.2743932008743286,
+        -0.008343767374753952
+      ],
+      "position": [
+        3.0671377289483304,
+        1.2517292435181697,
+        1.0765240044410818e-05
+      ],
+      "yaw": -0.29608259173403007,
+      "air_position": [
+        3.0671377289483304,
+        1.2517292435181697,
+        1.0765240044410818e-05
+      ],
+      "physical": [
+        0.06659930911829118,
+        -0.7481001248156336,
+        0.1651493134965682
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 50.32,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.8382248878479004,
+        1.2993499040603638,
+        -0.01048848032951355
+      ],
+      "position": [
+        3.0671643618828726,
+        1.2518953865194615,
+        1.0087610052986196e-05
+      ],
+      "yaw": -0.29679206550682813,
+      "air_position": [
+        3.0671643618828726,
+        1.2518953865194615,
+        1.0087610052986196e-05
+      ],
+      "physical": [
+        0.06665521890450857,
+        -0.7479015106829217,
+        0.165210023187599
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 50.82,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7796638011932373,
+        1.3201119899749756,
+        -0.013518603518605232
+      ],
+      "position": [
+        3.067201712891718,
+        1.252172886965592,
+        -5.1518799826830164e-05
+      ],
+      "yaw": -0.29801098054631914,
+      "air_position": [
+        3.067201712891718,
+        1.252172886965592,
+        -5.1518799826830164e-05
+      ],
+      "physical": [
+        0.06669331457865117,
+        -0.7476295124320933,
+        0.1651491830113087
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 51.32,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.723493814468384,
+        1.3383595943450928,
+        -0.01673315279185772
+      ],
+      "position": [
+        3.067226018538811,
+        1.2522784511830818,
+        -3.679627581132383e-05
+      ],
+      "yaw": -0.29849553144169577,
+      "air_position": [
+        3.067226018538811,
+        1.2522784511830818,
+        -3.679627581132383e-05
+      ],
+      "physical": [
+        0.06672773220970146,
+        -0.7475264521703014,
+        0.16523543667097687
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 51.82,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6915268898010254,
+        1.3489112854003906,
+        -0.01956653967499733
+      ],
+      "position": [
+        3.067273336933679,
+        1.2525153253215888,
+        -1.2142287752633929e-05
+      ],
+      "yaw": -0.2994063434162578,
+      "air_position": [
+        3.067273336933679,
+        1.2525153253215888,
+        -1.2142287752633929e-05
+      ],
+      "physical": [
+        0.06674011468118854,
+        -0.7472982820554025,
+        0.16515417764943716
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 52.33,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.663022041320801,
+        1.3582109212875366,
+        -0.022429458796977997
+      ],
+      "position": [
+        3.067277758434496,
+        1.2525891273933916,
+        9.68550812951996e-06
+      ],
+      "yaw": -0.29959228932265825,
+      "air_position": [
+        3.067277758434496,
+        1.2525891273933916,
+        9.68550812951996e-06
+      ],
+      "physical": [
+        0.0667499363004412,
+        -0.7472597938267966,
+        0.1651891673592902
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 52.83,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6481523513793945,
+        1.3631739616394043,
+        -0.024362560361623764
+      ],
+      "position": [
+        3.0672729465913022,
+        1.2526913480703903,
+        -5.0096654801032314e-05
+      ],
+      "yaw": -0.2999192058497862,
+      "air_position": [
+        3.0672729465913022,
+        1.2526913480703903,
+        -5.0096654801032314e-05
+      ],
+      "physical": [
+        0.06677154518406701,
+        -0.7471276132818214,
+        0.16518990863344205
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 53.33,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6427035331726074,
+        1.3653546571731567,
+        -0.025847546756267548
+      ],
+      "position": [
+        3.0673159124208476,
+        1.252817310329075,
+        8.929550546266096e-06
+      ],
+      "yaw": -0.3004303481694615,
+      "air_position": [
+        3.0673159124208476,
+        1.252817310329075,
+        8.929550546266096e-06
+      ],
+      "physical": [
+        0.06678051691192063,
+        -0.7470185386477551,
+        0.16512633487842615
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 53.83,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6457889080047607,
+        1.3657715320587158,
+        -0.02694045379757881
+      ],
+      "position": [
+        3.067342180206037,
+        1.252957233720718,
+        -5.0292028351439644e-05
+      ],
+      "yaw": -0.3009913146530361,
+      "air_position": [
+        3.067342180206037,
+        1.252957233720718,
+        -5.0292028351439644e-05
+      ],
+      "physical": [
+        0.06684258354894936,
+        -0.7468524598210198,
+        0.1651884192184359
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 54.33,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": true,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6525943279266357,
+        1.3658084869384766,
+        -0.02857832796871662
+      ],
+      "position": [
+        3.067410992527357,
+        1.2531720128645796,
+        7.380600920536828e-06
+      ],
+      "yaw": -0.30184557034853565,
+      "air_position": [
+        3.067410992527357,
+        1.2531720128645796,
+        7.380600920536828e-06
+      ],
+      "physical": [
+        0.06688125726964149,
+        -0.7466588824380485,
+        0.16515009021690577
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 54.84,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6621556282043457,
+        1.3650493621826172,
+        -0.030392946675419807
+      ],
+      "position": [
+        3.0674833422970633,
+        1.2534638824932203,
+        7.957417530304878e-06
+      ],
+      "yaw": -0.30323682674421326,
+      "air_position": [
+        3.0674833422970633,
+        1.2534638824932203,
+        7.957417530304878e-06
+      ],
+      "physical": [
+        0.0669645276181979,
+        -0.7463560939713846,
+        0.16521071675714394
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 55.34,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.670532464981079,
+        1.3634616136550903,
+        -0.03192012757062912
+      ],
+      "position": [
+        3.067544175295562,
+        1.25376854758679,
+        7.951223102861671e-06
+      ],
+      "yaw": -0.304534860181694,
+      "air_position": [
+        3.067544175295562,
+        1.25376854758679,
+        7.951223102861671e-06
+      ],
+      "physical": [
+        0.06701203543920965,
+        -0.7460599989744532,
+        0.16514932640923294
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 55.84,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.6795520782470703,
+        1.3602502346038818,
+        -0.032136015594005585
+      ],
+      "position": [
+        3.067553076246672,
+        1.2539451423496677,
+        -5.327883438303871e-05
+      ],
+      "yaw": -0.30530343366328977,
+      "air_position": [
+        3.067553076246672,
+        1.2539451423496677,
+        -5.327883438303871e-05
+      ],
+      "physical": [
+        0.06704890274049541,
+        -0.7458512292805786,
+        0.16514743641196838
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 56.35,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.690319538116455,
+        1.3560713529586792,
+        -0.03179708495736122
+      ],
+      "position": [
+        3.0675686754124825,
+        1.2540940062738857,
+        -4.6328808865750415e-05
+      ],
+      "yaw": -0.3057886356568811,
+      "air_position": [
+        3.0675686754124825,
+        1.2540940062738857,
+        -4.6328808865750415e-05
+      ],
+      "physical": [
+        0.06707546538329513,
+        -0.7457368583586351,
+        0.1652147788097942
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 56.85,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7024290561676025,
+        1.3513489961624146,
+        -0.03129211813211441
+      ],
+      "position": [
+        3.067650193653906,
+        1.2543482020187389,
+        -5.136511694310564e-05
+      ],
+      "yaw": -0.3069677710908133,
+      "air_position": [
+        3.067650193653906,
+        1.2543482020187389,
+        -5.136511694310564e-05
+      ],
+      "physical": [
+        0.0671557411530037,
+        -0.7454771592376791,
+        0.1652090953970067
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 57.35,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.717744827270508,
+        1.3456941843032837,
+        -0.02914721891283989
+      ],
+      "position": [
+        3.0676664631087194,
+        1.2544834126339648,
+        1.5304827072237792e-05
+      ],
+      "yaw": -0.3074484986776562,
+      "air_position": [
+        3.0676664631087194,
+        1.2544834126339648,
+        1.5304827072237792e-05
+      ],
+      "physical": [
+        0.06715144528443781,
+        -0.7453265783080901,
+        0.165213877456359
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 57.85,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7339744567871094,
+        1.340730905532837,
+        -0.0267452634871006
+      ],
+      "position": [
+        3.067684293264107,
+        1.2546468561012152,
+        1.0200370000448822e-05
+      ],
+      "yaw": -0.3080625051186207,
+      "air_position": [
+        3.067684293264107,
+        1.2546468561012152,
+        1.0200370000448822e-05
+      ],
+      "physical": [
+        0.06715031387079565,
+        -0.7451712361437712,
+        0.16514964690947614
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 58.35,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7438771724700928,
+        1.338555932044983,
+        -0.025242511183023453
+      ],
+      "position": [
+        3.06771927944899,
+        1.2548014255809303,
+        5.486812904659244e-06
+      ],
+      "yaw": -0.30873188471559937,
+      "air_position": [
+        3.06771927944899,
+        1.2548014255809303,
+        5.486812904659244e-06
+      ],
+      "physical": [
+        0.06721419627611662,
+        -0.744992724861999,
+        0.1652103283955321
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 58.86,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7589194774627686,
+        1.3370826244354248,
+        -0.023916788399219513
+      ],
+      "position": [
+        3.0677400375681834,
+        1.2549967960732002,
+        1.0080859935424069e-05
+      ],
+      "yaw": -0.3095399224550621,
+      "air_position": [
+        3.0677400375681834,
+        1.2549967960732002,
+        1.0080859935424069e-05
+      ],
+      "physical": [
+        0.0672190588019085,
+        -0.7447915909996811,
+        0.16514650022941796
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 59.36,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.7723653316497803,
+        1.337253212928772,
+        -0.02345193363726139
+      ],
+      "position": [
+        3.0677989436833064,
+        1.2552347704054172,
+        6.916699896608591e-06
+      ],
+      "yaw": -0.310591413270875,
+      "air_position": [
+        3.0677989436833064,
+        1.2552347704054172,
+        6.916699896608591e-06
+      ],
+      "physical": [
+        0.06727307157335027,
+        -0.7445627912090296,
+        0.16514949719392907
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 59.86,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": false,
+      "px4_position": [
+        2.782656192779541,
+        1.3383713960647583,
+        -0.02304014563560486
+      ],
+      "position": [
+        3.067865284549955,
+        1.2555171219647694,
+        1.094784431984741e-05
+      ],
+      "yaw": -0.31178597462097973,
+      "air_position": [
+        3.067865284549955,
+        1.2555171219647694,
+        1.094784431984741e-05
+      ],
+      "physical": [
+        0.06735768504704659,
+        -0.744276346264606,
+        0.16520749565741927
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 60.36,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.789442539215088,
+        1.3390434980392456,
+        -0.02374953031539917
+      ],
+      "position": [
+        3.0679024806235184,
+        1.255786764697406,
+        -5.049131418721764e-05
+      ],
+      "yaw": -0.31298476083142107,
+      "air_position": [
+        3.0679024806235184,
+        1.255786764697406,
+        -5.049131418721764e-05
+      ],
+      "physical": [
+        0.06740836517984877,
+        -0.7440445241359265,
+        0.1652103513499466
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 60.86,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.7941462993621826,
+        1.3382405042648315,
+        -0.024680014699697495
+      ],
+      "position": [
+        3.0679362519920765,
+        1.255995751536038,
+        -4.568205113000823e-05
+      ],
+      "yaw": -0.31389873702869786,
+      "air_position": [
+        3.0679362519920765,
+        1.255995751536038,
+        -4.568205113000823e-05
+      ],
+      "physical": [
+        0.06742221687853679,
+        -0.7438253214723102,
+        0.16515431794886995
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 61.37,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.795111894607544,
+        1.3386826515197754,
+        -0.02619699202477932
+      ],
+      "position": [
+        3.0680194038207027,
+        1.2562418683622603,
+        1.098307728222836e-05
+      ],
+      "yaw": -0.3149973884622944,
+      "air_position": [
+        3.0680194038207027,
+        1.2562418683622603,
+        1.098307728222836e-05
+      ],
+      "physical": [
+        0.06750905974945702,
+        -0.7435834977083609,
+        0.1652092176798216
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 61.87,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.7965352535247803,
+        1.3389586210250854,
+        -0.0277825016528368
+      ],
+      "position": [
+        3.0680593594210688,
+        1.2564483017181824,
+        1.4822697591121425e-05
+      ],
+      "yaw": -0.31584296663533595,
+      "air_position": [
+        3.0680593594210688,
+        1.2564483017181824,
+        1.4822697591121425e-05
+      ],
+      "physical": [
+        0.06755727518099178,
+        -0.74333152199972,
+        0.16521053145300751
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 62.37,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.798922300338745,
+        1.3390389680862427,
+        -0.02779884822666645
+      ],
+      "position": [
+        3.0680866616318383,
+        1.256591929034589,
+        7.479157785539314e-06
+      ],
+      "yaw": -0.3164036421992754,
+      "air_position": [
+        3.0680866616318383,
+        1.256591929034589,
+        7.479157785539314e-06
+      ],
+      "physical": [
+        0.06757768621982778,
+        -0.7432309593608013,
+        0.16521385935205762
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 62.87,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.8044915199279785,
+        1.3386211395263672,
+        -0.02654200978577137
+      ],
+      "position": [
+        3.0681104255737677,
+        1.2567265230206854,
+        2.278780554781923e-06
+      ],
+      "yaw": -0.31719234386664164,
+      "air_position": [
+        3.068102697950641,
+        1.2567112470842086,
+        9.061454379039047e-06
+      ],
+      "physical": [
+        0.06757339244872618,
+        -0.7430912284082549,
+        0.1651425940729476
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 63.37,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.812617778778076,
+        1.3372586965560913,
+        -0.02570648305118084
+      ],
+      "position": [
+        3.06816460420088,
+        1.2569364801458314,
+        1.0357216027018223e-05
+      ],
+      "yaw": -0.3178897948745075,
+      "air_position": [
+        3.06816460420088,
+        1.2569364801458314,
+        1.0357216027018223e-05
+      ],
+      "physical": [
+        0.06765209827450298,
+        -0.7428735617714728,
+        0.1652082459611061
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 63.87,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.8215513229370117,
+        1.3345086574554443,
+        -0.024681324139237404
+      ],
+      "position": [
+        3.0681816719933432,
+        1.2571169812983445,
+        1.3139975907086598e-05
+      ],
+      "yaw": -0.3186519606220357,
+      "air_position": [
+        3.0681816719933432,
+        1.2571169812983445,
+        1.3139975907086598e-05
+      ],
+      "physical": [
+        0.06764721978257056,
+        -0.7427062039446614,
+        0.16515373918803367
+      ],
+      "armed": false,
+      "mode": "AUTO.LOITER",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 64.38,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.8309531211853027,
+        1.3308826684951782,
+        -0.02329457923769951
+      ],
+      "position": [
+        3.0682087395858395,
+        1.257288724160809,
+        -5.140008019281772e-05
+      ],
+      "yaw": -0.3193306973996953,
+      "air_position": [
+        3.06819918023905,
+        1.25724314799242,
+        -7.291523358420038e-05
+      ],
+      "physical": [
+        0.06771662935797433,
+        -0.7425334579352824,
+        0.16520990406843095
+      ],
+      "armed": false,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 64.88,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.839418888092041,
+        1.3275384902954102,
+        -0.021112969145178795
+      ],
+      "position": [
+        3.0682406310954176,
+        1.2574627165325338,
+        -5.05795216597521e-05
+      ],
+      "yaw": -0.32005916262295714,
+      "air_position": [
+        3.0682406310954176,
+        1.2574627165325338,
+        -5.05795216597521e-05
+      ],
+      "physical": [
+        0.06774394291360494,
+        -0.7423510822387178,
+        0.1652099522969521
+      ],
+      "armed": false,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 65.38,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.8497731685638428,
+        1.3242156505584717,
+        -0.018000448122620583
+      ],
+      "position": [
+        3.0682949114772162,
+        1.2576566120278647,
+        -4.598773832628633e-05
+      ],
+      "yaw": -0.3209308235248912,
+      "air_position": [
+        3.0682949114772162,
+        1.2576566120278647,
+        -4.598773832628633e-05
+      ],
+      "physical": [
+        0.0678014409063792,
+        -0.7421650425524698,
+        0.16521335983314725
+      ],
+      "armed": false,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 65.88,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.8591806888580322,
+        1.3211735486984253,
+        -0.014329971745610237
+      ],
+      "position": [
+        3.068055205283951,
+        1.2579871363258177,
+        6.121069351354425e-05
+      ],
+      "yaw": -0.3196340602388787,
+      "air_position": [
+        3.068055205283951,
+        1.2579871363258177,
+        6.121069351354425e-05
+      ],
+      "physical": [
+        0.06753690282416813,
+        -0.7418325120647062,
+        0.16526102378706123
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 66.39,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.877908945083618,
+        1.314598798751831,
+        -0.009510021656751633
+      ],
+      "position": [
+        3.067669526497582,
+        1.2581162735667666,
+        4.667090336825386e-05
+      ],
+      "yaw": -0.3196401472670822,
+      "air_position": [
+        3.067669526497582,
+        1.2581162735667666,
+        4.667090336825386e-05
+      ],
+      "physical": [
+        0.06712188495868779,
+        -0.7416933404519734,
+        0.1652455480814509
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 66.89,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.913879632949829,
+        1.302871584892273,
+        -0.006413622293621302
+      ],
+      "position": [
+        3.067245697432311,
+        1.2582699869156782,
+        2.531140719772007e-05
+      ],
+      "yaw": -0.31929500739487754,
+      "air_position": [
+        3.067245697432311,
+        1.2582699869156782,
+        2.531140719772007e-05
+      ],
+      "physical": [
+        0.06673783307960553,
+        -0.7415598561946509,
+        0.1652270497948093
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 67.39,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.9556939601898193,
+        1.2894281148910522,
+        -0.004912064876407385
+      ],
+      "position": [
+        3.06693993562734,
+        1.2584671071639018,
+        3.515006971516188e-05
+      ],
+      "yaw": -0.31972911254365166,
+      "air_position": [
+        3.0668855022692436,
+        1.2584914117318002,
+        -3.8831059929356204e-05
+      ],
+      "physical": [
+        0.06639893319578705,
+        -0.7413568343186179,
+        0.16514794309190628
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 1
+    },
+    {
+      "elapsed": 67.89,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        3.0028975009918213,
+        1.273654818534851,
+        -0.0026846069376915693
+      ],
+      "position": [
+        3.0665243016194452,
+        1.2586775275429425,
+        5.273905277741742e-05
+      ],
+      "yaw": -0.3199988695142771,
+      "air_position": [
+        3.0665243016194452,
+        1.2586775275429425,
+        5.273905277741742e-05
+      ],
+      "physical": [
+        0.06601625437576056,
+        -0.7411413952374516,
+        0.1652899039393133
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 68.4,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        3.035102605819702,
+        1.2621424198150635,
+        -0.000325799104757607
+      ],
+      "position": [
+        3.066224155184257,
+        1.2588218273889258,
+        0.00016056034110614736
+      ],
+      "yaw": -0.3203761522825081,
+      "air_position": [
+        3.066224155184257,
+        1.2588218273889258,
+        0.00016056034110614736
+      ],
+      "physical": [
+        0.06566955564220192,
+        -0.7409874479747897,
+        0.16537619584481467
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 68.9,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        3.0638859272003174,
+        1.252097487449646,
+        0.00621124217286706
+      ],
+      "position": [
+        3.0648506267572433,
+        1.259134284237376,
+        0.006228832445684673
+      ],
+      "yaw": -0.3171854653632865,
+      "air_position": [
+        3.0648506267572433,
+        1.259134284237376,
+        0.006228832445684673
+      ],
+      "physical": [
+        0.06414217297149095,
+        -0.7407036127593847,
+        0.1722986040490369
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 69.4,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        3.063570976257324,
+        1.2386481761932373,
+        0.12949217855930328
+      ],
+      "position": [
+        3.0295111626218576,
+        1.255092828680376,
+        0.12065168547698417
+      ],
+      "yaw": -0.313375958646771,
+      "air_position": [
+        3.0295111626218576,
+        1.255092828680376,
+        0.12065168547698417
+      ],
+      "physical": [
+        0.02808653762857714,
+        -0.7448363358132072,
+        0.28833823965538424
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 69.9,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.9719221591949463,
+        1.2192420959472656,
+        0.40003350377082825
+      ],
+      "position": [
+        2.893069555381336,
+        1.247503218531135,
+        0.375930689744275
+      ],
+      "yaw": -0.3136586062673251,
+      "air_position": [
+        2.893069555381336,
+        1.247503218531135,
+        0.375930689744275
+      ],
+      "physical": [
+        -0.12054503968368381,
+        -0.7520975752810554,
+        0.5584548923527618
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 70.4,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.8342339992523193,
+        1.2212785482406616,
+        0.5933599472045898
+      ],
+      "position": [
+        2.7045245675661604,
+        1.262562268941779,
+        0.5741793752825073
+      ],
+      "yaw": -0.31371794752538124,
+      "air_position": [
+        2.7045245675661604,
+        1.262562268941779,
+        0.5741793752825073
+      ],
+      "physical": [
+        -0.31559119890544673,
+        -0.7344094267015785,
+        0.7556973703185493
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 70.9,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.70371413230896,
+        1.2413146495819092,
+        0.7167760729789734
+      ],
+      "position": [
+        2.523307998577047,
+        1.2968516339909015,
+        0.7086953320384574
+      ],
+      "yaw": -0.3133750991961438,
+      "air_position": [
+        2.523307998577047,
+        1.2968516339909015,
+        0.7086953320384574
+      ],
+      "physical": [
+        -0.4792033232344337,
+        -0.7024972160573517,
+        0.8752181601487392
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    },
+    {
+      "elapsed": 71.41,
+      "stage": 1,
+      "command": [
+        0.0,
+        0.0
+      ],
+      "ground_allowed": false,
+      "flight_allowed": true,
+      "px4_position": [
+        2.5284907817840576,
+        1.288788914680481,
+        0.8474256992340088
+      ],
+      "position": [
+        2.321545121956706,
+        1.3536912835250006,
+        0.8323008106446911
+      ],
+      "yaw": -0.3129667302174153,
+      "air_position": [
+        2.321545121956706,
+        1.3536912835250006,
+        0.8323008106446911
+      ],
+      "physical": [
+        -0.6771120908159177,
+        -0.6467331296692467,
+        0.9964341874810808
+      ],
+      "armed": true,
+      "mode": "OFFBOARD",
+      "landed_state": 2
+    }
+  ]
+}

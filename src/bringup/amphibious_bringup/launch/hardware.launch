@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 实物入口：所有设备默认关闭，先完成网络、串口和标定配置再启用。 -->
+    <arg name="enable_lidar" default="false"/>
+    <arg name="enable_camera" default="false"/>
+    <arg name="enable_mavros" default="false"/>
+
+    <!-- 雷达配置中的主机/设备 IP，以及飞控串口，需要按实物核对。 -->
+    <arg name="lidar_config" default="$(find amphibious_bringup)/config/hardware/MID360_config.json"/>
+    <arg name="fcu_url" default="serial:///dev/ttyACM0:921600"/>
+
+    <!-- 实物传感器使用实际时间，不依赖 Gazebo /clock。 -->
+    <param name="use_sim_time" value="false"/>
+
+    <!-- MID360：xfer_format=1 发布 FAST-LIO 所需的 CustomMsg。 -->
+    <group if="$(arg enable_lidar)">
+        <param name="xfer_format" value="1"/>
+        <param name="multi_topic" value="0"/>
+        <param name="data_src" value="0"/>
+        <param name="publish_freq" type="double" value="10.0"/>
+        <param name="output_data_type" value="0"/>
+        <param name="frame_id" value="livox_frame"/>
+        <param name="cmdline_str" value="100000000000000"/>
+        <param name="user_config_path" value="$(arg lidar_config)"/>
+
+        <node name="livox_lidar_publisher2"
+              pkg="livox_ros_driver2"
+              type="livox_ros_driver2_node"
+              output="screen"/>
+    </group>
+
+    <!-- D435i：开启陀螺仪和加速度计，并将深度图对齐到彩色图。 -->
+    <include if="$(arg enable_camera)"
+             file="$(find realsense2_camera)/launch/rs_camera.launch">
+        <arg name="enable_gyro" value="true"/>
+        <arg name="enable_accel" value="true"/>
+        <arg name="unite_imu_method" value="linear_interpolation"/>
+        <arg name="align_depth" value="true"/>
+    </include>
+
+    <!-- MAVROS：只建立真实飞控连接，不自动解锁、不发布控制目标。 -->
+    <include if="$(arg enable_mavros)"
+             file="$(find mavros)/launch/px4.launch">
+        <arg name="fcu_url" value="$(arg fcu_url)"/>
+        <arg name="gcs_url" value=""/>
+    </include>
+</launch>

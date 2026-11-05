@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="amphibious_wheel_contact" params="link">
+    <gazebo reference="${link}">
+      <material>Gazebo/Black</material>
+      <mu1>0.8</mu1>
+      <mu2>0.8</mu2>
+      <kp>100000</kp>
+      <kd>1</kd>
+    </gazebo>
+  </xacro:macro>
+
+  <xacro:macro name="amphibious_simulation_properties" params="prefix:=''">
+    <gazebo reference="${prefix}base_link">
+      <material>Gazebo/Blue</material>
+    </gazebo>
+    <gazebo reference="${prefix}left_link">
+      <material>Gazebo/Grey</material>
+    </gazebo>
+    <gazebo reference="${prefix}right_link">
+      <material>Gazebo/Grey</material>
+    </gazebo>
+    <gazebo reference="${prefix}mid360_link">
+      <material>Gazebo/DarkGrey</material>
+    </gazebo>
+    <gazebo reference="${prefix}camera_link">
+      <material>Gazebo/DarkGrey</material>
+    </gazebo>
+
+    <xacro:amphibious_wheel_contact link="${prefix}front_left_wheel_link"/>
+    <xacro:amphibious_wheel_contact link="${prefix}back_left_wheel_link"/>
+    <xacro:amphibious_wheel_contact link="${prefix}front_right_wheel_link"/>
+    <xacro:amphibious_wheel_contact link="${prefix}back_right_wheel_link"/>
+  </xacro:macro>
+</robot>

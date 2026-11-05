@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>amphibious_tabv</name><version>0.1.0</version>
+  <description>Read-only FAST-LIO input and hybrid planning visualization adapters.</description>
+  <maintainer email="uav1@example.com">uav1</maintainer><license>GPL-3.0</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>rospy</exec_depend><exec_depend>tf2_ros</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend><exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend><exec_depend>std_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend><exec_depend>tabv_plan_manage</exec_depend>
+</package>

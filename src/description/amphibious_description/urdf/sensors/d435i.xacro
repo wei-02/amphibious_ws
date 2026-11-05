@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro
+    name="d435i_sensor"
+    params="parent xyz:='0.22 0 0.03' rpy:='0 0 0' prefix:=''">
+    <link name="${prefix}camera_link">
+      <inertial>
+        <mass value="0.072"/>
+        <inertia
+          ixx="2.0e-05" ixy="0" ixz="0"
+          iyy="8.0e-05" iyz="0" izz="8.0e-05"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <box size="0.090 0.025 0.025"/>
+        </geometry>
+        <material name="d435i_dark">
+          <color rgba="0.12 0.12 0.12 1"/>
+        </material>
+      </visual>
+      <collision>
+        <geometry>
+          <box size="0.090 0.025 0.025"/>
+        </geometry>
+      </collision>
+    </link>
+    <xacro:amphibious_fixed_sensor_joint
+      name="${prefix}camera_joint"
+      parent="${parent}"
+      child="${prefix}camera_link"
+      xyz="${xyz}"
+      rpy="${rpy}"/>
+
+    <link name="${prefix}camera_depth_optical_frame"/>
+    <joint name="${prefix}camera_depth_optical_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="-1.570796 0 -1.570796"/>
+      <parent link="${prefix}camera_link"/>
+      <child link="${prefix}camera_depth_optical_frame"/>
+    </joint>
+
+    <link name="${prefix}camera_color_optical_frame"/>
+    <joint name="${prefix}camera_color_optical_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="-1.570796 0 -1.570796"/>
+      <parent link="${prefix}camera_link"/>
+      <child link="${prefix}camera_color_optical_frame"/>
+    </joint>
+  </xacro:macro>
+</robot>

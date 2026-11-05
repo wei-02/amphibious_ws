@@ -1,0 +1,230 @@
+{
+  "build": "16 relevant packages passed",
+  "python_tests": 21,
+  "existing_control_tests": 89,
+  "parking_policy_assertions": 8,
+  "parking_physics": {
+    "parking_physics": "passed",
+    "stationary_window_wall_seconds": 15,
+    "maximum_planar_displacement_m": 0.0018755798497229954,
+    "release_on_armed": true,
+    "release_on_drive": true,
+    "release_on_stale_fcu": true,
+    "scope": "Isolated Gazebo model, no PX4; synthetic FCU state for brake policy testing only"
+  },
+  "latest_full_simulation": {
+    "stationary_window_wall_seconds": 45,
+    "maximum_planar_displacement_m": 0.005148973564299873,
+    "parking_fraction": 1.0,
+    "lio_z_min": -0.000986276762012478,
+    "lio_z_max": 0.19688567864835116,
+    "status": {
+      "planning_only": true,
+      "execution_enabled": false,
+      "input_ready": true,
+      "planner_state": "TARGET_GROUND_UNSUPPORTED",
+      "trajectory_fresh": false,
+      "last_traj_id": null,
+      "native_search_modes": {},
+      "obstacle_voxels": 873,
+      "input_fault": "",
+      "ground_supported_cells": 3,
+      "ground_blocked_cells": 35,
+      "ground_unknown_cells": 6362,
+      "base_support_available": false,
+      "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+    },
+    "armed": false,
+    "imu_acceleration_mean": [
+      0.006159097895798409,
+      -0.003234760286813384,
+      9.796998270686586
+    ]
+  },
+  "synthetic_ros_scenarios": {
+    "tabv_support_air": {
+      "scenario": "air",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "PLAN_READY",
+        "trajectory_fresh": true,
+        "last_traj_id": 1,
+        "native_search_modes": {
+          "ground": 2,
+          "air": 8
+        },
+        "obstacle_voxels": 23,
+        "input_fault": "",
+        "ground_supported_cells": 805,
+        "ground_blocked_cells": 0,
+        "ground_unknown_cells": 5595,
+        "base_support_available": true,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": false
+    },
+    "tabv_support_bad_odom": {
+      "scenario": "bad_odom",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "PLAN_READY",
+        "trajectory_fresh": true,
+        "last_traj_id": 1,
+        "native_search_modes": {
+          "ground": 9,
+          "air": 0
+        },
+        "obstacle_voxels": 23,
+        "input_fault": "",
+        "ground_supported_cells": 805,
+        "ground_blocked_cells": 0,
+        "ground_unknown_cells": 5595,
+        "base_support_available": true,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": true
+    },
+    "tabv_support_barrier": {
+      "scenario": "barrier",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "PLAN_READY",
+        "trajectory_fresh": true,
+        "last_traj_id": 1,
+        "native_search_modes": {
+          "ground": 2,
+          "air": 8
+        },
+        "obstacle_voxels": 687,
+        "input_fault": "",
+        "ground_supported_cells": 779,
+        "ground_blocked_cells": 71,
+        "ground_unknown_cells": 5550,
+        "base_support_available": true,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": false
+    },
+    "tabv_support_blocked": {
+      "scenario": "blocked",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "WAIT_GROUND_SUPPORT",
+        "trajectory_fresh": false,
+        "last_traj_id": null,
+        "native_search_modes": {},
+        "obstacle_voxels": 291,
+        "input_fault": "",
+        "ground_supported_cells": 793,
+        "ground_blocked_cells": 12,
+        "ground_unknown_cells": 5595,
+        "base_support_available": false,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": false
+    },
+    "tabv_support_ground": {
+      "scenario": "ground",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "PLAN_READY",
+        "trajectory_fresh": true,
+        "last_traj_id": 1,
+        "native_search_modes": {
+          "ground": 9,
+          "air": 0
+        },
+        "obstacle_voxels": 23,
+        "input_fault": "",
+        "ground_supported_cells": 805,
+        "ground_blocked_cells": 0,
+        "ground_unknown_cells": 5595,
+        "base_support_available": true,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": false
+    },
+    "tabv_support_trench": {
+      "scenario": "trench",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "PLAN_READY",
+        "trajectory_fresh": true,
+        "last_traj_id": 1,
+        "native_search_modes": {
+          "ground": 5,
+          "air": 14
+        },
+        "obstacle_voxels": 23,
+        "input_fault": "",
+        "ground_supported_cells": 675,
+        "ground_blocked_cells": 130,
+        "ground_unknown_cells": 5595,
+        "base_support_available": true,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": false
+    },
+    "tabv_support_unknown": {
+      "scenario": "unknown",
+      "result": "passed",
+      "status": {
+        "planning_only": true,
+        "execution_enabled": false,
+        "input_ready": true,
+        "planner_state": "WAIT_GROUND_SUPPORT",
+        "trajectory_fresh": false,
+        "last_traj_id": null,
+        "native_search_modes": {},
+        "obstacle_voxels": 23,
+        "input_fault": "",
+        "ground_supported_cells": 0,
+        "ground_blocked_cells": 0,
+        "ground_unknown_cells": 6400,
+        "base_support_available": false,
+        "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+      },
+      "stale_input_clear": true,
+      "no_actuator_publishers": true,
+      "invalid_odometry_blocked": false
+    }
+  },
+  "limits": [
+    "Planning preview only; no autonomous actuation",
+    "D435i near-ground fusion not implemented; sparse MID360 support observations can block planning",
+    "FAST-LIO drift persists; health guards do not correct estimation",
+    "Flat-floor prior; not general slope traversal",
+    "Airborne unknown space and continuous swept-body collision not certified",
+    "No Gazebo flight-over-trench execution tested"
+  ]
+}

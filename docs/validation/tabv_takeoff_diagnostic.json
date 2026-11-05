@@ -1,0 +1,659 @@
+[
+  {
+    "t": 135.076,
+    "flight": "PRESTREAM: Explicit takeoff requested; streaming ground hold first",
+    "physical_z": 0.1652355791928766,
+    "local_z": 0.040155425667762756,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 135.544,
+    "flight": "PRESTREAM: Explicit takeoff requested; streaming ground hold first",
+    "physical_z": 0.16523710299602132,
+    "local_z": 0.04023229330778122,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 136.012,
+    "flight": "PRESTREAM: Explicit takeoff requested; streaming ground hold first",
+    "physical_z": 0.16523867333368852,
+    "local_z": 0.035542864352464676,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 136.468,
+    "flight": "PRESTREAM: Explicit takeoff requested; streaming ground hold first",
+    "physical_z": 0.16523556027238848,
+    "local_z": 0.03259122744202614,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 136.936,
+    "flight": "STARTING: Requesting OFFBOARD, then arming",
+    "physical_z": 0.16515987843565608,
+    "local_z": 0.02091028168797493,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 137.396,
+    "flight": "STARTING: Requesting OFFBOARD, then arming",
+    "physical_z": 0.16524215304529438,
+    "local_z": 0.013707063160836697,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 137.86,
+    "flight": "STARTING: Requesting OFFBOARD, then arming",
+    "physical_z": 0.1652296384315704,
+    "local_z": 0.011028559878468513,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 138.232,
+    "flight": "STARTING: Requesting OFFBOARD, then arming",
+    "physical_z": 0.16523955784429292,
+    "local_z": 0.0069546387530863285,
+    "cmd_z": 0.036553021520376205,
+    "cmd_vz": 0.0,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 138.696,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16519562050832437,
+    "local_z": 0.009228509850800037,
+    "cmd_z": 0.17055302152037655,
+    "cmd_vz": 0.5,
+    "thrust": 0.0010000000474974513
+  },
+  {
+    "t": 139.152,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1652440139331779,
+    "local_z": 0.013483414426445961,
+    "cmd_z": 0.3945530215203803,
+    "cmd_vz": 0.5,
+    "thrust": 0.08095479756593704
+  },
+  {
+    "t": 139.524,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16521841589439992,
+    "local_z": 0.016811059787869453,
+    "cmd_z": 0.5805530215203873,
+    "cmd_vz": 0.5,
+    "thrust": 0.15137028694152832
+  },
+  {
+    "t": 139.896,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16516425174817845,
+    "local_z": 0.01117971632629633,
+    "cmd_z": 0.7285530215203835,
+    "cmd_vz": 0.5,
+    "thrust": 0.27299177646636963
+  },
+  {
+    "t": 140.364,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16531319323003696,
+    "local_z": 0.004253927618265152,
+    "cmd_z": 0.9945530215203917,
+    "cmd_vz": 0.5,
+    "thrust": 0.47029441595077515
+  },
+  {
+    "t": 140.82,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16536960842405724,
+    "local_z": 0.005440020468086004,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 0.6282328963279724
+  },
+  {
+    "t": 141.28,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534525345362208,
+    "local_z": 0.0066390326246619225,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 0.6930225491523743
+  },
+  {
+    "t": 141.732,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533182560100068,
+    "local_z": 0.00030239284387789667,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 0.7464661598205566
+  },
+  {
+    "t": 142.204,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533913232197803,
+    "local_z": -0.012756647542119026,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 0.8218865394592285
+  },
+  {
+    "t": 142.652,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534073799078716,
+    "local_z": -0.0251232348382473,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 0.9043911099433899
+  },
+  {
+    "t": 143.116,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534708750843027,
+    "local_z": -0.03433262184262276,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 0.9731612205505371
+  },
+  {
+    "t": 143.48,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16536741491603682,
+    "local_z": -0.039951711893081665,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 143.936,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534282565215838,
+    "local_z": -0.04789010062813759,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 144.392,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653439551900909,
+    "local_z": -0.05845334753394127,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 144.844,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653417144133551,
+    "local_z": -0.06054163724184036,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 145.316,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534065003589452,
+    "local_z": -0.056322239339351654,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 145.688,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653350931754205,
+    "local_z": -0.054166294634342194,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 146.06,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534217109492852,
+    "local_z": -0.05445568636059761,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 146.436,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534126087689785,
+    "local_z": -0.061218198388814926,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 146.72,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16534018096441291,
+    "local_z": -0.0606626532971859,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 147.156,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653389155495501,
+    "local_z": -0.060597557574510574,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 147.608,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533783568384533,
+    "local_z": -0.05586704984307289,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 148.048,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533695740294563,
+    "local_z": -0.049024127423763275,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 148.484,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533996566021067,
+    "local_z": -0.04435833543539047,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 148.94,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533774255583122,
+    "local_z": -0.032076913863420486,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 149.392,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533340671536256,
+    "local_z": -0.024224812164902687,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 149.796,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533461177021944,
+    "local_z": -0.017939532175660133,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 150.224,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653344846486775,
+    "local_z": -0.008540196344256401,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 150.676,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533444111605858,
+    "local_z": 0.003040898824110627,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 151.024,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533748663923103,
+    "local_z": 0.011944854632019997,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 151.372,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653382422810462,
+    "local_z": 0.024656543508172035,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 151.708,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533679669330456,
+    "local_z": 0.03727906569838524,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 151.952,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533401842540218,
+    "local_z": 0.04176259785890579,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 152.26,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533254137209144,
+    "local_z": 0.04838458448648453,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 152.58,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533536270369517,
+    "local_z": 0.05458453297615051,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 152.912,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533716872319507,
+    "local_z": 0.06073635444045067,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 153.252,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533835962774682,
+    "local_z": 0.06695687025785446,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 153.636,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653336602397113,
+    "local_z": 0.06969066709280014,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 154.036,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533364210325105,
+    "local_z": 0.06729530543088913,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 154.372,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653382606047491,
+    "local_z": 0.06440374255180359,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 154.776,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533852109237693,
+    "local_z": 0.053160861134529114,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 155.112,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653381739736695,
+    "local_z": 0.04888841509819031,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 155.452,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533318554480816,
+    "local_z": 0.05049804598093033,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 155.836,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653384402891549,
+    "local_z": 0.05086614936590195,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 156.2,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653381373841932,
+    "local_z": 0.04962668567895889,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 156.58,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16531633275932878,
+    "local_z": 0.04646512493491173,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 156.896,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.165337654399716,
+    "local_z": 0.0428939089179039,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 157.272,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533836750412353,
+    "local_z": 0.041584763675928116,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 157.668,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653382763784103,
+    "local_z": 0.04161351919174194,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 158.092,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533540097150434,
+    "local_z": 0.04689694568514824,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 158.468,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533848968489892,
+    "local_z": 0.046171676367521286,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 158.844,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653384119557388,
+    "local_z": 0.04436648264527321,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 159.196,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533878009295336,
+    "local_z": 0.0405748188495636,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 159.596,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16531632203370608,
+    "local_z": 0.036561913788318634,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 159.972,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653358133724245,
+    "local_z": 0.0317191407084465,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 160.336,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16531731839689207,
+    "local_z": 0.02948715351521969,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 160.704,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533930477703954,
+    "local_z": 0.03473943471908569,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 161.048,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.1653169506157784,
+    "local_z": 0.04182351380586624,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 161.292,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533840384662293,
+    "local_z": 0.043201789259910583,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 161.568,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533670012459192,
+    "local_z": 0.042665787041187286,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 161.972,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533804919695513,
+    "local_z": 0.0384303517639637,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 162.356,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533405673268095,
+    "local_z": 0.0410572774708271,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 162.744,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533947519274217,
+    "local_z": 0.04249271750450134,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 163.128,
+    "flight": "TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned",
+    "physical_z": 0.16533609678683692,
+    "local_z": 0.04566347599029541,
+    "cmd_z": 1.1365530215203763,
+    "cmd_vz": 0.0,
+    "thrust": 1.0
+  },
+  {
+    "t": 163.532,
+    "flight": "FAULT: Takeoff timeout",
+    "physical_z": 0.16548498644940132,
+    "local_z": 0.056535955518484116,
+    "cmd_z": 0.05289331078529358,
+    "cmd_vz": 0.0,
+    "thrust": 0.914584219455719
+  }
+]

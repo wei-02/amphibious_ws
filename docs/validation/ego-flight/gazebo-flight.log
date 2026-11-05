@@ -1,0 +1,314 @@
+hit: 0.619039
+miss: -0.619039
+min log: -1.99243
+max: 2.19722
+thresh log: 1.38629
+[FSM]: from INIT to WAIT_TARGET
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+Triggered!
+[TRIG]: from WAIT_TARGET to GEN_NEW_TRAJ
+[47;30m
+[drone 0 replan 0]==============================================[0m
+[32miter(+1)=36,time(ms)=0.000,total_t(ms)=0.000,cost=0.002
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 1]==============================================[0m
+[32miter(+1)=29,time(ms)=0.000,total_t(ms)=0.000,cost=0.175
+[0mplan_success=1
+Need to reallocate time.
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 2]==============================================[0m
+[32miter(+1)=38,time(ms)=0.000,total_t(ms)=0.000,cost=0.065
+[0mplan_success=1
+Need to reallocate time.
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 3]==============================================[0m
+[32miter(+1)=20,time(ms)=0.000,total_t(ms)=0.000,cost=0.010
+[0mplan_success=1
+Need to reallocate time.
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 4]==============================================[0m
+[32miter(+1)=15,time(ms)=0.000,total_t(ms)=0.000,cost=0.005
+[0mplan_success=1
+Need to reallocate time.
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 5]==============================================[0m
+[32miter(+1)=16,time(ms)=0.000,total_t(ms)=0.000,cost=0.015
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 6]==============================================[0m
+[32miter(+1)=13,time(ms)=0.000,total_t(ms)=0.000,cost=0.017
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 7]==============================================[0m
+[32miter(+1)=11,time(ms)=0.000,total_t(ms)=0.000,cost=0.010
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 8]==============================================[0m
+[32miter(+1)=8,time(ms)=0.000,total_t(ms)=0.000,cost=0.002
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 9]==============================================[0m
+[32miter(+1)=11,time(ms)=0.000,total_t(ms)=0.000,cost=0.002
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 10]==============================================[0m
+[32miter(+1)=10,time(ms)=0.000,total_t(ms)=0.000,cost=0.001
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 11]==============================================[0m
+[32miter(+1)=11,time(ms)=0.000,total_t(ms)=0.000,cost=0.000
+[0mplan_success=1
+total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to WAIT_TARGET
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[WARN] [1793522695.364541, 21.196000]: Simulation COM_RCL_EXCEPT: 4 -> 4; only OFFBOARD no-RC bit enabled
+[INFO] [1793522695.412376, 21.232000]: Flight PRESTREAM: Explicit takeoff requested; streaming ground hold first
+[INFO] [1793522697.645129, 23.244000]: Flight STARTING: Requesting OFFBOARD, then arming
+[INFO] [1793522697.679427, 23.280000]: FCU request OFFBOARD: mode_sent: True
+[INFO] [1793522698.695126, 24.200000]: FCU request arm: success: True
+result: 0
+[INFO] [1793522699.332152, 24.708000]: Flight TAKEOFF: Vertical ascent at at most 0.25 m/s; not obstacle planned
+[INFO] [1793522716.291883, 40.036000]: Flight HOLD: Takeoff complete; ready for RViz or coordinate goal
+[INFO] [1793522716.955074, 40.652000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522718.035782, 41.668000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522719.120286, 42.692000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522721.363543, 44.772000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522722.456321, 45.800000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522723.572941, 46.824000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522724.664677, 47.840000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522725.765298, 48.860000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522726.852089, 49.884000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522728.051445, 50.904000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522729.140746, 51.924000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522730.240920, 52.956000]: Flight TRACKING: Following EGO B-spline in aligned PX4 ENU frame
+[INFO] [1793522740.301234, 61.356000]: Flight HOLD: Trajectory ended; hold endpoint and allow new goal
+[INFO] [1793522742.418060, 63.160000]: Flight LANDING: Explicit AUTO.LAND request
+[INFO] [1793522742.443254, 63.184000]: FCU request AUTO.LAND: mode_sent: True
+[INFO] [1793522752.489355, 71.704000]: Flight LANDED: Landing complete; restart executor for another flight
+[INFO] [1793522716.942367, 40.640000]: 规划目标：(-0.8039460095510241, 0.26534350307831395, 1.1113157949384038)，坐标系 camera_init；执行门控=True。
+... logging to /home/uav1/.ros/log/6c4210e8-d5d0-11f1-adff-54ef33a0459f/roslaunch-uav1-desktop-1865069.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/ego_flight_sim.launch
+[1mstarted roslaunch server http://localhost:43131/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /ego_flight/mavros: /iris_0/mavros
+ * /ego_flight/max_acceleration: 1.0
+ * /ego_flight/max_height: 3.0
+ * /ego_flight/max_localization_disagreement: 0.6
+ * /ego_flight/max_radius: 6.0
+ * /ego_flight/max_speed: 0.8
+ * /ego_flight/mounts: /home/uav1/amphib...
+ * /ego_flight/simulation_only: True
+ * /ego_flight/takeoff_height: 1.0
+ * /ego_planner/bspline/limit_acc: 0.5
+ * /ego_planner/bspline/limit_ratio: 1.1
+ * /ego_planner/bspline/limit_vel: 0.5
+ * /ego_planner/fsm/emergency_time: 1.0
+ * /ego_planner/fsm/fail_safe: True
+ * /ego_planner/fsm/flight_type: 1
+ * /ego_planner/fsm/odom_twist_in_body: True
+ * /ego_planner/fsm/planning_horizen_time: 3.0
+ * /ego_planner/fsm/planning_horizon: 4.0
+ * /ego_planner/fsm/realworld_experiment: False
+ * /ego_planner/fsm/thresh_no_replan_meter: 0.5
+ * /ego_planner/fsm/thresh_replan_time: 1.0
+ * /ego_planner/fsm/use_goal_height: True
+ * /ego_planner/fsm/waypoint_num: 0
+ * /ego_planner/grid_map/cx: 323.3
+ * /ego_planner/grid_map/cy: 235.0
+ * /ego_planner/grid_map/depth_filter_margin: 2
+ * /ego_planner/grid_map/depth_filter_maxdist: 5.0
+ * /ego_planner/grid_map/depth_filter_mindist: 0.2
+ * /ego_planner/grid_map/depth_filter_tolerance: 0.15
+ * /ego_planner/grid_map/frame_id: camera_init
+ * /ego_planner/grid_map/fx: 384.4
+ * /ego_planner/grid_map/fy: 384.4
+ * /ego_planner/grid_map/ground_height: -1.0
+ * /ego_planner/grid_map/k_depth_scaling_factor: 1000.0
+ * /ego_planner/grid_map/local_map_margin: 10
+ * /ego_planner/grid_map/local_update_range_x: 5.5
+ * /ego_planner/grid_map/local_update_range_y: 5.5
+ * /ego_planner/grid_map/local_update_range_z: 4.5
+ * /ego_planner/grid_map/map_size_x: 30.0
+ * /ego_planner/grid_map/map_size_y: 30.0
+ * /ego_planner/grid_map/map_size_z: 6.0
+ * /ego_planner/grid_map/max_ray_length: 5.0
+ * /ego_planner/grid_map/min_ray_length: 0.3
+ * /ego_planner/grid_map/obstacles_inflation: 0.4
+ * /ego_planner/grid_map/p_hit: 0.65
+ * /ego_planner/grid_map/p_max: 0.9
+ * /ego_planner/grid_map/p_min: 0.12
+ * /ego_planner/grid_map/p_miss: 0.35
+ * /ego_planner/grid_map/p_occ: 0.8
+ * /ego_planner/grid_map/pose_type: 2
+ * /ego_planner/grid_map/resolution: 0.2
+ * /ego_planner/grid_map/show_occ_time: False
+ * /ego_planner/grid_map/skip_pixel: 2
+ * /ego_planner/grid_map/use_depth_filter: True
+ * /ego_planner/grid_map/visualization_truncate_height: 5.0
+ * /ego_planner/manager/control_points_distance: 0.4
+ * /ego_planner/manager/drone_id: 0
+ * /ego_planner/manager/feasibility_tolerance: 0.05
+ * /ego_planner/manager/max_acc: 0.5
+ * /ego_planner/manager/max_jerk: 2.0
+ * /ego_planner/manager/max_vel: 0.5
+ * /ego_planner/manager/planning_horizon: 4.0
+ * /ego_planner/manager/use_distinctive_trajs: False
+ * /ego_planner/optimization/dist0: 0.5
+ * /ego_planner/optimization/lambda_collision: 0.5
+ * /ego_planner/optimization/lambda_feasibility: 0.1
+ * /ego_planner/optimization/lambda_fitness: 1.0
+ * /ego_planner/optimization/lambda_smooth: 1.0
+ * /ego_planner/optimization/max_acc: 0.5
+ * /ego_planner/optimization/max_vel: 0.5
+ * /ego_planner/optimization/swarm_clearance: 0.5
+ * /ego_planner/prediction/lambda: 1.0
+ * /ego_planner/prediction/obj_num: 0
+ * /ego_planner/prediction/predict_rate: 1.0
+ * /planning_goal/frame: camera_init
+ * /planning_goal/goal_height: 1.0
+ * /planning_goal/map_max: [15.0, 15.0, 5.0]
+ * /planning_goal/map_min: [-15.0, -15.0, -1.0]
+ * /planning_goal/max_input_age: 2.0
+ * /planning_goal/require_flight_ready: True
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    ego_flight (amphibious_control/ego_flight.py)
+    ego_planner (ego_planner/ego_planner_node)
+    planning_goal (amphibious_bringup/planning_goal.py)
+
+[1mROS_MASTER_URI=http://127.0.0.1:45633[0m
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/ego_flight_sim.launch http://127.0.0.1:45633
+[1mprocess[planning_goal-1]: started with pid [1865106][0m
+[1mprocess[ego_planner-2]: started with pid [1865107][0m
+[1mprocess[ego_flight-3]: started with pid [1865108][0m
+[ego_flight-3] killing on exit
+[ego_planner-2] killing on exit
+[planning_goal-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

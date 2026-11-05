@@ -1,0 +1,77 @@
+# 仅用于链路调试，不代表已验证的飞行参数；不加载轨迹执行器。
+fsm:
+  flight_type: 1
+  realworld_experiment: false
+  use_goal_height: true
+  odom_twist_in_body: true
+  thresh_replan_time: 1.0
+  thresh_no_replan_meter: 0.5
+  planning_horizon: 4.0
+  planning_horizen_time: 3.0
+  emergency_time: 1.0
+  fail_safe: true
+  waypoint_num: 0
+
+# 配准点云路径：占据膨胀由 EGO 完成，不同时接深度图。
+# 原点为 (-15, -15, -1)，顶部为 5 米，均相对于 FAST-LIO 初始坐标。
+grid_map:
+  frame_id: camera_init
+  resolution: 0.2
+  map_size_x: 30.0
+  map_size_y: 30.0
+  map_size_z: 6.0
+  ground_height: -1.0
+  local_update_range_x: 5.5
+  local_update_range_y: 5.5
+  local_update_range_z: 4.5
+  obstacles_inflation: 0.4
+  local_map_margin: 10
+  visualization_truncate_height: 5.0
+  show_occ_time: false
+  pose_type: 2
+  fx: 384.4
+  fy: 384.4
+  cx: 323.3
+  cy: 235.0
+  use_depth_filter: true
+  depth_filter_tolerance: 0.15
+  depth_filter_maxdist: 5.0
+  depth_filter_mindist: 0.2
+  depth_filter_margin: 2
+  k_depth_scaling_factor: 1000.0
+  skip_pixel: 2
+  p_hit: 0.65
+  p_miss: 0.35
+  p_min: 0.12
+  p_max: 0.9
+  p_occ: 0.8
+  min_ray_length: 0.3
+  max_ray_length: 5.0
+
+# 低速调试配置；不等于机体实物尺寸、安全距离或动力学已标定。
+manager:
+  max_vel: 0.5
+  max_acc: 0.5
+  max_jerk: 2.0
+  control_points_distance: 0.4
+  feasibility_tolerance: 0.05
+  planning_horizon: 4.0
+  use_distinctive_trajs: false
+  drone_id: 0
+optimization:
+  lambda_smooth: 1.0
+  lambda_collision: 0.5
+  lambda_feasibility: 0.1
+  lambda_fitness: 1.0
+  dist0: 0.5
+  swarm_clearance: 0.5
+  max_vel: 0.5
+  max_acc: 0.5
+bspline:
+  limit_vel: 0.5
+  limit_acc: 0.5
+  limit_ratio: 1.1
+prediction:
+  obj_num: 0
+  lambda: 1.0
+  predict_rate: 1.0

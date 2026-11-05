@@ -1,0 +1,45 @@
+{
+  "scope": "Planning-only on NX; no controller/executor integration",
+  "build": "8 of 8 planning-related catkin packages passed",
+  "unit_tests": {
+    "preview_core": 11,
+    "existing_control": 89
+  },
+  "synthetic_ros": {
+    "ground": {
+      "ground_samples": 9,
+      "air_samples": 0
+    },
+    "air": {
+      "ground_samples": 2,
+      "air_samples": 8
+    },
+    "barrier": {
+      "ground_samples": 2,
+      "air_samples": 10
+    },
+    "blocked": "NO_PATH"
+  },
+  "synthetic_checks": [
+    "stale inputs clear trajectory",
+    "empty waypoint path does not crash",
+    "no actuator publishers from new nodes"
+  ],
+  "gazebo": {
+    "launch": "tabv_planning_sim.launch gui:=false rviz:=false",
+    "input": "FAST-LIO odometry and registered cloud",
+    "trajectory_display_samples": 150,
+    "mavros_connected": true,
+    "armed": false,
+    "executed_motion": false
+  },
+  "limitations": [
+    "unknown space and ground support not certified",
+    "optimized trajectory continuous collision safety not certified",
+    "mode/optimized-trajectory temporal correspondence not certified",
+    "RViz GUI not exercised",
+    "fixed 16x16x4m map, not unbounded exploration",
+    "existing OpenCV 4.2/4.5 mixed-link warning"
+  ],
+  "cleanup": "Test-owned simulation and isolated masters stopped"
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 仿真和 FAST-LIO 独立启动；本入口不启动飞控、轨迹服务器或键盘控制。 -->
+    <arg name="rviz" default="true"/>
+    <arg name="goal_height" default="1.0"/>
+    <arg name="require_flight_ready" default="false"/>
+
+    <!-- RViz 二维点选使用固定高度；坐标指令保留消息中的 z，单位为米。 -->
+    <node name="planning_goal" pkg="amphibious_bringup" type="planning_goal.py" output="screen">
+        <param name="frame" value="camera_init"/>
+        <param name="goal_height" value="$(arg goal_height)"/>
+        <param name="require_flight_ready" value="$(arg require_flight_ready)"/>
+        <param name="max_input_age" value="2.0"/>
+        <rosparam param="map_min">[-15.0, -15.0, -1.0]</rosparam>
+        <rosparam param="map_max">[15.0, 15.0, 5.0]</rosparam>
+    </node>
+
+    <!-- 输入是 FAST-LIO 同一坐标系下的位姿与配准点云，不使用 Gazebo 真值。 -->
+    <node name="ego_planner" pkg="ego_planner" type="ego_planner_node" output="screen">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/sim/ego.yaml"/>
+        <remap from="~odom_world" to="/Odometry"/>
+        <remap from="~grid_map/odom" to="/Odometry"/>
+        <remap from="~grid_map/cloud" to="/cloud_registered"/>
+        <remap from="~grid_map/depth" to="/planning/unused_depth"/>
+        <remap from="~grid_map/pose" to="/planning/unused_camera_pose"/>
+        <remap from="/move_base_simple/goal" to="/planning/goal"/>
+        <remap from="~planning/bspline" to="/planning/bspline"/>
+        <remap from="~planning/broadcast_bspline_from_planner" to="/planning/broadcast_out"/>
+        <remap from="~planning/broadcast_bspline_to_planner" to="/planning/broadcast_in"/>
+    </node>
+
+    <!-- 所有规划图层直接使用 camera_init，不伪造 world 与 PX4 坐标变换。 -->
+    <node if="$(arg rviz)" name="ego_rviz" pkg="rviz" type="rviz"
+          args="-d $(find amphibious_bringup)/rviz/ego.rviz"/>
+</launch>

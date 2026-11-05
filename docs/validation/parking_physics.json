@@ -1,0 +1,9 @@
+{
+  "parking_physics": "passed",
+  "stationary_window_wall_seconds": 15,
+  "maximum_planar_displacement_m": 0.0018755798497229954,
+  "release_on_armed": true,
+  "release_on_drive": true,
+  "release_on_stale_fcu": true,
+  "scope": "Isolated Gazebo model, no PX4; synthetic FCU state for brake policy testing only"
+}

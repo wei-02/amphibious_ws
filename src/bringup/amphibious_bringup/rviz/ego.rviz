@@ -1,0 +1,74 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: camera_init
+    Background Color: 30; 30; 30
+    Frame Rate: 20
+  Displays:
+    - Class: rviz/Grid
+      Name: Grid
+      Enabled: true
+      Plane Cell Count: 30
+    - Class: rviz/PointCloud2
+      Name: FAST-LIO Cloud
+      Enabled: true
+      Topic: /cloud_registered
+      Decay Time: 1
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: AxisColor
+      Axis: Z
+    - Class: rviz/PointCloud2
+      Name: EGO Inflated Obstacles
+      Enabled: true
+      Topic: /ego_planner/grid_map/occupancy_inflate
+      Decay Time: 0
+      Style: Boxes
+      Size (m): 0.2
+      Color Transformer: FlatColor
+      Color: 200; 80; 80
+      Alpha: 0.35
+    - Class: rviz/Marker
+      Name: EGO Global Reference
+      Enabled: true
+      Marker Topic: /ego_planner/global_list
+    - Class: rviz/Marker
+      Name: EGO Optimized Trajectory
+      Enabled: true
+      Marker Topic: /ego_planner/optimal_list
+    - Class: rviz/Path
+      Name: LIO Path
+      Enabled: true
+      Topic: /path
+      Color: 255; 170; 0
+    - Class: rviz/Axes
+      Name: LIO Body
+      Enabled: true
+      Reference Frame: body
+      Length: 0.5
+      Radius: 0.03
+  Enabled: true
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/FocusCamera
+    - Class: rviz/SetGoal
+      Topic: /move_base_simple/goal
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 15
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 1
+      Pitch: 0.8
+      Yaw: 0.8
+      Target Frame: camera_init
+Window Geometry:
+  Width: 1200
+  Height: 800

@@ -1,0 +1,44 @@
+# 仿真专用配置，不直接用于实物标定。
+# 输入来自 iris_0 下的雷达插件，而非真实 livox_ros_driver2 节点。
+common:
+  lid_topic: /iris_0/livox/lidar
+  imu_topic: /iris_0/livox/imu
+  time_sync_en: false
+  time_offset_lidar_to_imu: 0.0
+
+# 仿真每帧只有约 3000 点，先保留有效点，避免再次抽稀。
+feature_extract_enable: false
+point_filter_num: 1
+
+# Livox CustomMsg 预处理；blind 的单位为米。
+# 当前插件逐点 offset_time 全零，仍是瞬时扫描近似。
+preprocess:
+  lidar_type: 1
+  scan_line: 4
+  blind: 0.5
+
+# 状态估计噪声与建图范围；det_range 的单位为米。
+mapping:
+  imu_init_duration: 10.0
+  acc_cov: 0.1
+  gyr_cov: 0.1
+  b_acc_cov: 0.0001
+  b_gyr_cov: 0.0001
+  fov_degree: 360
+  det_range: 100.0
+  # 仿真雷达与其 IMU 共点同轴；实物必须使用真实标定值。
+  extrinsic_est_en: false
+  extrinsic_T: [0.0, 0.0, 0.0]
+  extrinsic_R: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+
+# 可视化和后续规划接口；开启输出不等于已接通 EGO。
+publish:
+  path_en: true
+  scan_publish_en: true
+  dense_publish_en: false
+  scan_bodyframe_pub_en: true
+
+# 默认不累计保存 PCD，避免长时间仿真占用过多内存和磁盘。
+pcd_save:
+  pcd_save_en: false
+  interval: -1

@@ -1,0 +1,8 @@
+manager/max_vel: 0.35
+manager/max_acc: 0.4
+search/max_vel: 0.35
+search/max_acc: 0.4
+optimization/max_vel: 0.35
+optimization/max_acc: 0.4
+manager/preserve_search_boundary: true
+fsm/retain_validated_segment: true

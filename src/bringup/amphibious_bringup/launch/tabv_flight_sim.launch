@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <arg name="localization" default="px4_sim"/>
+    <arg name="source_frame" default="$(eval 'tabv_sim_origin' if arg('localization') == 'px4_sim' else 'camera_init')"/>
+    <arg name="odometry_topic" default="$(eval '/tabv/sim_sensor_odometry' if arg('localization') == 'px4_sim' else '/Odometry')"/>
+    <arg name="cloud_topic" default="$(eval '/tabv/sim_registered_cloud' if arg('localization') == 'px4_sim' else '/cloud_registered')"/>
+    <!-- 仅仿真、仅空中：必须显式 prepare/takeoff；不执行地面或混合轨迹。 -->
+    <arg name="gui" default="true"/>
+    <arg name="rviz" default="true"/>
+    <arg name="world" default=""/>
+    <arg name="takeoff_height" default="1.1"/>
+    <arg name="goal_height" default="1.1"/>
+    <arg name="minimum_air_height" default="0.85"/>
+    <include file="$(find amphibious_bringup)/launch/simulation.launch">
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="world" value="$(arg world)"/>
+        <arg name="ground_drive" value="true"/>
+    </include>
+    <arg name="run_fastlio" default="$(eval arg('localization') != 'px4_sim')"/>
+    <include if="$(arg run_fastlio)" file="$(find amphibious_bringup)/launch/fastlio_sim.launch">
+        <arg name="rviz" value="false"/>
+    </include>
+    <node if="$(eval arg('localization') == 'px4_sim')" name="tabv_sim_localization" pkg="amphibious_control" type="tabv_sim_localization.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+    </node>
+    <!-- 三维障碍检查保留；本入口不认证未知地面/沟壑。 -->
+    <include file="$(find amphibious_bringup)/launch/tabv_planner.launch">
+        <arg name="rviz" value="$(arg rviz)"/>
+        <arg name="require_ground_support" value="false"/>
+        <arg name="ground_height_reference" value="true"/>
+        <arg name="source_frame" value="$(arg source_frame)"/>
+        <arg name="odometry_topic" value="$(arg odometry_topic)"/>
+        <arg name="cloud_topic" value="$(arg cloud_topic)"/>
+        <arg name="air_execution" value="true"/>
+        <arg name="rviz_goal_height" value="$(arg goal_height)"/>
+        <arg name="minimum_motion_height" value="$(arg minimum_air_height)"/>
+    </include>
+    <node name="tabv_flight" pkg="amphibious_control" type="ego_flight.py" output="screen" required="true">
+        <remap from="/Odometry" to="$(arg odometry_topic)"/>
+        <remap from="/cloud_registered" to="$(arg cloud_topic)"/>
+        <param name="simulation_only" value="true"/>
+        <param name="source_frame" value="$(arg source_frame)"/>
+        <param name="planner_source" value="tabv_air_sim"/>
+        <param name="minimum_tabv_height" value="$(arg minimum_air_height)"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+        <param name="takeoff_height" value="$(arg takeoff_height)"/>
+        <param name="hover_thrust" value="0.63"/>
+        <param name="takeoff_timeout" value="45.0"/>
+        <param name="takeoff_speed" value="0.5"/>
+        <param name="settle_before_land" value="true"/>
+        <param name="landing_speed" value="0.5"/>
+        <param name="max_radius" value="6.0"/>
+        <param name="max_height" value="2.2"/>
+        <param name="max_speed" value="0.8"/>
+        <param name="max_acceleration" value="1.0"/>
+        <param name="max_localization_disagreement" value="0.6"/>
+    </node>
+</launch>

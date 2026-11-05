@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 使用包路径加载专用 RViz 配置，避免 shell 展开失败后打开默认视图。 -->
+    <arg name="rviz" default="true"/>
+
+    <!-- 独立定位入口：先启动 simulation.launch，再运行本文件。 -->
+    <!-- 当前仅准备了配置，尚未完成运动精度验证，也不连接轨迹控制。 -->
+    <rosparam command="load"
+              file="$(find amphibious_bringup)/config/sim/fastlio.yaml"/>
+
+    <!-- 点云滤波尺寸与局部地图边长，单位为米。 -->
+    <node name="laserMapping"
+          pkg="fast_lio"
+          type="fastlio_mapping"
+          output="screen">
+        <param name="filter_size_surf" value="0.2"/>
+        <param name="filter_size_map" value="0.2"/>
+        <param name="cube_side_length" value="200.0"/>
+        <param name="runtime_pos_log_enable" value="false"/>
+    </node>
+
+    <!-- 仅显示定位结果，不发布飞行控制目标。 -->
+    <node if="$(arg rviz)"
+          name="fastlio_rviz"
+          pkg="rviz"
+          type="rviz"
+          args="-d $(find amphibious_bringup)/rviz/fastlio.rviz"/>
+</launch>

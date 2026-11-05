@@ -1,0 +1,153 @@
+hit: 0.619039
+miss: -0.619039
+min log: -1.99243
+max: 2.19722
+thresh log: 1.38629
+[FSM]: from INIT to WAIT_TARGET
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[INFO] [1793521597.468377, 21.096000]: Flight PRESTREAM: Explicit takeoff requested; streaming ground hold first
+[INFO] [1793521599.966921, 23.100000]: Flight STARTING: Requesting OFFBOARD, then arming
+[INFO] [1793521617.851769, 38.112000]: Flight FAULT: OFFBOARD/arming timeout; no automatic retry after timeout
+[INFO] [1793521617.876556, 38.132000]: Flight RELEASED: FCU left armed OFFBOARD; never automatically reclaim control
+... logging to /home/uav1/.ros/log/dc5fb1bc-d5cd-11f1-9b1c-54ef33a0459f/roslaunch-uav1-desktop-1846736.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/ego_flight_sim.launch
+[1mstarted roslaunch server http://localhost:34815/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /ego_flight/mavros: /iris_0/mavros
+ * /ego_flight/max_acceleration: 1.0
+ * /ego_flight/max_height: 3.0
+ * /ego_flight/max_localization_disagreement: 0.6
+ * /ego_flight/max_radius: 6.0
+ * /ego_flight/max_speed: 0.8
+ * /ego_flight/mounts: /home/uav1/amphib...
+ * /ego_flight/simulation_only: True
+ * /ego_flight/takeoff_height: 1.0
+ * /ego_planner/bspline/limit_acc: 0.5
+ * /ego_planner/bspline/limit_ratio: 1.1
+ * /ego_planner/bspline/limit_vel: 0.5
+ * /ego_planner/fsm/emergency_time: 1.0
+ * /ego_planner/fsm/fail_safe: True
+ * /ego_planner/fsm/flight_type: 1
+ * /ego_planner/fsm/odom_twist_in_body: True
+ * /ego_planner/fsm/planning_horizen_time: 3.0
+ * /ego_planner/fsm/planning_horizon: 4.0
+ * /ego_planner/fsm/realworld_experiment: False
+ * /ego_planner/fsm/thresh_no_replan_meter: 0.5
+ * /ego_planner/fsm/thresh_replan_time: 1.0
+ * /ego_planner/fsm/use_goal_height: True
+ * /ego_planner/fsm/waypoint_num: 0
+ * /ego_planner/grid_map/cx: 323.3
+ * /ego_planner/grid_map/cy: 235.0
+ * /ego_planner/grid_map/depth_filter_margin: 2
+ * /ego_planner/grid_map/depth_filter_maxdist: 5.0
+ * /ego_planner/grid_map/depth_filter_mindist: 0.2
+ * /ego_planner/grid_map/depth_filter_tolerance: 0.15
+ * /ego_planner/grid_map/frame_id: camera_init
+ * /ego_planner/grid_map/fx: 384.4
+ * /ego_planner/grid_map/fy: 384.4
+ * /ego_planner/grid_map/ground_height: -1.0
+ * /ego_planner/grid_map/k_depth_scaling_factor: 1000.0
+ * /ego_planner/grid_map/local_map_margin: 10
+ * /ego_planner/grid_map/local_update_range_x: 5.5
+ * /ego_planner/grid_map/local_update_range_y: 5.5
+ * /ego_planner/grid_map/local_update_range_z: 4.5
+ * /ego_planner/grid_map/map_size_x: 30.0
+ * /ego_planner/grid_map/map_size_y: 30.0
+ * /ego_planner/grid_map/map_size_z: 6.0
+ * /ego_planner/grid_map/max_ray_length: 5.0
+ * /ego_planner/grid_map/min_ray_length: 0.3
+ * /ego_planner/grid_map/obstacles_inflation: 0.4
+ * /ego_planner/grid_map/p_hit: 0.65
+ * /ego_planner/grid_map/p_max: 0.9
+ * /ego_planner/grid_map/p_min: 0.12
+ * /ego_planner/grid_map/p_miss: 0.35
+ * /ego_planner/grid_map/p_occ: 0.8
+ * /ego_planner/grid_map/pose_type: 2
+ * /ego_planner/grid_map/resolution: 0.2
+ * /ego_planner/grid_map/show_occ_time: False
+ * /ego_planner/grid_map/skip_pixel: 2
+ * /ego_planner/grid_map/use_depth_filter: True
+ * /ego_planner/grid_map/visualization_truncate_height: 5.0
+ * /ego_planner/manager/control_points_distance: 0.4
+ * /ego_planner/manager/drone_id: 0
+ * /ego_planner/manager/feasibility_tolerance: 0.05
+ * /ego_planner/manager/max_acc: 0.5
+ * /ego_planner/manager/max_jerk: 2.0
+ * /ego_planner/manager/max_vel: 0.5
+ * /ego_planner/manager/planning_horizon: 4.0
+ * /ego_planner/manager/use_distinctive_trajs: False
+ * /ego_planner/optimization/dist0: 0.5
+ * /ego_planner/optimization/lambda_collision: 0.5
+ * /ego_planner/optimization/lambda_feasibility: 0.1
+ * /ego_planner/optimization/lambda_fitness: 1.0
+ * /ego_planner/optimization/lambda_smooth: 1.0
+ * /ego_planner/optimization/max_acc: 0.5
+ * /ego_planner/optimization/max_vel: 0.5
+ * /ego_planner/optimization/swarm_clearance: 0.5
+ * /ego_planner/prediction/lambda: 1.0
+ * /ego_planner/prediction/obj_num: 0
+ * /ego_planner/prediction/predict_rate: 1.0
+ * /planning_goal/frame: camera_init
+ * /planning_goal/goal_height: 1.0
+ * /planning_goal/map_max: [15.0, 15.0, 5.0]
+ * /planning_goal/map_min: [-15.0, -15.0, -1.0]
+ * /planning_goal/max_input_age: 2.0
+ * /planning_goal/require_flight_ready: True
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    ego_flight (amphibious_control/ego_flight.py)
+    ego_planner (ego_planner/ego_planner_node)
+    planning_goal (amphibious_bringup/planning_goal.py)
+
+[1mROS_MASTER_URI=http://127.0.0.1:36491[0m
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/ego_flight_sim.launch http://127.0.0.1:36491
+[1mprocess[planning_goal-1]: started with pid [1846767][0m
+[1mprocess[ego_planner-2]: started with pid [1846768][0m
+[1mprocess[ego_flight-3]: started with pid [1846769][0m
+[ego_flight-3] killing on exit
+[ego_planner-2] killing on exit
+[planning_goal-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

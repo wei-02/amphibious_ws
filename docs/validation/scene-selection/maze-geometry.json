@@ -1,0 +1,224 @@
+{
+  "world": "/home/uav1/amphibious_ws/src/simulation/amphibious_gazebo/worlds/ego_swarm.world",
+  "unchanged_copy": true,
+  "walls": 15,
+  "spawn_xyz": [
+    -3,
+    -2,
+    0.5
+  ],
+  "minimum_horizontal_wall_clearance_m": 1.4432985401522942,
+  "geometry_only_not_flight_validation": true,
+  "wall_geometry": [
+    {
+      "name": "Wall_0",
+      "center": [
+        0.0,
+        9.999996999999999,
+        1.25
+      ],
+      "size": [
+        20.15,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 11.924997
+    },
+    {
+      "name": "Wall_1",
+      "center": [
+        10.0,
+        0.0,
+        1.25
+      ],
+      "size": [
+        20.15,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 12.924992653502091
+    },
+    {
+      "name": "Wall_10",
+      "center": [
+        -8.23061,
+        -6.685112999999999,
+        1.25
+      ],
+      "size": [
+        3.5,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 5.776485769468232
+    },
+    {
+      "name": "Wall_14",
+      "center": [
+        6.40807,
+        -5.4714529999999995,
+        1.25
+      ],
+      "size": [
+        7.25,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 6.706692818780799
+    },
+    {
+      "name": "Wall_16",
+      "center": [
+        6.47889,
+        -3.005993,
+        1.25
+      ],
+      "size": [
+        5.0,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 9.403886304717432
+    },
+    {
+      "name": "Wall_18",
+      "center": [
+        6.53307,
+        5.572927,
+        1.25
+      ],
+      "size": [
+        7.0,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 9.623771599327984
+    },
+    {
+      "name": "Wall_2",
+      "center": [
+        0.0,
+        -10.000033,
+        1.25
+      ],
+      "size": [
+        20.15,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 7.9250250392024535
+    },
+    {
+      "name": "Wall_20",
+      "center": [
+        2.95926,
+        4.512517,
+        1.25
+      ],
+      "size": [
+        5.75,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 6.917797582779497
+    },
+    {
+      "name": "Wall_22",
+      "center": [
+        -0.685123,
+        7.107337,
+        1.25
+      ],
+      "size": [
+        6.0,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 6.505118615899978
+    },
+    {
+      "name": "Wall_24",
+      "center": [
+        -5.92837,
+        2.844877,
+        1.25
+      ],
+      "size": [
+        5.25,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 3.6151791725989937
+    },
+    {
+      "name": "Wall_26",
+      "center": [
+        -4.52136,
+        3.184017,
+        1.25
+      ],
+      "size": [
+        2.75,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 5.111112986022613
+    },
+    {
+      "name": "Wall_3",
+      "center": [
+        -10.0,
+        0.0,
+        1.25
+      ],
+      "size": [
+        20.15,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 6.92499265354257
+    },
+    {
+      "name": "Wall_5",
+      "center": [
+        -5.1405,
+        0.314,
+        1.25
+      ],
+      "size": [
+        9.76148,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 2.239
+    },
+    {
+      "name": "Wall_6",
+      "center": [
+        -0.335,
+        -3.236003,
+        1.25
+      ],
+      "size": [
+        7.25,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 2.590004540074548
+    },
+    {
+      "name": "Wall_8",
+      "center": [
+        -3.91819,
+        -6.546393,
+        1.25
+      ],
+      "size": [
+        6.75,
+        0.15,
+        2.5
+      ],
+      "spawn_horizontal_clearance_m": 1.4432985401522942
+    }
+  ]
+}

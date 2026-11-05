@@ -1,0 +1,5 @@
+stationary_duration: 1.0
+stopping_timeout: 30.0
+takeoff_timeout: 45.0
+landing_timeout: 90.0
+pose_refresh_delay: 0.5

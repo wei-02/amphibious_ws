@@ -1,0 +1,41 @@
+{
+  "result": "passed",
+  "error": null,
+  "events": [
+    "ground inputs and authority ready",
+    "new ground goal accepted",
+    "TABV ground trajectory accepted",
+    "ground target reached and stationary",
+    "new ground goal accepted",
+    "TABV ground trajectory accepted",
+    "ground target reached and stationary",
+    "new ground goal accepted",
+    "TABV ground trajectory accepted",
+    "ground target reached and stationary",
+    "wall-side target accepted",
+    "wall blocks ground-only planning",
+    "cancel"
+  ],
+  "final_status": {
+    "state": "CANCELED",
+    "reason": "Explicit cancel; select a new target",
+    "goal": null,
+    "ready": true,
+    "input_age": {
+      "allowed": 0.035,
+      "support": 0.058,
+      "planner": 0.046,
+      "odom": 0.032,
+      "obstacles": 0.252
+    }
+  },
+  "physical": [
+    -0.1366553209382379,
+    -0.791144474217917,
+    0.16523642303706199
+  ],
+  "armed": false,
+  "localization": "ground_sim",
+  "localization_note": "ground_sim uses Gazebo chassis TRUE pose, not encoders or FAST-LIO",
+  "flat_floor_prior": true
+}

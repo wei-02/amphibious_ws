@@ -1,0 +1,32 @@
+[rospy.client][INFO] 2026-11-04 16:51:13,262: init_node, name[/tabv_ground], pid[1316833]
+[xmlrpc][INFO] 2026-11-04 16:51:13,296: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-11-04 16:51:13,306: Started XML-RPC server [http://uav1-desktop:33889/]
+[rospy.init][INFO] 2026-11-04 16:51:13,311: ROS Slave URI: [http://uav1-desktop:33889/]
+[rospy.impl.masterslave][INFO] 2026-11-04 16:51:13,312: _ready: http://uav1-desktop:33889/
+[rospy.registration][INFO] 2026-11-04 16:51:13,333: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-11-04 16:51:13,335: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-11-04 16:51:13,412: registered with master
+[rospy.rosout][INFO] 2026-11-04 16:51:13,413: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-11-04 16:51:13,429: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-11-04 16:51:13,433: initializing /clock core topic
+[rospy.simtime][INFO] 2026-11-04 16:51:13,465: connected to core topic /clock
+[rospy.internal][INFO] 2026-11-04 16:51:13,587: topic[/iris_0/mavros/state] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,631: topic[/iris_0/mavros/extended_state] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,688: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,692: topic[/hybrid/ground_allowed] adding connection to [http://uav1-desktop:34145/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,696: topic[/ground/cmd_vel_auto] adding connection to [/ground_control], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,708: topic[/tabv/map/occupancy_inflate] adding connection to [http://uav1-desktop:35161/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,711: topic[/ground/auto_enabled] adding connection to [/ground_control], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,751: topic[/tabv_ground/ready] adding connection to [/tabv_fixed_mission], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,825: topic[/tabv_ground/status] adding connection to [/tabv_fixed_mission], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,879: topic[/tabv_ground/ready] adding connection to [/air/tabv_preview], count 1
+[rospy.internal][INFO] 2026-11-04 16:51:14,203: topic[/tabv/ground_support] adding connection to [http://uav1-desktop:38493/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:14,270: topic[/tabv/odom] adding connection to [http://uav1-desktop:38493/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:14,298: topic[/tabv_ground/ready] adding connection to [/tabv_preview], count 2
+[rospy.internal][INFO] 2026-11-04 16:51:14,320: topic[/tabv/requested_goal] adding connection to [http://uav1-desktop:38493/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:14,333: topic[/tabv/ground_trajectory] adding connection to [http://uav1-desktop:38493/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:14,334: topic[/tabv/status] adding connection to [http://uav1-desktop:38493/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:15,905: topic[/clock] adding connection to [http://uav1-desktop:33645/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:21,202: topic[/ground/odom] adding connection to [http://uav1-desktop:33645/], count 0
+[rospy.internal][INFO] 2026-11-04 16:59:26,298: topic[/tabv_ground/status] adding connection to [/rostopic_1323097_1793782765982], count 1
+[rospy.internal][INFO] 2026-11-04 16:59:26,466: topic[/tabv_ground/status] removing connection to /rostopic_1323097_1793782765982

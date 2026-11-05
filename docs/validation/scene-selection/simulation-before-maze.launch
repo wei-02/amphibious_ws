@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 项目统一仿真入口；这里只启动基础仿真和 TF，不启动导航或控制。 -->
+    <arg name="gui" default="true"/>
+    <arg name="verbose" default="false"/>
+    <arg name="paused" default="false"/>
+
+    <!-- 模型安装位置与静态 TF 共用同一份配置，避免两处修改不一致。 -->
+    <arg name="mounts" default="$(find amphibious_bringup)/config/common/sensor_mounts.yaml"/>
+
+    <!-- Gazebo、飞机模型、PX4 SITL 和 MAVROS。 -->
+    <include file="$(find amphibious_gazebo)/launch/simulation.launch">
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="verbose" value="$(arg verbose)"/>
+        <arg name="paused" value="$(arg paused)"/>
+        <arg name="mounts" value="$(arg mounts)"/>
+    </include>
+
+    <!-- 发布 base_link 到雷达、相机及光学坐标系的静态变换。 -->
+    <node name="sensor_frames"
+          pkg="amphibious_bringup"
+          type="sensor_frames.py">
+        <param name="mounts" value="$(arg mounts)"/>
+    </node>
+</launch>

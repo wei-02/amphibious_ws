@@ -1,2 +1,34 @@
 __pycache__/
 *.py[cod]
+*.orig
+*.rej
+*~
+/build/
+/devel/
+/install/
+/logs/
+/backups/
+/archive/
+/.catkin_tools/
+# Keep the verified NX SITL runtime and only the PX4 support models referenced by
+# amphibious_px4.sdf. The full local PX4/NuttX source tree remains on NX but is
+# intentionally not vendored into this workspace repository.
+/vendor/PX4_Firmware/*
+!/vendor/PX4_Firmware/runtime/
+!/vendor/PX4_Firmware/runtime/**
+!/vendor/PX4_Firmware/Tools/
+/vendor/PX4_Firmware/Tools/*
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/
+/vendor/PX4_Firmware/Tools/sitl_gazebo/*
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/
+/vendor/PX4_Firmware/Tools/sitl_gazebo/models/*
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/bumper_sensor_iris/
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/bumper_sensor_iris/**
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/gps/
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/gps/**
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/imu_gazebo/
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/imu_gazebo/**
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/stereo_camera/
+!/vendor/PX4_Firmware/Tools/sitl_gazebo/models/stereo_camera/**
+/src/localization/FAST_LIO/Log/*
+/src/localization/FAST_LIO/PCD/*

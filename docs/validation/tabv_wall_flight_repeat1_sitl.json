@@ -1,0 +1,157 @@
+{
+  "result": "passed",
+  "error": null,
+  "events": [
+    {
+      "wall_time": 1793761549.4449425,
+      "sim_time": 13.084,
+      "text": "FLIGHT IDLE: Waiting for explicit /flight/takeoff"
+    },
+    {
+      "wall_time": 1793761549.541253,
+      "sim_time": 13.172,
+      "text": "PASS fresh simulation input"
+    },
+    {
+      "wall_time": 1793761555.587816,
+      "sim_time": 18.084,
+      "text": "PASS PX4 parameters synchronized"
+    },
+    {
+      "wall_time": 1793761567.7307713,
+      "sim_time": 28.4,
+      "text": "/flight/prepare: success: True\nmessage: \"Simulation COM_RCL_EXCEPT: 4 -> 4; only OFFBOARD no-RC bit enabled\""
+    },
+    {
+      "wall_time": 1793761567.8044276,
+      "sim_time": 28.468,
+      "text": "/flight/takeoff: success: True\nmessage: \"Accepted: prestream, OFFBOARD, arm, then slow vertical ascent\""
+    },
+    {
+      "wall_time": 1793761567.8056898,
+      "sim_time": 28.468,
+      "text": "FLIGHT PRESTREAM: Explicit takeoff requested; streaming ground hold first"
+    },
+    {
+      "wall_time": 1793761569.9225411,
+      "sim_time": 30.472,
+      "text": "FLIGHT STARTING: Requesting OFFBOARD, then arming"
+    },
+    {
+      "wall_time": 1793761571.2331626,
+      "sim_time": 31.688,
+      "text": "FLIGHT TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned"
+    },
+    {
+      "wall_time": 1793761594.6704888,
+      "sim_time": 50.588,
+      "text": "FLIGHT HOLD: Takeoff complete; ready for RViz or coordinate goal"
+    },
+    {
+      "wall_time": 1793761594.6735332,
+      "sim_time": 50.588,
+      "text": "PASS takeoff HOLD"
+    },
+    {
+      "wall_time": 1793761595.6755369,
+      "sim_time": 51.488,
+      "text": "GOAL (0.8, 0.1)"
+    },
+    {
+      "wall_time": 1793761595.854353,
+      "sim_time": 51.648,
+      "text": "FLIGHT TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame"
+    },
+    {
+      "wall_time": 1793761595.8768258,
+      "sim_time": 51.672,
+      "text": "PASS new planned path accepted"
+    },
+    {
+      "wall_time": 1793761602.297783,
+      "sim_time": 57.552,
+      "text": "PASS target reached error_xy=0.206 physical=[-2.4091670458095993, -1.8424810405712675, 1.4532094467968022]"
+    },
+    {
+      "wall_time": 1793761602.2981102,
+      "sim_time": 57.552,
+      "text": "GOAL (5.3, 1.2)"
+    },
+    {
+      "wall_time": 1793761605.003378,
+      "sim_time": 59.848,
+      "text": "PASS new planned path accepted"
+    },
+    {
+      "wall_time": 1793761630.5116057,
+      "sim_time": 81.628,
+      "text": "PASS target reached error_xy=0.224 physical=[2.066723281138807, -0.9111522243557633, 1.1359493515187282]"
+    },
+    {
+      "wall_time": 1793761630.5327303,
+      "sim_time": 81.648,
+      "text": "/flight/hold: success: True\nmessage: \"Paused; call /flight/resume before sending a new goal\""
+    },
+    {
+      "wall_time": 1793761630.5536401,
+      "sim_time": 81.664,
+      "text": "/flight/land: success: True\nmessage: \"Landing requested; verify mode and touchdown\""
+    },
+    {
+      "wall_time": 1793761630.5918272,
+      "sim_time": 81.704,
+      "text": "FLIGHT LANDING: Hold to reduce velocity before AUTO.LAND"
+    },
+    {
+      "wall_time": 1793761642.159476,
+      "sim_time": 91.716,
+      "text": "FLIGHT LANDED: Landing complete; ready for ground handover and another explicit takeoff"
+    },
+    {
+      "wall_time": 1793761642.180309,
+      "sim_time": 91.728,
+      "text": "PASS AUTO.LAND touchdown and disarm"
+    }
+  ],
+  "stages": [
+    "HOLD",
+    "IDLE",
+    "LANDED",
+    "LANDING",
+    "PRESTREAM",
+    "STARTING",
+    "TAKEOFF",
+    "TRACKING"
+  ],
+  "final_flight": "LANDED: Landing complete; ready for ground handover and another explicit takeoff",
+  "final_planner": {
+    "planning_only": false,
+    "execution_enabled": true,
+    "source_frame": "tabv_sim_origin",
+    "require_ground_support": false,
+    "preview_mode": "air_only_sim_execution",
+    "input_ready": true,
+    "planner_state": "NO_PATH",
+    "trajectory_fresh": false,
+    "last_traj_id": null,
+    "native_search_modes": {},
+    "obstacle_voxels": 2240,
+    "input_fault": "",
+    "raw_base_height": -0.08964945367516028,
+    "ground_height_correction": 0.1468705683106278,
+    "ground_height_anchor_active": false,
+    "ground_supported_cells": 0,
+    "ground_blocked_cells": 0,
+    "ground_unknown_cells": 6400,
+    "base_support_available": false,
+    "map_semantics": "AIR-ONLY SIM: observed 3D obstacles, no ground or unknown-space safety certification"
+  },
+  "physical": [
+    2.09444809143218,
+    -0.8825120320838815,
+    0.16524709800849463
+  ],
+  "armed": false,
+  "source": "Gazebo + PX4 SITL + MAVROS + TABV",
+  "localization": "tabv_sim_origin"
+}

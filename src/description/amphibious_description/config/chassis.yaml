@@ -1,0 +1,12 @@
+wheel_radius: 0.0215
+wheel_width: 0.020
+wheel_separation: 0.344
+wheel_torque: 0.2
+friction: 0.8
+command_timeout: 0.3
+max_linear: 0.3
+max_angular: 0.5
+landing_brake_torque: 0.1
+turn_lateral_friction: 0.12
+parking_when_disabled: true
+parking_brake_torque: 0.1

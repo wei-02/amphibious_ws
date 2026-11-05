@@ -1,0 +1,12 @@
+{
+  "test": "old recorded lidar/IMU -> rebuilt FAST-LIO -> EGO map; no target or controls",
+  "passed_transport_chain": true,
+  "odometry_messages": 137,
+  "registered_cloud_messages": 137,
+  "inflated_map_messages": 129,
+  "max_inflated_map_points": 14776,
+  "frame": "camera_init",
+  "max_position_norm_m": 1.2460000409224612,
+  "max_published_body_speed_m_s": 1.0685716942241903,
+  "limitation": "Old recording predates scan fix; transport success does not validate localization accuracy or collision avoidance."
+}

@@ -1,11 +1,13 @@
 {
-    "cmake.sourceDirectory": "/home/w/amphibious_description/src",
+    "cmake.sourceDirectory": "${workspaceFolder}/src",
     "github.copilot.chat.codeGeneration.useInstructionFiles": true,
     "ros.distro": "noetic",
     "python.autoComplete.extraPaths": [
-        "/opt/ros/noetic/lib/python3/dist-packages"
+        "/opt/ros/noetic/lib/python3/dist-packages",
+        "${workspaceFolder}/devel/lib/python3/dist-packages"
     ],
     "python.analysis.extraPaths": [
-        "/opt/ros/noetic/lib/python3/dist-packages"
+        "/opt/ros/noetic/lib/python3/dist-packages",
+        "${workspaceFolder}/devel/lib/python3/dist-packages"
     ]
 }

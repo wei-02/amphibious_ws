@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="amphibious_chassis" params="prefix:=''">
+    <xacro:amphibious_mesh_link name="${prefix}base_link" mesh="base_link.STL" mass="3.5"
+      com="0.0027059 -0.0007778 -0.0038969" ixx="0.00653956" ixy="-0.000145473"
+      ixz="-0.000147199" iyy="0.0155666" iyz="4.67329e-06" izz="0.0202676"/>
+
+    <xacro:amphibious_mesh_link name="${prefix}front_left_link" mesh="front_left_link.STL" mass="0.12"
+      com="1.29093e-06 -8.00973e-06 -0.00437728" ixx="5.48346e-05" ixy="-6.08258e-09"
+      ixz="7.08959e-10" iyy="5.48164e-05" iyz="9.20463e-11" izz="0.000108803"/>
+    <joint name="${prefix}front_left_joint" type="continuous">
+      <origin xyz="0.15948 0.1565 0.073247" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/><child link="${prefix}front_left_link"/><axis xyz="0 0 1"/>
+    </joint>
+
+    <xacro:amphibious_mesh_link name="${prefix}front_right_link" mesh="front_right_link.STL" mass="0.12"
+      com="-5.14355e-06 -3.32574e-06 -0.00437715" ixx="5.48281e-05" ixy="2.83473e-10"
+      ixz="-6.46470e-10" iyy="5.48487e-05" iyz="-4.76682e-10" izz="0.000108829"/>
+    <joint name="${prefix}front_right_joint" type="continuous">
+      <origin xyz="0.15948 -0.1565 0.073247" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/><child link="${prefix}front_right_link"/><axis xyz="0 0 1"/>
+    </joint>
+
+    <xacro:amphibious_mesh_link name="${prefix}back_left_link" mesh="back_left_link.STL" mass="0.12"
+      com="-6.98179e-06 8.71296e-07 -0.00437714" ixx="5.48190e-05" ixy="-5.44839e-09"
+      ixz="-1.25899e-10" iyy="5.48342e-05" iyz="-1.12984e-09" izz="0.000108805"/>
+    <joint name="${prefix}back_left_joint" type="continuous">
+      <origin xyz="-0.15948 0.1565 0.073247" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/><child link="${prefix}back_left_link"/><axis xyz="0 0 1"/>
+    </joint>
+
+    <xacro:amphibious_mesh_link name="${prefix}back_right_link" mesh="back_right_link.STL" mass="0.12"
+      com="1.29088e-06 -8.00962e-06 -0.00437728" ixx="5.48346e-05" ixy="-6.08259e-09"
+      ixz="7.08963e-10" iyy="5.48164e-05" iyz="9.20538e-11" izz="0.000108803"/>
+    <joint name="${prefix}back_right_joint" type="continuous">
+      <origin xyz="-0.15948 -0.1565 0.073247" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/><child link="${prefix}back_right_link"/><axis xyz="0 0 1"/>
+    </joint>
+  </xacro:macro>
+</robot>

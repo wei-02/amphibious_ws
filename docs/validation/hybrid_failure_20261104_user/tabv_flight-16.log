@@ -1,0 +1,61 @@
+[rospy.client][INFO] 2026-11-04 16:51:13,091: init_node, name[/tabv_flight], pid[1316853]
+[xmlrpc][INFO] 2026-11-04 16:51:13,099: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-11-04 16:51:13,101: Started XML-RPC server [http://uav1-desktop:42321/]
+[rospy.impl.masterslave][INFO] 2026-11-04 16:51:13,102: _ready: http://uav1-desktop:42321/
+[rospy.init][INFO] 2026-11-04 16:51:13,102: ROS Slave URI: [http://uav1-desktop:42321/]
+[rospy.registration][INFO] 2026-11-04 16:51:13,112: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-11-04 16:51:13,112: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-11-04 16:51:13,207: registered with master
+[rospy.rosout][INFO] 2026-11-04 16:51:13,207: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-11-04 16:51:13,221: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-11-04 16:51:13,225: initializing /clock core topic
+[rospy.simtime][INFO] 2026-11-04 16:51:13,230: connected to core topic /clock
+[rospy.internal][INFO] 2026-11-04 16:51:13,314: topic[/tf] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,319: topic[/tf_static] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,331: topic[/tf_static] adding connection to [http://uav1-desktop:34781/], count 1
+[rospy.internal][INFO] 2026-11-04 16:51:13,453: topic[/iris_0/mavros/state] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,465: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,511: topic[/iris_0/mavros/extended_state] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,512: topic[/iris_0/mavros/local_position/pose] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,528: topic[/flight/status] adding connection to [/mode_manager], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,556: topic[/iris_0/mavros/local_position/velocity_local] adding connection to [http://uav1-desktop:34521/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,592: topic[/iris_0/mavros/setpoint_raw/local] adding connection to [/iris_0/mavros], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,607: topic[/tabv/sim_sensor_odometry] adding connection to [http://uav1-desktop:41985/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,671: topic[/tabv/sim_registered_cloud] adding connection to [http://uav1-desktop:41985/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,678: topic[/hybrid/takeoff_allowed] adding connection to [http://uav1-desktop:34145/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,704: topic[/flight/status] adding connection to [/tabv_fixed_mission], count 1
+[rospy.internal][INFO] 2026-11-04 16:51:13,740: topic[/tabv_air/status] adding connection to [http://uav1-desktop:33467/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,741: topic[/mission/active] adding connection to [http://uav1-desktop:37821/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,753: topic[/tabv_air/requested_goal] adding connection to [http://uav1-desktop:33467/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,772: topic[/flight/ready] adding connection to [/air/tabv_preview], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,794: topic[/tabv_air/air_bspline] adding connection to [http://uav1-desktop:33467/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:13,796: topic[/flight/ready] adding connection to [/tabv_fixed_mission], count 1
+[rospy.internal][INFO] 2026-11-04 16:51:13,816: topic[/tf] adding connection to [http://uav1-desktop:33467/], count 1
+[rospy.internal][INFO] 2026-11-04 16:51:14,223: topic[/flight/ready] adding connection to [/tabv_preview], count 2
+[rospy.internal][INFO] 2026-11-04 16:51:14,324: topic[/tf] adding connection to [http://uav1-desktop:38493/], count 2
+[rospy.internal][INFO] 2026-11-04 16:51:15,883: topic[/clock] adding connection to [http://uav1-desktop:33645/], count 0
+[rospy.internal][INFO] 2026-11-04 16:51:18,349: topic[/tf] adding connection to [http://uav1-desktop:33645/], count 3
+[rosout][WARNING] 2026-11-04 16:55:55,386: Simulation MPC_THR_HOVER: 0.630 -> 0.630
+[rosout][WARNING] 2026-11-04 16:55:55,467: Simulation MPC_LAND_SPEED: 0.500 -> 0.500 m/s
+[rosout][WARNING] 2026-11-04 16:55:55,472: Simulation COM_RCL_EXCEPT: 4 -> 4; only OFFBOARD no-RC bit enabled
+[rosout][INFO] 2026-11-04 16:55:55,678: Flight PRESTREAM: Explicit takeoff requested; streaming ground hold first
+[rosout][INFO] 2026-11-04 16:55:59,499: Flight STARTING: Requesting OFFBOARD, then arming
+[rosout][INFO] 2026-11-04 16:55:59,564: FCU request OFFBOARD: mode_sent: True
+[rosout][INFO] 2026-11-04 16:56:00,588: FCU request OFFBOARD: mode_sent: True
+[rosout][INFO] 2026-11-04 16:56:01,631: FCU request arm: success: True
+result: 0
+[rosout][INFO] 2026-11-04 16:56:02,708: FCU request arm: success: True
+result: 0
+[rosout][INFO] 2026-11-04 16:56:02,917: Flight TAKEOFF: Vertical ascent at at most 0.50 m/s; not obstacle planned
+[rosout][INFO] 2026-11-04 16:56:30,442: Flight HOLD: Takeoff complete; ready for RViz or coordinate goal
+[rosout][INFO] 2026-11-04 16:56:30,542: Flight HOLD: New TABV goal received; hold until its validated trajectory arrives
+[rosout][INFO] 2026-11-04 16:56:30,749: Flight TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame
+[rosout][INFO] 2026-11-04 16:56:31,842: Flight TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame
+[rosout][INFO] 2026-11-04 16:56:32,852: Flight TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame
+[rosout][INFO] 2026-11-04 16:56:33,856: Flight TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame
+[rosout][INFO] 2026-11-04 16:56:34,802: Flight TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame
+[rosout][INFO] 2026-11-04 16:56:35,912: Flight TRACKING: Following tabv_air_sim B-spline in aligned PX4 ENU frame
+[rosout][INFO] 2026-11-04 16:56:36,743: Flight HOLD: TABV planning unavailable: state=NO_PATH input=True heartbeat_age=0.017; select a new goal or land
+[rospy.internal][INFO] 2026-11-04 16:59:19,117: topic[/flight/status] adding connection to [/rostopic_1322910_1793782758630], count 2
+[rospy.internal][INFO] 2026-11-04 16:59:19,258: topic[/flight/status] removing connection to /rostopic_1322910_1793782758630
+[rosout][INFO] 2026-11-04 16:59:30,510: Flight FAULT: Hybrid/mission authority expired; ground remains inhibited

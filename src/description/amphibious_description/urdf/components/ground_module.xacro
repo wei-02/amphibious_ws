@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="amphibious_wheel" params="prefix name parent xyz mesh">
+    <xacro:amphibious_mesh_link name="${prefix}${name}_wheel_link" mesh="${mesh}" mass="0.0274732"
+      com="0 0 0" ixx="4.26236e-06" ixy="0" ixz="0" iyy="6.69317e-06" iyz="0" izz="4.26236e-06"/>
+    <joint name="${prefix}${name}_wheel_joint" type="continuous">
+      <origin xyz="${xyz}" rpy="0 0 0"/><parent link="${prefix}${parent}"/>
+      <child link="${prefix}${name}_wheel_link"/><axis xyz="0 1 0"/>
+      <limit effort="0.2" velocity="50"/><dynamics damping="0.02" friction="0.01"/>
+    </joint>
+  </xacro:macro>
+  <xacro:macro name="amphibious_ground_module" params="prefix:=''">
+    <xacro:amphibious_mesh_link name="${prefix}left_link" mesh="left_link.STL" mass="0.9"
+      com="-0.00143154 0.00791570 -0.0986784" ixx="0.000671694" ixy="1.20096e-05"
+      ixz="4.60044e-06" iyy="0.0131366" iyz="3.64877e-05" izz="0.0126848"/>
+    <joint name="${prefix}left_joint" type="revolute">
+      <origin xyz="0 0.153 -0.00752" rpy="0 0 0"/><parent link="${prefix}base_link"/>
+      <child link="${prefix}left_link"/><axis xyz="1 0 0"/>
+      <limit lower="0" upper="1.57" effort="50" velocity="2"/><dynamics damping="1" friction="0.5"/>
+    </joint>
+    <xacro:amphibious_mesh_link name="${prefix}right_link" mesh="right_link.STL" mass="0.9"
+      com="-0.00143084 -0.00791565 -0.0986783" ixx="0.000671698" ixy="-1.20125e-05"
+      ixz="4.60027e-06" iyy="0.0131367" iyz="-3.64883e-05" izz="0.0126848"/>
+    <joint name="${prefix}right_joint" type="revolute">
+      <origin xyz="0 -0.153 -0.0075" rpy="0 0 0"/><parent link="${prefix}base_link"/>
+      <child link="${prefix}right_link"/><axis xyz="-1 0 0"/>
+      <limit lower="0" upper="1.57" effort="50" velocity="2"/><dynamics damping="1" friction="0.5"/>
+    </joint>
+    <xacro:amphibious_wheel prefix="${prefix}" name="front_left" parent="left_link"
+      xyz="0.20016 0.019 -0.1364" mesh="front_left_wheel_link.STL"/>
+    <xacro:amphibious_wheel prefix="${prefix}" name="back_left" parent="left_link"
+      xyz="-0.20016 0.019 -0.1364" mesh="back_left_wheel_link.STL"/>
+    <xacro:amphibious_wheel prefix="${prefix}" name="front_right" parent="right_link"
+      xyz="0.20016 -0.019 -0.1364" mesh="front_right_wheel_link.STL"/>
+    <xacro:amphibious_wheel prefix="${prefix}" name="back_right" parent="right_link"
+      xyz="-0.20016 -0.019 -0.1364" mesh="back_right_wheel_link.STL"/>
+  </xacro:macro>
+</robot>

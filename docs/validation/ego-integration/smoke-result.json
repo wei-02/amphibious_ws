@@ -1,0 +1,17 @@
+{
+  "test": "isolated synthetic interface smoke test, not live sensor validation",
+  "passed": true,
+  "accepted_goals": 2,
+  "bspline_messages": 2,
+  "inflated_map_points": 750,
+  "marker_frame": "camera_init",
+  "command_height": 1.3,
+  "rviz_height": 1.0,
+  "guards": [
+    "missing sensors",
+    "wrong frame",
+    "out of bounds",
+    "stale sensors"
+  ],
+  "control_nodes_started": false
+}

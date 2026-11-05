@@ -1,0 +1,7 @@
+enabled: false
+backend: serial
+port: null
+baudrate: null
+command_header: 90
+feedback_header: 165
+command_timeout: 0.3

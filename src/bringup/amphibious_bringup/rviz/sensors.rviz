@@ -1,0 +1,60 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 35; 35; 35
+    Fixed Frame: base_link
+    Frame Rate: 15
+  Displays:
+    - Class: rviz/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 20
+    - Class: rviz/TF
+      Name: Sensor Frames
+      Enabled: true
+      Show Names: true
+    - Class: rviz/PointCloud2
+      Name: MID360
+      Enabled: true
+      Topic: /iris_0/livox/points
+      Queue Size: 2
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: AxisColor
+      Axis: Z
+      Decay Time: 0
+    - Class: rviz/Image
+      Name: D435i RGB
+      Enabled: true
+      Image Topic: /iris_0/camera/color/image_raw
+      Transport Hint: raw
+      Queue Size: 2
+    - Class: rviz/Image
+      Name: D435i Depth
+      Enabled: true
+      Image Topic: /iris_0/camera/depth/image_rect_raw
+      Transport Hint: raw
+      Queue Size: 2
+      Normalize Range: true
+    - Class: rviz/PointCloud2
+      Name: D435i Depth Points (high load)
+      Enabled: false
+      Topic: /iris_0/camera/depth/points
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 1
+      Color Transformer: AxisColor
+      Axis: Z
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 8
+      Pitch: 0.5
+      Yaw: 0.8
+Window Geometry:
+  Width: 1200
+  Height: 800

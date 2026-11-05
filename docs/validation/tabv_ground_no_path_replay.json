@@ -1,0 +1,15 @@
+{
+  "result": "passed",
+  "test": "isolated frozen live-map planning replay; no wheel commands published",
+  "goal": [
+    3.181281566619873,
+    3.5106241703033447
+  ],
+  "status": "PLAN_READY",
+  "control_points": 50,
+  "sampled_points": 150,
+  "endpoint_error": 3.68176706618791e-11,
+  "maximum_sample_height": 0.0,
+  "full_ground_support": true,
+  "physical_execution_tested": false
+}

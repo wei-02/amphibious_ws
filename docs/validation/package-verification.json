@@ -1,0 +1,16 @@
+{
+  "package_count": 23,
+  "resolved": {
+    "amphibious_description": "/home/uav1/amphibious_ws/src/description/amphibious_description",
+    "amphibious_gazebo": "/home/uav1/amphibious_ws/src/simulation/amphibious_gazebo",
+    "amphibious_bringup": "/home/uav1/amphibious_ws/src/bringup/amphibious_bringup",
+    "amphibious_control": "/home/uav1/amphibious_ws/src/control/amphibious_control",
+    "livox_laser_simulation": "/home/uav1/amphibious_ws/src/simulation/livox_laser_simulation",
+    "livox_ros_driver2": "/home/uav1/amphibious_ws/src/drivers/livox_ros_driver2",
+    "realsense2_camera": "/home/uav1/amphibious_ws/src/drivers/realsense-ros/realsense2_camera",
+    "fast_lio": "/home/uav1/amphibious_ws/src/localization/FAST_LIO",
+    "vins": "/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator",
+    "ego_planner": "/home/uav1/amphibious_ws/src/planning/ego_planner/plan_manage",
+    "gazebo_ros": "/home/uav1/amphibious_ws/src/simulation/gazebo_ros_pkgs/gazebo_ros"
+  }
+}

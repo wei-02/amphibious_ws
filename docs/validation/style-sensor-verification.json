@@ -1,0 +1,97 @@
+{
+  "interfaces": {
+    "lidar_custom": {
+      "topic": "/iris_0/livox/lidar",
+      "frame": "iris_0/mid360_link",
+      "messages": 74,
+      "last_stamp": 7.612,
+      "rate_sim_hz": 9.99,
+      "points": 3000,
+      "max_offset_time_ns": 0
+    },
+    "lidar_points": {
+      "topic": "/iris_0/livox/points",
+      "frame": "iris_0/mid360_link",
+      "messages": 74,
+      "last_stamp": 7.612,
+      "rate_sim_hz": 9.99,
+      "points": 3000
+    },
+    "lidar_imu": {
+      "topic": "/iris_0/livox/imu",
+      "frame": "iris_0/mid360_link",
+      "messages": 1396,
+      "last_stamp": 7.704,
+      "rate_sim_hz": 186.26
+    },
+    "rgb": {
+      "topic": "/iris_0/camera/color/image_raw",
+      "frame": "iris_0/camera_color_optical_frame",
+      "messages": 104,
+      "last_stamp": 7.604,
+      "rate_sim_hz": 14.12,
+      "width": 640,
+      "height": 480,
+      "encoding": "rgb8",
+      "bytes": 921600
+    },
+    "depth": {
+      "topic": "/iris_0/camera/depth/image_rect_raw",
+      "frame": "iris_0/camera_depth_optical_frame",
+      "messages": 77,
+      "last_stamp": 7.556,
+      "rate_sim_hz": 10.45,
+      "width": 640,
+      "height": 480,
+      "encoding": "32FC1",
+      "bytes": 1228800
+    },
+    "color_info": {
+      "topic": "/iris_0/camera/color/camera_info",
+      "frame": "iris_0/camera_color_optical_frame",
+      "messages": 104,
+      "last_stamp": 7.604,
+      "rate_sim_hz": 14.12,
+      "width": 640,
+      "height": 480,
+      "fx": 462.1379497504639,
+      "fy": 462.1379497504639
+    },
+    "depth_info": {
+      "topic": "/iris_0/camera/depth/camera_info",
+      "frame": "iris_0/camera_depth_optical_frame",
+      "messages": 77,
+      "last_stamp": 7.556,
+      "rate_sim_hz": 10.45,
+      "width": 640,
+      "height": 480,
+      "fx": 337.2084410968044,
+      "fy": 337.2084410968044
+    },
+    "camera_imu": {
+      "topic": "/iris_0/camera/imu",
+      "frame": "iris_0/camera_imu_optical_frame",
+      "messages": 1394,
+      "last_stamp": 7.704,
+      "rate_sim_hz": 186.0
+    },
+    "fcu_imu": {
+      "topic": "/iris_0/mavros/imu/data",
+      "frame": "base_link",
+      "messages": 244,
+      "last_stamp": 7.704,
+      "rate_sim_hz": 50.0
+    },
+    "state": {
+      "topic": "/iris_0/mavros/state",
+      "frame": "",
+      "messages": 8,
+      "last_stamp": 7.628,
+      "rate_sim_hz": 1.0,
+      "connected": true,
+      "armed": false
+    }
+  },
+  "failures": [],
+  "note": "Rates use simulation time; not a flight or FAST-LIO accuracy test."
+}

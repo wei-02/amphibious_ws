@@ -1,0 +1,21 @@
+<package format="2">
+  <name>amphibious_control</name><version>0.1.0</version>
+  <description>Ground and air interfaces, conservative planar navigation, and explicit simulation mission execution.</description>
+  <maintainer email="2693261942@qq.com">wei-02</maintainer><license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>geometry_msgs</build_depend><build_depend>nav_msgs</build_depend>
+  <build_depend>roscpp</build_depend><build_depend>std_msgs</build_depend>
+  <build_depend>tabv_plan_manage</build_depend><build_depend>visualization_msgs</build_depend>
+  <exec_depend>rospy</exec_depend><exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend><exec_depend>std_msgs</exec_depend><exec_depend>tf</exec_depend>
+  <exec_depend>python3-pyquaternion</exec_depend>
+  <exec_depend>nav_msgs</exec_depend><exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>roscpp</exec_depend>
+  <exec_depend>std_srvs</exec_depend><exec_depend>traj_utils</exec_depend>
+  <exec_depend>python3-numpy</exec_depend><exec_depend>python3-yaml</exec_depend>
+  <exec_depend>rosgraph</exec_depend>
+  <exec_depend>tf2_ros</exec_depend><exec_depend>tabv_plan_manage</exec_depend>
+  <test_depend>rosgraph_msgs</test_depend>
+  <exec_depend>amphibious_tabv</exec_depend>
+</package>

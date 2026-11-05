@@ -1,2 +1,0 @@
-.
--DCATKIN_DEVEL_PREFIX=/home/w/amphibious_description/devel -DCMAKE_INSTALL_PREFIX=/home/w/amphibious_description/install -G Unix Makefiles

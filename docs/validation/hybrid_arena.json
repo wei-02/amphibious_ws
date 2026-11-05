@@ -1,0 +1,21 @@
+{
+  "world": "hybrid_arena.world",
+  "sdf_check": "passed",
+  "geometry_check": "passed",
+  "collision_models": 14,
+  "trench_width_m": 1,
+  "trench_depth_m": 0.8,
+  "ground_gate_width_m": 1.8,
+  "full_backend": "passed",
+  "trajectory_samples": 150,
+  "native_search_ground": 7,
+  "native_search_air": 4,
+  "mavros_connected": true,
+  "armed": false,
+  "executed_motion": false,
+  "gui_tested": false,
+  "limitations": [
+    "No ground-support/negative-obstacle detection; trench is not yet safely plannable",
+    "No automatic mode or trajectory execution in preview entry"
+  ]
+}

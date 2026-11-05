@@ -1,0 +1,34 @@
+{
+  "scenario": "barrier",
+  "result": "passed",
+  "status": {
+    "planning_only": true,
+    "execution_enabled": false,
+    "ground_execution": false,
+    "known_flat_ground": false,
+    "source_frame": "camera_init",
+    "require_ground_support": true,
+    "preview_mode": "strict_support",
+    "input_ready": true,
+    "planner_state": "PLAN_READY",
+    "trajectory_fresh": true,
+    "last_traj_id": 1,
+    "native_search_modes": {
+      "ground": 2,
+      "air": 8
+    },
+    "obstacle_voxels": 687,
+    "input_fault": "",
+    "raw_base_height": 0.0,
+    "ground_height_correction": 0.0,
+    "ground_height_anchor_active": false,
+    "ground_supported_cells": 779,
+    "ground_blocked_cells": 71,
+    "ground_unknown_cells": 5550,
+    "base_support_available": true,
+    "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+  },
+  "stale_input_clear": true,
+  "no_actuator_publishers": true,
+  "invalid_odometry_blocked": false
+}

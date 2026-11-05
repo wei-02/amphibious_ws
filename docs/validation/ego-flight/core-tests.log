@@ -1,0 +1,13 @@
+test_against_independent_basis_nonuniform (__main__.FlightCoreTests) ... ok
+test_bad_data_rejected (__main__.FlightCoreTests) ... ok
+test_gravity_disagreement_rejected (__main__.FlightCoreTests) ... ok
+test_hold_endpoint (__main__.FlightCoreTests) ... ok
+test_limits_rejected (__main__.FlightCoreTests) ... ok
+test_linear_position_and_derivatives (__main__.FlightCoreTests) ... ok
+test_rotating_mount_correction (__main__.FlightCoreTests) ... ok
+test_yaw_alignment_and_mount (__main__.FlightCoreTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.108s
+
+OK

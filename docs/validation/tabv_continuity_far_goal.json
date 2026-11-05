@@ -1,0 +1,31 @@
+{
+  "result": "passed",
+  "reason": "Ground target reached and stopped",
+  "elapsed": 85.57015955499082,
+  "goal": [
+    3.1812815666,
+    3.5106241703
+  ],
+  "final_position": [
+    3.0576290153790313,
+    3.5756922769057886
+  ],
+  "endpoint_error": 0.13972763477822342,
+  "state_counts": {
+    "CANCELED": 3,
+    "WAIT_PLAN": 24,
+    "TRACKING": 1455,
+    "SUCCEEDED": 2
+  },
+  "reason_counts": {
+    "Explicit cancel; select a new target": 3,
+    "Stopped: TABV PLAN_READY": 20,
+    "Stopped: TABV WAIT_PLAN": 4,
+    "Following validated TABV ground trajectory": 1378,
+    "Rechecking last safe path during transient replan failure": 77,
+    "Ground target reached and stopped": 2
+  },
+  "armed": false,
+  "localization": "ground_sim",
+  "flat_floor_prior": true
+}

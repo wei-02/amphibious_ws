@@ -1,0 +1,32 @@
+{
+  "scenario": "unknown",
+  "result": "passed",
+  "status": {
+    "planning_only": true,
+    "execution_enabled": false,
+    "source_frame": "camera_init",
+    "require_ground_support": false,
+    "preview_mode": "obstacle_only_debug",
+    "input_ready": true,
+    "planner_state": "PLAN_READY",
+    "trajectory_fresh": true,
+    "last_traj_id": 1,
+    "native_search_modes": {
+      "ground": 9,
+      "air": 0
+    },
+    "obstacle_voxels": 23,
+    "input_fault": "",
+    "raw_base_height": 0.0,
+    "ground_height_correction": 0.0,
+    "ground_height_anchor_active": false,
+    "ground_supported_cells": 0,
+    "ground_blocked_cells": 0,
+    "ground_unknown_cells": 6400,
+    "base_support_available": false,
+    "map_semantics": "OBSTACLE-ONLY DEBUG: ground support/trench and airborne unknown NOT certified"
+  },
+  "stale_input_clear": true,
+  "no_actuator_publishers": true,
+  "invalid_odometry_blocked": false
+}

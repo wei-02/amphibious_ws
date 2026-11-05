@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 模块化 Xacro 的纯 Gazebo 检查入口，不启动 PX4 或自主控制。 -->
+    <arg name="gui" default="true"/>
+    <arg name="paused" default="false"/>
+    <arg name="world" default="$(find amphibious_description)/worlds/ground_test.world"/>
+    <arg name="x" default="0.0"/>
+    <arg name="y" default="0.0"/>
+    <arg name="z" default="0.35"/>
+    <param name="use_sim_time" value="true"/>
+    <param name="robot_description"
+           command="$(find xacro)/xacro
+                    $(find amphibious_description)/urdf/amphibious.urdf.xacro
+                    use_gazebo:=true"/>
+    <include file="$(find gazebo_ros)/launch/empty_world.launch">
+        <arg name="world_name" value="$(arg world)"/>
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="paused" value="$(arg paused)"/>
+    </include>
+    <node name="spawn_amphibious_xacro" pkg="gazebo_ros" type="spawn_model"
+          output="screen"
+          args="-urdf -param robot_description -model amphibious_xacro
+                -x $(arg x) -y $(arg y) -z $(arg z)"/>
+</launch>

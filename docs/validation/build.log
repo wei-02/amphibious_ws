@@ -1,0 +1,158 @@
+--------------------------------------------------------------------------------
+Profile:                     default
+Extending:        [explicit] /opt/ros/noetic
+Workspace:                   /home/uav1/amphibious_ws
+--------------------------------------------------------------------------------
+Build Space:        [exists] /home/uav1/amphibious_ws/build
+Devel Space:        [exists] /home/uav1/amphibious_ws/devel
+Install Space:      [unused] /home/uav1/amphibious_ws/install
+Log Space:          [exists] /home/uav1/amphibious_ws/logs
+Source Space:       [exists] /home/uav1/amphibious_ws/src
+DESTDIR:            [unused] None
+--------------------------------------------------------------------------------
+Devel Space Layout:          linked
+Install Space Layout:        None
+--------------------------------------------------------------------------------
+Additional CMake Args:       -DCMAKE_BUILD_TYPE=Release -DROS_EDITION=ROS1 -DPYTHON_EXECUTABLE=/usr/bin/python3
+Additional Make Args:        None
+Additional catkin Make Args: None
+Internal Make Job Server:    True
+Cache Job Environments:      False
+--------------------------------------------------------------------------------
+Buildlisted Packages:        None
+Skiplisted Packages:         None
+--------------------------------------------------------------------------------
+Workspace configuration appears valid.
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Profile:                     default
+Extending:        [explicit] /opt/ros/noetic
+Workspace:                   /home/uav1/amphibious_ws
+--------------------------------------------------------------------------------
+Build Space:        [exists] /home/uav1/amphibious_ws/build
+Devel Space:        [exists] /home/uav1/amphibious_ws/devel
+Install Space:      [unused] /home/uav1/amphibious_ws/install
+Log Space:          [exists] /home/uav1/amphibious_ws/logs
+Source Space:       [exists] /home/uav1/amphibious_ws/src
+DESTDIR:            [unused] None
+--------------------------------------------------------------------------------
+Devel Space Layout:          linked
+Install Space Layout:        None
+--------------------------------------------------------------------------------
+Additional CMake Args:       -DCMAKE_BUILD_TYPE=Release -DROS_EDITION=ROS1 -DPYTHON_EXECUTABLE=/usr/bin/python3
+Additional Make Args:        -j2
+Additional catkin Make Args: None
+Internal Make Job Server:    True
+Cache Job Environments:      False
+--------------------------------------------------------------------------------
+Buildlisted Packages:        None
+Skiplisted Packages:         None
+--------------------------------------------------------------------------------
+Workspace configuration appears valid.
+--------------------------------------------------------------------------------
+[build] Found 23 packages in 0.0 seconds.                                      
+[build] Package table is up to date.                                           
+Starting >>> amphibious_control                   
+Finished <<< amphibious_control                    [ 1.6 seconds ]
+Starting >>> amphibious_description               
+Finished <<< amphibious_description                [ 0.3 seconds ]
+Starting >>> camera_models                        
+_______________________________________________________________________________
+Warnings << camera_models:check /home/uav1/amphibious_ws/logs/camera_models/build.check.001.log
+CMake Warning (dev) at CMakeLists.txt:2 (project):
+  Policy CMP0048 is not set: project() command manages VERSION variables.
+  Run "cmake --help-policy CMP0048" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  The following variable(s) would be set to empty:
+
+    CMAKE_PROJECT_VERSION
+    CMAKE_PROJECT_VERSION_MAJOR
+    CMAKE_PROJECT_VERSION_MINOR
+    CMAKE_PROJECT_VERSION_PATCH
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+cd /home/uav1/amphibious_ws/build/camera_models; catkin build --get-env camera_models | catkin env -si  /usr/bin/make cmake_check_build_system; cd -
+
+...............................................................................
+Finished <<< camera_models                         [ 4 minutes and 29.2 seconds ]
+Starting >>> gazebo_dev                           
+Finished <<< gazebo_dev                            [ 0.3 seconds ]
+Starting >>> gazebo_msgs                          
+Finished <<< gazebo_msgs                           [ 2.9 seconds ]
+Starting >>> gazebo_ros                           
+Finished <<< gazebo_ros                            [ 1.7 seconds ]
+Starting >>> gazebo_plugins                       
+Finished <<< gazebo_plugins                        [ 3.6 seconds ]
+Starting >>> gazebo_ros_control                   
+Finished <<< gazebo_ros_control                    [ 0.4 seconds ]
+Starting >>> gazebo_ros_pkgs                      
+Finished <<< gazebo_ros_pkgs                       [ 0.3 seconds ]
+Starting >>> livox_ros_driver2                    
+Finished <<< livox_ros_driver2                     [ 0.8 seconds ]
+Starting >>> fast_lio                             
+Finished <<< fast_lio                              [ 2.2 seconds ]
+Starting >>> livox_laser_simulation               
+Finished <<< livox_laser_simulation                [ 2.0 seconds ]
+Starting >>> amphibious_gazebo                    
+Finished <<< amphibious_gazebo                     [ 1.7 seconds ]
+Starting >>> amphibious_bringup                   
+Finished <<< amphibious_bringup                    [ 0.3 seconds ]
+Starting >>> plan_env                             
+Finished <<< plan_env                              [ 0.4 seconds ]
+Starting >>> path_searching                       
+Finished <<< path_searching                        [ 0.4 seconds ]
+Starting >>> quadrotor_msgs                       
+Finished <<< quadrotor_msgs                        [ 2.1 seconds ]
+Starting >>> realsense2_camera                    
+Finished <<< realsense2_camera                     [ 2.2 seconds ]
+Starting >>> realsense2_description               
+Finished <<< realsense2_description                [ 0.3 seconds ]
+Starting >>> traj_utils                           
+Finished <<< traj_utils                            [ 0.8 seconds ]
+Starting >>> bspline_opt                          
+Finished <<< bspline_opt                           [ 0.4 seconds ]
+Starting >>> ego_planner                          
+Finished <<< ego_planner                           [ 1.1 seconds ]
+Starting >>> vins                                 
+_______________________________________________________________________________
+Warnings << vins:make /home/uav1/amphibious_ws/logs/vins/build.make.000.log
+/usr/bin/ld: warning: libopencv_video.so.4.2, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_video.so.4.5
+/usr/bin/ld: warning: libopencv_core.so.4.2, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_core.so.4.5
+/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_imgcodecs.so.4.2
+/usr/bin/ld: warning: libopencv_calib3d.so.4.5, needed by /usr/lib/aarch64-linux-gnu/libopencv_video.so.4.5.4, may conflict with libopencv_calib3d.so.4.2
+/usr/bin/ld: warning: libopencv_video.so.4.2, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_video.so.4.5
+/usr/bin/ld: warning: libopencv_core.so.4.2, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_core.so.4.5
+/usr/bin/ld: warning: libopencv_dnn.so.4.5, needed by /usr/lib/aarch64-linux-gnu/libopencv_video.so.4.5.4, may conflict with libopencv_dnn.so.4.2
+/usr/bin/ld: warning: libopencv_calib3d.so.4.5, needed by /usr/lib/aarch64-linux-gnu/libopencv_video.so.4.5.4, may conflict with libopencv_calib3d.so.4.2
+/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator/src/KITTIGPSTest.cpp: In function ‘int main(int, char**)’:
+/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator/src/KITTIGPSTest.cpp:144:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’, declared with attribute warn_unused_result [-Wunused-result]
+  144 |    fscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &lat, &lon, &alt, &roll, &pitch, &yaw);
+      |    ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator/src/KITTIGPSTest.cpp:146:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’, declared with attribute warn_unused_result [-Wunused-result]
+  146 |    fscanf(GPSFile, "%lf %lf %lf %lf %lf ", &vn, &ve, &vf, &vl, &vu);
+      |    ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator/src/KITTIGPSTest.cpp:148:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’, declared with attribute warn_unused_result [-Wunused-result]
+  148 |    fscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &ax, &ay, &az, &af, &al, &au);
+      |    ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator/src/KITTIGPSTest.cpp:150:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’, declared with attribute warn_unused_result [-Wunused-result]
+  150 |    fscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &wx, &wy, &wz, &wf, &wl, &wu);
+      |    ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/uav1/amphibious_ws/src/localization/VINS-Fusion/vins_estimator/src/KITTIGPSTest.cpp:152:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’, declared with attribute warn_unused_result [-Wunused-result]
+  152 |    fscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &pos_accuracy, &vel_accuracy, &navstat, &numsats, &velmode, &orimode);
+      |    ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/bin/ld: warning: libopencv_video.so.4.2, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_video.so.4.5
+/usr/bin/ld: warning: libopencv_core.so.4.2, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_core.so.4.5
+/usr/bin/ld: warning: libopencv_imgcodecs.so.4.5, needed by /home/uav1/amphibious_ws/devel/.private/vins/lib/libvins_lib.so, may conflict with libopencv_imgcodecs.so.4.2
+/usr/bin/ld: warning: libopencv_objdetect.so.4.2, needed by /usr/lib/aarch64-linux-gnu/libopencv_face.so.4.2.0, may conflict with libopencv_objdetect.so.4.5
+cd /home/uav1/amphibious_ws/build/vins; catkin build --get-env vins | catkin env -si  /usr/bin/make --jobserver-auth=3,4; cd -
+
+...............................................................................
+Finished <<< vins                                  [ 7 minutes and 5.1 seconds ]
+[build] Summary: All 23 packages succeeded!
+[build] Ignored: None.
+[build] Warnings: 2 packages succeeded with warnings.
+[build] Abandoned: No packages were abandoned.
+[build] Failed: No packages failed.
+[build] Runtime: 12 minutes and 0.2 seconds total.
+[build] Note: Workspace packages have changed, please re-source setup files to use them.

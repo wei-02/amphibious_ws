@@ -1,0 +1,61 @@
+Multi thread started 
+p_pre->lidar_type 1
+~~~~/home/uav1/amphibious_ws/src/localization/FAST_LIO/ file opened
+[33m[WARN] [1793522686.944533575, 14.216000000]: No point, skip this scan!
+[0m
+[33m[WARN] [1793522753.865114363, 72.812000000]: catch sig 2[0m
+[0m[INFO] [1793522686.941700626, 14.216000000]: IMU Initial Done[0m
+Rebuild thread terminated normally
+... logging to /home/uav1/.ros/log/6c4210e8-d5d0-11f1-adff-54ef33a0459f/roslaunch-uav1-desktop-1865001.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/fastlio_sim.launch
+[1mstarted roslaunch server http://localhost:46105/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /common/imu_topic: /iris_0/livox/imu
+ * /common/lid_topic: /iris_0/livox/lidar
+ * /common/time_offset_lidar_to_imu: 0.0
+ * /common/time_sync_en: False
+ * /feature_extract_enable: False
+ * /laserMapping/cube_side_length: 200.0
+ * /laserMapping/filter_size_map: 0.2
+ * /laserMapping/filter_size_surf: 0.2
+ * /laserMapping/runtime_pos_log_enable: False
+ * /mapping/acc_cov: 0.1
+ * /mapping/b_acc_cov: 0.0001
+ * /mapping/b_gyr_cov: 0.0001
+ * /mapping/det_range: 100.0
+ * /mapping/extrinsic_R: [1, 0, 0, 0, 1, 0...
+ * /mapping/extrinsic_T: [0.0, 0.0, 0.0]
+ * /mapping/extrinsic_est_en: False
+ * /mapping/fov_degree: 360
+ * /mapping/gyr_cov: 0.1
+ * /pcd_save/interval: -1
+ * /pcd_save/pcd_save_en: False
+ * /point_filter_num: 1
+ * /preprocess/blind: 0.5
+ * /preprocess/lidar_type: 1
+ * /preprocess/scan_line: 4
+ * /publish/dense_publish_en: False
+ * /publish/path_en: True
+ * /publish/scan_bodyframe_pub_en: True
+ * /publish/scan_publish_en: True
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    laserMapping (fast_lio/fastlio_mapping)
+
+[1mROS_MASTER_URI=http://127.0.0.1:45633[0m
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/fastlio_sim.launch http://127.0.0.1:45633
+[1mprocess[laserMapping-1]: started with pid [1865026][0m
+[laserMapping-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

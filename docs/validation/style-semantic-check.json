@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "file": "src/bringup/amphibious_bringup/launch/simulation.launch",
+      "semantics_unchanged": true,
+      "before_sha256": "5d4a928322940e61be17e1da5a5dda42cbde44df5a10f29548c029d78ac4d36e",
+      "after_sha256": "ae687fb4b3d6cb84cd3aaf59a306d299ab355ac8f9f62777ecae55d77ec87725"
+    },
+    {
+      "file": "src/bringup/amphibious_bringup/launch/fastlio_sim.launch",
+      "semantics_unchanged": true,
+      "before_sha256": "c34d1650c6eec149e05ceac506e9825a409bbead7b5344dc52cd4ff4431d1bce",
+      "after_sha256": "d6deeb2092c855efa0c5a47a5c026a9790c20ae1e6e21b7da0c7e4a866db9019"
+    },
+    {
+      "file": "src/bringup/amphibious_bringup/launch/hardware.launch",
+      "semantics_unchanged": true,
+      "before_sha256": "83981a7b4ed1e2cc99f3e2df172f73b318d560557e4a816d6bec4ca07c19de02",
+      "after_sha256": "577de0e823ea5186f9d6d3c348d9102902b0a154003600480538d3678ec4b83e"
+    },
+    {
+      "file": "src/bringup/amphibious_bringup/config/common/sensor_mounts.yaml",
+      "semantics_unchanged": true,
+      "before_sha256": "4c02ec3cff3a899fa688b537d97d0258dfa891658ce5380afaefaaf67833ce46",
+      "after_sha256": "afde780062583d1b22b114cde9c3275687001289df5e4ef4b7e55884b7f2314d"
+    },
+    {
+      "file": "src/bringup/amphibious_bringup/config/sim/fastlio.yaml",
+      "semantics_unchanged": true,
+      "before_sha256": "bc250de14c3c752424d85c061a4b13c6b6711d3320f47b2d4dbc34bf96a2f866",
+      "after_sha256": "884f7a1db7bfb7228a5722f67f3805a3ae96a726b5af08b571f385e07f1b979b"
+    },
+    {
+      "file": "src/bringup/amphibious_bringup/scripts/sensor_frames.py",
+      "semantics_unchanged": true,
+      "before_sha256": "f69d7a3311379ebf39ce0cee54b3bad82eb0354e5b6ef3dfae32e44891a7b83c",
+      "after_sha256": "12369e4346a2fb9959c5d27b81d60c38171c277129fa2372ceabe797dbb9a1cc"
+    },
+    {
+      "file": "src/simulation/amphibious_gazebo/launch/simulation.launch",
+      "semantics_unchanged": true,
+      "before_sha256": "efc5c1d7a323d2c642c3abff2394c9c866f2b4f202f6e6efe9ec6f4ac6a12548",
+      "after_sha256": "ef57578a0617119b6ac834134de53d9620a2987a4ef7967f636b2d82d4ba22b1"
+    },
+    {
+      "file": "src/simulation/amphibious_gazebo/scripts/render_model.py",
+      "semantics_unchanged": true,
+      "before_sha256": "4dd279bb156d8b1712621f6d364ad5faeeb43c82ac0ca93071058febcc304955",
+      "after_sha256": "de80eef9df9dd8787533a9fc7fafe8c695ca810810a793eadd853dc7d842fa57"
+    },
+    {
+      "file": "src/simulation/amphibious_gazebo/scripts/px4_sitl.py",
+      "semantics_unchanged": true,
+      "before_sha256": "9d1e3982dd6b9bdb6a25f3e81cce548612051dd277a64b41fb0861504d9525c4",
+      "after_sha256": "cf8881282b96d337a63bf29dd72f114e4abc3f4d95bd2706392720df5c2702cb"
+    },
+    {
+      "file": "src/description/amphibious_description/launch/display.launch",
+      "semantics_unchanged": true,
+      "before_sha256": "3aee0fc446e4047e16c38afd37a52c74104e50ca73f3fa3b49c0742a7d01c4bb",
+      "after_sha256": "424ae413448d36b6550d1a9a3ec38f8536748c84aa5204fbfb20de581fcd6794"
+    }
+  ],
+  "count": 10
+}

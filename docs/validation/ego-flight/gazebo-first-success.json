@@ -1,0 +1,24 @@
+{
+  "scope": "dedicated Gazebo/PX4 instance 7, real simulated lidar/IMU and FAST-LIO",
+  "passed": true,
+  "prepare_request": {
+    "success": true,
+    "message": "Simulation COM_RCL_EXCEPT: 0 -> 4; only OFFBOARD no-RC bit enabled"
+  },
+  "takeoff_request": {
+    "success": true,
+    "message": "Accepted: prestream, OFFBOARD, arm, then slow vertical ascent"
+  },
+  "takeoff_completed": true,
+  "target_lio": [
+    -0.91231231372639,
+    0.01936408045235793,
+    0.9412971516135961
+  ],
+  "trajectory_messages": 3,
+  "landing_requested": true,
+  "last_status": [
+    "LANDED: Landing complete; restart executor for another flight"
+  ],
+  "lio_messages": 317
+}

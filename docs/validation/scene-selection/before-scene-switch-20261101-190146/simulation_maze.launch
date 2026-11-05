@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 来源：本工作空间 PX4/XTDrone 场景库的 ego_swarm.world；没有更改原始墙体。 -->
+    <arg name="gui" default="true"/>
+    <arg name="paused" default="false"/>
+    <arg name="mounts" default="$(find amphibious_bringup)/config/common/sensor_mounts.yaml"/>
+
+    <!-- 静态墙体几何检查选取的出生点；实际飞行安全仍需观察模型及点云确认。 -->
+    <arg name="x" default="-3.0"/>
+    <arg name="y" default="-2.0"/>
+    <arg name="z" default="0.5"/>
+
+    <include file="$(find amphibious_bringup)/launch/simulation.launch">
+        <arg name="world" value="$(find amphibious_gazebo)/worlds/ego_swarm.world"/>
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="paused" value="$(arg paused)"/>
+        <arg name="mounts" value="$(arg mounts)"/>
+        <arg name="x" value="$(arg x)"/>
+        <arg name="y" value="$(arg y)"/>
+        <arg name="z" value="$(arg z)"/>
+    </include>
+</launch>

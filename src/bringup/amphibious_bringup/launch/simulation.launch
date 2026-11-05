@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 项目统一仿真入口；这里只启动基础仿真和 TF，不启动导航或控制。 -->
+    <arg name="ground_drive" default="false"/>
+    <arg name="px4_params_dir" default=""/>
+    <arg name="px4_work_dir" default="$(env AMPHIBIOUS_WS)/logs/sitl_iris_0"/>
+    <arg name="gui" default="true"/>
+    <arg name="verbose" default="false"/>
+    <arg name="paused" default="false"/>
+
+    <!-- 留空时继承 amphibious_description/launch/px4_sitl.launch 的场景和出生点。 -->
+    <!-- 新增地图只需修改底层 world；此处仅保留命令行临时覆盖入口。 -->
+    <arg name="world" default=""/>
+    <arg name="x" default=""/>
+    <arg name="y" default=""/>
+    <arg name="z" default=""/>
+
+    <!-- 模型安装位置与静态 TF 共用同一份配置，避免两处修改不一致。 -->
+    <arg name="mounts" default="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+
+    <!-- Gazebo、飞机模型、PX4 SITL 和 MAVROS。 -->
+    <include file="$(find amphibious_description)/launch/px4_sitl.launch">
+        <arg name="ground_drive" value="$(arg ground_drive)"/>
+        <arg name="px4_params_dir" value="$(arg px4_params_dir)"/>
+        <arg name="px4_work_dir" value="$(arg px4_work_dir)"/>
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="verbose" value="$(arg verbose)"/>
+        <arg name="paused" value="$(arg paused)"/>
+        <arg name="mounts" value="$(arg mounts)"/>
+        <arg if="$(eval arg('world') != '')" name="world" value="$(arg world)"/>
+        <arg if="$(eval arg('x') != '')" name="x" value="$(arg x)"/>
+        <arg if="$(eval arg('y') != '')" name="y" value="$(arg y)"/>
+        <arg if="$(eval arg('z') != '')" name="z" value="$(arg z)"/>
+    </include>
+
+    <!-- 发布 base_link 到雷达、相机及光学坐标系的静态变换。 -->
+    <node name="sensor_frames"
+          pkg="amphibious_bringup"
+          type="sensor_frames.py">
+        <param name="mounts" value="$(arg mounts)"/>
+    </node>
+</launch>

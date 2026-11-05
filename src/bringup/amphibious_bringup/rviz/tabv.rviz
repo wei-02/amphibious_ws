@@ -1,0 +1,99 @@
+Panels:
+- Class: rviz/Displays
+  Name: Displays
+- Class: rviz/Tool Properties
+  Name: Tool Properties
+Visualization Manager:
+  Class: ''
+  Global Options:
+    Fixed Frame: tabv_map
+    Background Color: 35; 35; 35
+  Displays:
+  - Class: rviz/Grid
+    Name: TABV grid - execution depends on launch
+    Enabled: true
+  - Class: rviz/PointCloud2
+    Name: Source localization cloud
+    Enabled: true
+    Topic: /cloud_registered
+    Color Transformer: AxisColor
+    Size (m): 0.025
+  - Class: rviz/PointCloud2
+    Name: TABV inflated obstacles
+    Enabled: true
+    Topic: /tabv/map/occupancy_inflate
+    Color Transformer: FlatColor
+    Color: 180; 180; 180
+    Size (m): 0.08
+  - Class: rviz/Map
+    Name: Ground support WHITE free (check known_flat_ground flag) BLACK blocked GRAY unknown
+    Enabled: true
+    Topic: /tabv/ground_support
+    Alpha: 0.5
+    Color Scheme: map
+  - Class: rviz/PointCloud2
+    Name: Observed ground elevation
+    Enabled: true
+    Topic: /tabv/ground_elevation
+    Color Transformer: AxisColor
+    Size (m): 0.06
+  - Class: rviz/Path
+    Name: Strict support optimized path GREEN
+    Enabled: true
+    Topic: /tabv/trajectory
+    Color: 60; 255; 80
+    Line Style: Lines
+    Line Width: 0.06
+  - Class: rviz/Path
+    Name: DEBUG ONLY no ground safety ORANGE
+    Enabled: true
+    Topic: /tabv/debug_trajectory
+    Color: 255; 150; 30
+    Line Style: Lines
+    Line Width: 0.06
+  - Class: rviz/Path
+    Name: GROUND EXECUTION trajectory BLUE
+    Enabled: true
+    Topic: /tabv/ground_trajectory
+    Color: 70; 150; 255
+    Line Style: Billboards
+    Line Width: 0.06
+  - Class: rviz/Path
+    Name: AIR EXECUTION trajectory CYAN
+    Enabled: true
+    Topic: /tabv/flight_trajectory
+    Color: 30; 220; 255
+    Line Style: Billboards
+    Line Width: 0.06
+  - Class: rviz/Marker
+    Name: Planning status and refusal reason
+    Enabled: true
+    Marker Topic: /tabv/diagnostics
+  - Class: rviz/MarkerArray
+    Name: Native search modes BLUE ground ORANGE air
+    Enabled: true
+    Marker Topic: /tabv/modes
+  - Class: rviz/Pose
+    Name: Requested goal
+    Enabled: true
+    Topic: /tabv/requested_goal
+  - Class: rviz/Odometry
+    Name: Aligned base position
+    Enabled: true
+    Topic: /tabv/odom
+    Keep: 1
+  Tools:
+  - Class: rviz/Interact
+  - Class: rviz/MoveCamera
+  - Class: rviz/Select
+  - Class: rviz/SetGoal
+    Topic: /tabv/rviz_goal
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 12
+      Pitch: 0.9
+      Yaw: 0.7
+Window Geometry:
+  Width: 1200
+  Height: 800

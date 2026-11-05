@@ -1,0 +1,427 @@
+... logging to /home/uav1/.ros/log/6c4210e8-d5d0-11f1-adff-54ef33a0459f/roslaunch-uav1-desktop-1864367.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/tmp/tmpa59kw9yu.launch
+[1mstarted roslaunch server http://localhost:39757/[0m
+
+SUMMARY
+========
+
+CLEAR PARAMETERS
+ * /iris_0/mavros/
+
+PARAMETERS
+ * /gazebo/enable_ros_network: True
+ * /iris_0/mavros/camera/frame_id: base_link
+ * /iris_0/mavros/cmd/use_comp_id_system_control: False
+ * /iris_0/mavros/conn/heartbeat_rate: 1.0
+ * /iris_0/mavros/conn/system_time_rate: 1.0
+ * /iris_0/mavros/conn/timeout: 10.0
+ * /iris_0/mavros/conn/timesync_rate: 10.0
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/field_of_view: 0.0
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/frame_id: hrlv_ez4_sonar
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/id: 0
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/orientation: PITCH_270
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/send_tf: True
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/sensor_position/x: 0.0
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/sensor_position/y: 0.0
+ * /iris_0/mavros/distance_sensor/hrlv_ez4_pub/sensor_position/z: -0.1
+ * /iris_0/mavros/distance_sensor/laser_1_sub/id: 3
+ * /iris_0/mavros/distance_sensor/laser_1_sub/orientation: PITCH_270
+ * /iris_0/mavros/distance_sensor/laser_1_sub/subscriber: True
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/field_of_view: 0.0
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/frame_id: lidarlite_laser
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/id: 1
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/orientation: PITCH_270
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/send_tf: True
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/sensor_position/x: 0.0
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/sensor_position/y: 0.0
+ * /iris_0/mavros/distance_sensor/lidarlite_pub/sensor_position/z: -0.1
+ * /iris_0/mavros/distance_sensor/sonar_1_sub/horizontal_fov_ratio: 1.0
+ * /iris_0/mavros/distance_sensor/sonar_1_sub/id: 2
+ * /iris_0/mavros/distance_sensor/sonar_1_sub/orientation: PITCH_270
+ * /iris_0/mavros/distance_sensor/sonar_1_sub/subscriber: True
+ * /iris_0/mavros/distance_sensor/sonar_1_sub/vertical_fov_ratio: 1.0
+ * /iris_0/mavros/fake_gps/eph: 2.0
+ * /iris_0/mavros/fake_gps/epv: 2.0
+ * /iris_0/mavros/fake_gps/fix_type: 3
+ * /iris_0/mavros/fake_gps/geo_origin/alt: 408.0
+ * /iris_0/mavros/fake_gps/geo_origin/lat: 47.3667
+ * /iris_0/mavros/fake_gps/geo_origin/lon: 8.55
+ * /iris_0/mavros/fake_gps/gps_rate: 5.0
+ * /iris_0/mavros/fake_gps/mocap_transform: True
+ * /iris_0/mavros/fake_gps/satellites_visible: 5
+ * /iris_0/mavros/fake_gps/tf/child_frame_id: fix
+ * /iris_0/mavros/fake_gps/tf/frame_id: map
+ * /iris_0/mavros/fake_gps/tf/listen: False
+ * /iris_0/mavros/fake_gps/tf/rate_limit: 10.0
+ * /iris_0/mavros/fake_gps/tf/send: False
+ * /iris_0/mavros/fake_gps/use_mocap: True
+ * /iris_0/mavros/fake_gps/use_vision: False
+ * /iris_0/mavros/fcu_protocol: v2.0
+ * /iris_0/mavros/fcu_url: udp://:24547@loca...
+ * /iris_0/mavros/gcs_url: 
+ * /iris_0/mavros/global_position/child_frame_id: base_link
+ * /iris_0/mavros/global_position/frame_id: map
+ * /iris_0/mavros/global_position/gps_uere: 1.0
+ * /iris_0/mavros/global_position/rot_covariance: 99999.0
+ * /iris_0/mavros/global_position/tf/child_frame_id: base_link
+ * /iris_0/mavros/global_position/tf/frame_id: map
+ * /iris_0/mavros/global_position/tf/global_frame_id: earth
+ * /iris_0/mavros/global_position/tf/send: False
+ * /iris_0/mavros/global_position/use_relative_alt: True
+ * /iris_0/mavros/image/frame_id: px4flow
+ * /iris_0/mavros/imu/angular_velocity_stdev: 0.0003490659 // 0...
+ * /iris_0/mavros/imu/frame_id: base_link
+ * /iris_0/mavros/imu/linear_acceleration_stdev: 0.0003
+ * /iris_0/mavros/imu/magnetic_stdev: 0.0
+ * /iris_0/mavros/imu/orientation_stdev: 1.0
+ * /iris_0/mavros/landing_target/camera/fov_x: 2.0071286398
+ * /iris_0/mavros/landing_target/camera/fov_y: 2.0071286398
+ * /iris_0/mavros/landing_target/image/height: 480
+ * /iris_0/mavros/landing_target/image/width: 640
+ * /iris_0/mavros/landing_target/land_target_type: VISION_FIDUCIAL
+ * /iris_0/mavros/landing_target/listen_lt: False
+ * /iris_0/mavros/landing_target/mav_frame: LOCAL_NED
+ * /iris_0/mavros/landing_target/target_size/x: 0.3
+ * /iris_0/mavros/landing_target/target_size/y: 0.3
+ * /iris_0/mavros/landing_target/tf/child_frame_id: camera_center
+ * /iris_0/mavros/landing_target/tf/frame_id: landing_target
+ * /iris_0/mavros/landing_target/tf/listen: False
+ * /iris_0/mavros/landing_target/tf/rate_limit: 10.0
+ * /iris_0/mavros/landing_target/tf/send: True
+ * /iris_0/mavros/local_position/frame_id: map
+ * /iris_0/mavros/local_position/tf/child_frame_id: base_link
+ * /iris_0/mavros/local_position/tf/frame_id: map
+ * /iris_0/mavros/local_position/tf/send: False
+ * /iris_0/mavros/local_position/tf/send_fcu: False
+ * /iris_0/mavros/mission/pull_after_gcs: True
+ * /iris_0/mavros/mission/use_mission_item_int: True
+ * /iris_0/mavros/mocap/use_pose: True
+ * /iris_0/mavros/mocap/use_tf: False
+ * /iris_0/mavros/mount/debounce_s: 4.0
+ * /iris_0/mavros/mount/err_threshold_deg: 10.0
+ * /iris_0/mavros/mount/negate_measured_pitch: False
+ * /iris_0/mavros/mount/negate_measured_roll: False
+ * /iris_0/mavros/mount/negate_measured_yaw: False
+ * /iris_0/mavros/odometry/fcu/map_id_des: map
+ * /iris_0/mavros/odometry/fcu/odom_child_id_des: base_link
+ * /iris_0/mavros/odometry/fcu/odom_parent_id_des: odom
+ * /iris_0/mavros/plugin_blacklist: ['safety_area', '...
+ * /iris_0/mavros/plugin_whitelist: []
+ * /iris_0/mavros/px4flow/frame_id: px4flow
+ * /iris_0/mavros/px4flow/ranger_fov: 0.118682
+ * /iris_0/mavros/px4flow/ranger_max_range: 5.0
+ * /iris_0/mavros/px4flow/ranger_min_range: 0.3
+ * /iris_0/mavros/safety_area/p1/x: 1.0
+ * /iris_0/mavros/safety_area/p1/y: 1.0
+ * /iris_0/mavros/safety_area/p1/z: 1.0
+ * /iris_0/mavros/safety_area/p2/x: -1.0
+ * /iris_0/mavros/safety_area/p2/y: -1.0
+ * /iris_0/mavros/safety_area/p2/z: -1.0
+ * /iris_0/mavros/setpoint_accel/send_force: False
+ * /iris_0/mavros/setpoint_attitude/reverse_thrust: False
+ * /iris_0/mavros/setpoint_attitude/tf/child_frame_id: target_attitude
+ * /iris_0/mavros/setpoint_attitude/tf/frame_id: map
+ * /iris_0/mavros/setpoint_attitude/tf/listen: False
+ * /iris_0/mavros/setpoint_attitude/tf/rate_limit: 50.0
+ * /iris_0/mavros/setpoint_attitude/use_quaternion: False
+ * /iris_0/mavros/setpoint_position/mav_frame: LOCAL_NED
+ * /iris_0/mavros/setpoint_position/tf/child_frame_id: target_position
+ * /iris_0/mavros/setpoint_position/tf/frame_id: map
+ * /iris_0/mavros/setpoint_position/tf/listen: False
+ * /iris_0/mavros/setpoint_position/tf/rate_limit: 50.0
+ * /iris_0/mavros/setpoint_raw/thrust_scaling: 1.0
+ * /iris_0/mavros/setpoint_velocity/mav_frame: LOCAL_NED
+ * /iris_0/mavros/startup_px4_usb_quirk: False
+ * /iris_0/mavros/sys/disable_diag: False
+ * /iris_0/mavros/sys/min_voltage: 10.0
+ * /iris_0/mavros/target_component_id: 1
+ * /iris_0/mavros/target_system_id: 8
+ * /iris_0/mavros/tdr_radio/low_rssi: 40
+ * /iris_0/mavros/time/time_ref_source: fcu
+ * /iris_0/mavros/time/timesync_avg_alpha: 0.6
+ * /iris_0/mavros/time/timesync_mode: MAVLINK
+ * /iris_0/mavros/vibration/frame_id: base_link
+ * /iris_0/mavros/vision_pose/tf/child_frame_id: vision_estimate
+ * /iris_0/mavros/vision_pose/tf/frame_id: odom
+ * /iris_0/mavros/vision_pose/tf/listen: False
+ * /iris_0/mavros/vision_pose/tf/rate_limit: 10.0
+ * /iris_0/mavros/vision_speed/listen_twist: True
+ * /iris_0/mavros/vision_speed/twist_cov: True
+ * /iris_0/mavros/wheel_odometry/child_frame_id: base_link
+ * /iris_0/mavros/wheel_odometry/count: 2
+ * /iris_0/mavros/wheel_odometry/frame_id: odom
+ * /iris_0/mavros/wheel_odometry/send_raw: True
+ * /iris_0/mavros/wheel_odometry/send_twist: False
+ * /iris_0/mavros/wheel_odometry/tf/child_frame_id: base_link
+ * /iris_0/mavros/wheel_odometry/tf/frame_id: odom
+ * /iris_0/mavros/wheel_odometry/tf/send: False
+ * /iris_0/mavros/wheel_odometry/use_rpm: False
+ * /iris_0/mavros/wheel_odometry/vel_error: 0.1
+ * /iris_0/mavros/wheel_odometry/wheel0/radius: 0.05
+ * /iris_0/mavros/wheel_odometry/wheel0/x: 0.0
+ * /iris_0/mavros/wheel_odometry/wheel0/y: -0.15
+ * /iris_0/mavros/wheel_odometry/wheel1/radius: 0.05
+ * /iris_0/mavros/wheel_odometry/wheel1/x: 0.0
+ * /iris_0/mavros/wheel_odometry/wheel1/y: 0.15
+ * /iris_0/model_description: <sdf version="1.5...
+ * /iris_0/robotNamespace: iris_0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+  /iris_0/
+    iris_0_spawn (gazebo_ros/spawn_model)
+    mavros (mavros/mavros_node)
+    sitl_0 (amphibious_gazebo/px4_sitl.py)
+Creating symlink /home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/etc -> /home/uav1/amphibious_ws/logs/si
+
+______  __   __    ___ 
+| ___ \ \ \ / /   /   |
+| |_/ /  \ V /   / /| |
+|  __/   /   \  / /_| |
+| |     / /^\ \ \___  |
+\_|     \/   \/     |_/
+
+px4 starting.
+
+INFO  [px4] Calling startup script: /bin/sh etc/init.d-posix/rcS 7
+INFO  [init] found model autostart file as SYS_AUTOSTART=10016
+INFO  [param] selected parameter default file eeprom/parameters_10016
+INFO  [parameters] BSON document size 369 bytes, decoded 369 bytes (INT32:16, FLOAT:3)
+[param] Loaded: eeprom/parameters_10016
+[0m[INFO] [1793522660.074480232]: FCU URL: udp://:24547@localhost:34587[0m
+[0m[INFO] [1793522660.078892748]: udp0: Bind address: 0.0.0.0:24547[0m
+[0m[INFO] [1793522660.079184276]: udp0: Remote address: 127.0.0.1:34587[0m
+[0m[INFO] [1793522660.079301816]: GCS bridge disabled[0m
+[0m[INFO] [1793522660.117924279]: Plugin 3dr_radio loaded[0m
+[0m[INFO] [1793522660.121069365]: Plugin 3dr_radio initialized[0m
+[0m[INFO] [1793522660.121222522]: Plugin actuator_control loaded[0m
+[0m[INFO] [1793522660.126269456]: Plugin actuator_control initialized[0m
+[0m[INFO] [1793522660.135825101]: Plugin adsb loaded[0m
+[0m[INFO] [1793522660.141752990]: Plugin adsb initialized[0m
+[0m[INFO] [1793522660.142014341]: Plugin altitude loaded[0m
+[0m[INFO] [1793522660.143808859]: Plugin altitude initialized[0m
+[0m[INFO] [1793522660.144038242]: Plugin cam_imu_sync loaded[0m
+[0m[INFO] [1793522660.145392106]: Plugin cam_imu_sync initialized[0m
+[0m[INFO] [1793522660.145586384]: Plugin camera loaded[0m
+[0m[INFO] [1793522660.146616207]: Plugin camera initialized[0m
+[0m[INFO] [1793522660.146791316]: Plugin cellular_status loaded[0m
+[0m[INFO] [1793522660.151051763]: Plugin cellular_status initialized[0m
+[0m[INFO] [1793522660.151260441]: Plugin command loaded[0m
+[0m[INFO] [1793522660.175193859]: Plugin command initialized[0m
+[0m[INFO] [1793522660.175411817]: Plugin companion_process_status loaded[0m
+[0m[INFO] [1793522660.181229143]: Plugin companion_process_status initialized[0m
+[0m[INFO] [1793522660.181444093]: Plugin debug_value loaded[0m
+[0m[INFO] [1793522660.193735371]: Plugin debug_value initialized[0m
+[0m[INFO] [1793522660.193812814]: Plugin distance_sensor blacklisted[0m
+[0m[INFO] [1793522660.193977395]: Plugin esc_status loaded[0m
+[0m[INFO] [1793522660.197653632]: Plugin esc_status initialized[0m
+[0m[INFO] [1793522660.197864615]: Plugin esc_telemetry loaded[0m
+[0m[INFO] [1793522660.199269872]: Plugin esc_telemetry initialized[0m
+[0m[INFO] [1793522660.199504599]: Plugin fake_gps loaded[0m
+[0m[INFO] [1793522660.226387033]: Plugin fake_gps initialized[0m
+[0m[INFO] [1793522660.226651233]: Plugin ftp loaded[0m
+[0m[INFO] [1793522660.238757482]: Plugin ftp initialized[0m
+[0m[INFO] [1793522660.239025426]: Plugin geofence loaded[0m
+[0m[INFO] [1793522660.249948663]: Plugin geofence initialized[0m
+[0m[INFO] [1793522660.250229856]: Plugin global_position loaded[0m
+[0m[INFO] [1793522660.280416708]: Plugin global_position initialized[0m
+[0m[INFO] [1793522660.280647691]: Plugin gps_input loaded[0m
+[0m[INFO] [1793522660.285511164]: Plugin gps_input initialized[0m
+[0m[INFO] [1793522660.285732642]: Plugin gps_rtk loaded[0m
+[0m[INFO] [1793522660.291011104]: Plugin gps_rtk initialized[0m
+[0m[INFO] [1793522660.291220806]: Plugin gps_status loaded[0m
+[0m[INFO] [1793522660.295461668]: Plugin gps_status initialized[0m
+[0m[INFO] [1793522660.295691947]: Plugin guided_target loaded[0m
+[0m[INFO] [1793522660.304211081]: Plugin guided_target initialized[0m
+[0m[INFO] [1793522660.304450384]: Plugin hil loaded[0m
+[0m[INFO] [1793522660.328157203]: Plugin hil initialized[0m
+[0m[INFO] [1793522660.328408603]: Plugin home_position loaded[0m
+[0m[INFO] [1793522660.334907644]: Plugin home_position initialized[0m
+[0m[INFO] [1793522660.335142755]: Plugin imu loaded[0m
+[0m[INFO] [1793522660.348887069]: Plugin imu initialized[0m
+[0m[INFO] [1793522660.349118948]: Plugin landing_target loaded[0m
+[0m[INFO] [1793522660.375615482]: Plugin landing_target initialized[0m
+[0m[INFO] [1793522660.375864865]: Plugin local_position loaded[0m
+[0m[INFO] [1793522660.387241461]: Plugin local_position initialized[0m
+[0m[INFO] [1793522660.387473339]: Plugin log_transfer loaded[0m
+[0m[INFO] [1793522660.393172869]: Plugin log_transfer initialized[0m
+[0m[INFO] [1793522660.393411404]: Plugin mag_calibration_status loaded[0m
+[0m[INFO] [1793522660.395639855]: Plugin mag_calibration_status initialized[0m
+[0m[INFO] [1793522660.395876374]: Plugin manual_control loaded[0m
+[0m[INFO] [1793522660.401751141]: Plug[33m[WARN] [1793522660.418392725]: Could not retrive negate_measured_roll parameter value, using default (0)[0m
+[33m[WARN] [1793522660.419473717]: Could not retrive negate_measured_pitch parameter value, using default (0)[0m
+[33m[WARN] [1793522660.420482452]: Could not retrive negate_measured_yaw parameter value, using default (0)[0m
+[33m[WARN] [1793522660.423123490]: Could not retrive debounce_s parameter value, using default (4.000000)[0m
+[33m[WARN] [1793522660.424154849]: Could not retrive err_threshold_deg parameter value, using default (10.000000)[0m
+INFO  [dataman] data manager file './dataman' size is 7866640 bytes
+PX4 SIM HOST: localhost
+INFO  [simulator] Waiting for simulator to accept connection on TCP port 4567
+in manual_control initialized[0m
+[0m[INFO] [1793522660.402058382]: Plugin mocap_pose_estimate loaded[0m
+[0m[INFO] [1793522660.408799415]: Plugin mocap_pose_estimate initialized[0m
+[0m[INFO] [1793522660.409028382]: Plugin mount_control loaded[0m
+[0m[INFO] [1793522660.424288805]: Plugin mount_control initialized[0m
+[0m[INFO] [1793522660.424486923]: Plugin nav_controller_output loaded[0m
+[0m[INFO] [1793522660.426048601]: Plugin nav_controller_output initialized[0m
+[0m[INFO] [1793522660.426235839]: Plugin obstacle_distance loaded[0m
+[0m[INFO] [1793522660.431066127]: Plugin obstacle_distance initialized[0m
+[0m[INFO] [1793522660.431256661]: Plugin odom loaded[0m
+[0m[INFO] [1793522660.439807124]: Plugin odom initialized[0m
+[0m[INFO] [1793522660.440193919]: Plugin onboard_computer_status loaded[0m
+[0m[INFO] [1793522660.444603011]: Plugin onboard_computer_status initialized[0m
+[0m[INFO] [1793522660.444822313]: Plugin param loaded[0m
+[0m[INFO] [1793522660.456933778]: Plugin param initialized[0m
+[0m[INFO] [1793522660.457178490]: Plugin play_tune loaded[0m
+[0m[INFO] [1793522660.461265811]: Plugin play_tune initialized[0m
+[0m[INFO] [1793522660.461465017]: Plugin px4flow loaded[0m
+[0m[INFO] [1793522660.480636661]: Plugin px4flow initialized[0m
+[0m[INFO] [1793522660.480923966]: Plugin rallypoint loaded[0m
+[0m[INFO] [1793522660.491053195]: Plugin rallypoint initialized[0m
+[0m[INFO] [1793522660.491138542]: Plugin rangefinder blacklisted[0m
+[0m[INFO] [1793522660.491472920]: Plugin rc_io loaded[0m
+[0m[INFO] [1793522660.497834422]: Plugin rc_io initialized[0m
+[0m[INFO] [1793522660.497915704]: Plugin safety_area blacklisted[0m
+[0m[INFO] [1793522660.498114974]: Plugin setpoint_accel loaded[0m
+[0m[INFO] [1793522660.508094856]: Plugin setpoint_accel initialized[0m
+[0m[INFO] [1793522660.508397649]: Plugin setpoint_attitude loaded[0m
+[0m[INFO] [1793522660.545919727]: Plugin setpoint_attitude initialized[0m
+[0m[INFO] [1793522660.546287962]: Plugin setpoint_position loaded[0m
+[0m[INFO] [1793522660.609700093]: Plugin setpoint_position initialized[0m
+[0m[INFO] [1793522660.609972837]: Plugin setpoint_raw loaded[0m
+[0m[INFO] [1793522660.656789881]: Plugin setpoint_raw initialized[0m
+[0m[INFO] [1793522660.657071905]: Plugin setpoint_trajectory loaded[0m
+[0m[INFO] [1793522660.667494968]: Plugin setpoint_trajectory initialized[0m
+[0m[INFO] [1793522660.667759040]: Plugin setpoint_velocity loaded[0m
+[0m[INFO] [1793522660.691634503]: Plugin setpoint_velocity initialized[0m
+[0m[INFO] [1793522660.691988562]: Plugin sys_status loaded[0m
+[0m[INFO] [1793522660.719650891]: Plugin sys_status initialized[0m
+[0m[INFO] [1793522660.719918675]: Plugin sys_time loaded[0m
+[0m[INFO] [1793522660.730674803]: TM: Timesync mode: MAVLINK[0m
+[0m[INFO] [1793522660.731734515]: TM: Not publishing sim time[0m
+[0m[INFO] [1793522660.737542400]: Plugin sys_time initialized[0m
+[0m[INFO] [1793522660.737774151]: Plugin terrain loaded[0m
+[0m[INFO] [1793522660.739591453]: Plugin terrain initialized[0m
+[0m[INFO] [1793522660.740145710]: Plugin trajectory loaded[0m
+[0m[INFO] [1793522660.750455617]: Plugin trajectory initialized[0m
+[0m[INFO] [1793522660.750652903]: Plugin tunnel loaded[0m
+[0m[INFO] [1793522660.758254602]: Plugin tunnel initialized[0m
+[0m[INFO] [1793522660.758482768]: Plugin vfr_hud loaded[0m
+[0m[INFO] [1793522660.760065888]: Plugin vfr_hud initialized[0m
+[0m[INFO] [1793522660.760142306]: Plugin vibration blacklisted[0m
+[0m[INFO] [1793522660.760301223]: Plugin vision_pose_estimate loaded[0m
+[0m[INFO] [1793522660.778751597]: Plugin vision_pose_estimate initialized[0m
+[0m[INFO] [1793522660.778989716]: Plugin vision_speed_estimate loaded[0m
+[0m[INFO] [1793522660.787720184]: Plugin vision_speed_estimate initialized[0m
+[0m[INFO] [1793522660.787945087]: Plugin waypoint loaded[0m
+[0m[INFO] [1793522660.795969678]: Plugin waypoint initialized[0m
+[0m[INFO] [1793522660.796055441]: Plugin wheel_odometry blacklisted[0m
+[0m[INFO] [1793522660.796248438]: Plugin wind_estimation [0m[INFO] [1793522661.420762451]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[INFO] [1793522661.425987599]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+[0m[INFO] [1793522662.814633906]: waitForService: Service [/gazebo/set_physics_properties] is now available.[0m
+[0m[INFO] [1793522662.881193779]: Physics dynamic reconfigure ready.[0m
+[1;33mWarning [parser.cc:833][0m XML Attribute[version] in element[sdf] not defined in SDF, ignoring.
+[1;33mWarning [parser.cc:833][0m XML Attribute[version] in element[sdf] not defined in SDF, ignoring.
+[1;33mWarning [parser.cc:833][0m XML Attribute[version] in element[sdf] not defined in SDF, ignoring.
+[33m[WARN] [1793522663.661583872, 0.204000000]: missing <robotNamespace>, set to default: /iris_0/[0m
+[0m[INFO] [1793522663.662085199, 0.204000000]: <topicName> set to: /iris_0/imu_gazebo[0m
+[0m[INFO] [1793522663.662132241, 0.204000000]: <frameName> set to: imu_link_stereo[0m
+[0m[INFO] [1793522663.662425113, 0.204000000]: <updateRateHZ> set to: 500[0m
+[0m[INFO] [1793522663.662560989, 0.204000000]: <gaussianNoise> set to: 0[0m
+[0m[INFO] [1793522663.662740931, 0.204000000]: <xyzOffset> set to: 0 0 0[0m
+[0m[INFO] [1793522663.662930792, 0.204000000]: <rpyOffset> set to: 0 -0 0[0m
+[0m[INFO] [1793522663.708753855, 0.204000000]: Bumper Plugin: The 'robotNamespace' param was empty[0m
+[0m[INFO] [1793522663.708841890, 0.204000000]: bumper plugin missing <frameName>, defaults to world[0m
+[0m[INFO] [1793522663.732733803, 0.204000000]: load csv file name:/home/uav1/amphibious_ws/src/simulation/livox_laser_simulation/scan_mode/mid360.csv[0m
+cannot convert str:
+data size:800000
+[INFO] [1793522660.862464, 0.000000]: Loading model XML from ros parameter model_description
+[INFO] [1793522660.884760, 0.000000]: Waiting for service /gazebo/spawn_sdf_model
+[INFO] [1793522663.012332, 0.048000]: Calling service /gazebo/spawn_sdf_model
+[INFO] [1793522667.115358, 0.204000]: Spawn status: SpawnModel: Successfully spawned entity
+INFO  [simulator] Simulator connected on TCP port 4567.
+INFO  [commander] LED: open /dev/led0 failed (22)
+INFO  [init] Mixer: etc/mixers/quad_w.main.mix on /dev/pwm_output0
+INFO  [init] setting PWM_AUX_OUT none
+INFO  [mavlink] mode: Normal, data rate: 4000000 B/s on udp port 18577 remote port 14550
+INFO  [mavlink] mode: Onboard, data rate: 4000000 B/s on udp port 34587 remote port 24547
+INFO  [mavlink] mode: Onboard, data rate: 4000 B/s on udp port 14287 remote port 14037
+INFO  [mavlink] mode: Gimbal, data rate: 400000 B/s on udp port 13037 remote port 13287
+INFO  [mavlink] partner IP: 127.0.0.1
+INFO  [mavlink] MAVLink only on localhost (set param MAV_{i}_BROADCAST = 1 to enable network)
+INFO  [mavlink] MAVLink only on localhost (set param MAV_{i}_BROADCAST = 1 to enable network)
+INFO  [logger] logger started (mode=all)
+INFO  [logger] Start file log (type: full)
+INFO  [logger] [logger] ./log/2026-11-01/08_44_23.ulg	
+INFO  [logger] Opened full log file: ./log/2026-11-01/08_44_23.ulg
+INFO  [px4] Startup script returned successfully
+INFO  [tone_alarm] home set
+INFO  [tone_alarm] notify negative
+[33m[WARN] [1793522697.686438982, 23.288000000]: CMD: Unexpected command 176, result 0[0m
+INFO  [commander] Armed by external command	
+INFO  [tone_alarm] arming warning
+INFO  [commander] Takeoff detected	
+[33m[WARN] [1793522742.448882911, 63.192000000]: CMD: Unexpected command 176, result 0[0m
+INFO  [commander] Landing detected	
+INFO  [commander] Disarmed by landing	
+INFO  [tone_alarm] notify neutral
+INFO  [logger] closed logfile, bytes written: 14773120
+
+PX4 Exiting...
+Exiting NOW.
+[0m[INFO] [1793522665.238743851, 0.204000000]: ros topic name:/iris_0/livox/lidar[0m
+[0m[INFO] [1793522665.255134676, 0.204000000]: scan info size:800000[0m
+[0m[INFO] [1793522665.256936106, 0.204000000]: sample:3000[0m
+[0m[INFO] [1793522665.257065262, 0.204000000]: downsample:1[0m
+[0m[INFO] [1793522667.085899548, 0.204000000]: Camera Plugin: Using the 'robotNamespace' param: '/iris_0'[0m
+[0m[INFO] [1793522667.098728123, 0.204000000]: Camera Plugin (ns = /iris_0)  <tf_prefix_>, set to "/iris_0"[0m
+[0m[INFO] [1793522667.105056152, 0.204000000]: Camera Plugin: Using the 'robotNamespace' param: '/iris_0'[0m
+[0m[INFO] [1793522667.114803707, 0.204000000]: Camera Plugin (ns = /iris_0)  <tf_prefix_>, set to "/iris_0"[0m
+recvfrom error: Connection reset by peer
+Connection closed by client.
+loaded[0m
+[0m[INFO] [1793522660.797308918]: Plugin wind_estimation initialized[0m
+[0m[INFO] [1793522660.797560126]: Built-in SIMD instructions: ARM NEON[0m
+[0m[INFO] [1793522660.797592894]: Built-in MAVLink package version: 2025.5.5[0m
+[0m[INFO] [1793522660.797621951]: Known MAVLink dialects: common ardupilotmega ASLUAV AVSSUAS all csAirLink cubepilot development icarous loweheiser matrixpilot paparazzi standard storm32 uAvionix ualberta[0m
+[0m[INFO] [1793522660.797650880]: MAVROS started. MY ID 1.240, TARGET ID 8.1[0m
+[0m[INFO] [1793522670.241222161, 0.708000000]: udp0: Remote address: 127.0.0.1:34587[0m
+[0m[INFO] [1793522670.265897362, 0.724000000]: IMU: High resolution IMU detected![0m
+[0m[INFO] [1793522671.437859946, 1.704000000]: CON: Got HEARTBEAT, connected. FCU: PX4 Autopilot[0m
+[0m[INFO] [1793522671.442570615, 1.708000000]: IMU: High resolution IMU detected![0m
+[0m[INFO] [1793522672.466501103, 2.520000000]: GF: Using MISSION_ITEM_INT[0m
+[0m[INFO] [1793522672.466633939, 2.520000000]: RP: Using MISSION_ITEM_INT[0m
+[0m[INFO] [1793522672.466677844, 2.520000000]: WP: Using MISSION_ITEM_INT[0m
+[0m[INFO] [1793522672.466736054, 2.520000000]: VER: 8.1: Capabilities         0x000000000000e4ff[0m
+[0m[INFO] [1793522672.466780983, 2.520000000]: VER: 8.1: Flight software:     010d0200 (46a12a09bf000000)[0m
+[0m[INFO] [1793522672.466808792, 2.520000000]: VER: 8.1: Middleware software: 010d0200 (46a12a09bf000000)[0m
+[0m[INFO] [1793522672.466831832, 2.520000000]: VER: 8.1: OS software:         050ac0ff (91bece51afbe7da9)[0m
+[0m[INFO] [1793522672.466853977, 2.520000000]: VER: 8.1: Board hardware:      00000001[0m
+[0m[INFO] [1793522672.466875354, 2.520000000]: VER: 8.1: VID/PID:             0000:0000[0m
+[0m[INFO] [1793522672.466897466, 2.520000000]: VER: 8.1: UID:                 4954414c44494e56[0m
+[0m[INFO] [1793522672.921532103, 2.892000000]: IMU: Attitude quaternion IMU detected![0m
+[0m[INFO] [1793522689.674541570, 16.704000000]: GF: mission received[0m
+[0m[INFO] [1793522689.676361273, 16.708000000]: RP: mission received[0m
+[0m[INFO] [1793522689.676604000, 16.708000000]: WP: mission received[0m
+Segmentation fault (core dumped)
+
+[1mROS_MASTER_URI=http://127.0.0.1:45633[0m
+]2;/tmp/tmpa59kw9yu.launch http://127.0.0.1:45633
+[1mprocess[gazebo-1]: started with pid [1864408][0m
+[1mprocess[iris_0/sitl_0-2]: started with pid [1864413][0m
+[1mprocess[iris_0/iris_0_spawn-3]: started with pid [1864414][0m
+[1mprocess[iris_0/mavros-4]: started with pid [1864415][0m
+[1m[iris_0/iris_0_spawn-3] process has finished cleanly
+log file: /home/uav1/.ros/log/6c4210e8-d5d0-11f1-adff-54ef33a0459f/iris_0-iris_0_spawn-3*.log[0m
+[iris_0/mavros-4] killing on exit
+[iris_0/sitl_0-2] killing on exit
+[gazebo-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

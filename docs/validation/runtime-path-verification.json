@@ -1,0 +1,34 @@
+{
+  "gzserver": {
+    "pid": 473163,
+    "workspace_libraries": [
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_plugins/lib/libgazebo_ros_bumper.so",
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_plugins/lib/libgazebo_ros_camera.so",
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_plugins/lib/libgazebo_ros_camera_utils.so",
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_plugins/lib/libgazebo_ros_imu_sensor.so",
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_plugins/lib/libgazebo_ros_openni_kinect.so",
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_ros/lib/libgazebo_ros_api_plugin.so",
+      "/home/uav1/amphibious_ws/devel/.private/gazebo_ros/lib/libgazebo_ros_paths_plugin.so",
+      "/home/uav1/amphibious_ws/devel/.private/livox_laser_simulation/lib/libamphibious_sensor_imu.so",
+      "/home/uav1/amphibious_ws/devel/.private/livox_laser_simulation/lib/liblivox_laser_simulation.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_barometer_plugin.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_gps_plugin.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_groundtruth_plugin.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_imu_plugin.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_magnetometer_plugin.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_mavlink_interface.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_motor_model.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libgazebo_multirotor_base_plugin.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libmav_msgs.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libnav_msgs.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libphysics_msgs.so",
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/plugins/libsensor_msgs.so"
+    ]
+  },
+  "px4": {
+    "pid": 473060,
+    "workspace_libraries": [
+      "/home/uav1/amphibious_ws/vendor/PX4_Firmware/runtime/px4_sitl_default/bin/px4"
+    ]
+  }
+}

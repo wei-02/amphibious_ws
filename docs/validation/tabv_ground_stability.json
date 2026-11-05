@@ -1,0 +1,84 @@
+{
+  "test": "live SITL ground continuity; remote SSH did not provide graphical DISPLAY",
+  "localization": "Gazebo chassis true pose",
+  "flat_floor_prior": true,
+  "before": {
+    "aligned_max_wall_gap": 0.33,
+    "odom_max_wall_gap": 1.243,
+    "map_max_wall_gap": 0.997,
+    "native_states": {
+      "PLAN_READY": 24,
+      "WAIT_GROUND_SUPPORT": 31,
+      "WAIT_INPUT": 150
+    }
+  },
+  "after": {
+    "aligned": {
+      "count": 222,
+      "max_wall_gap": 0.30381454700545873,
+      "age_p95": 0.076,
+      "age_max": 0.088
+    },
+    "map": {
+      "count": 105,
+      "max_wall_gap": 0.47615674999542534,
+      "age_p95": 0.144,
+      "age_max": 0.152
+    },
+    "odom": {
+      "count": 427,
+      "max_wall_gap": 0.23491754099086393,
+      "age_p95": 0.012,
+      "age_max": 0.024
+    },
+    "support": {
+      "count": 106,
+      "max_wall_gap": 0.4761707339930581,
+      "age_p95": 0.144,
+      "age_max": 0.212
+    }
+  },
+  "native_states": {
+    "PLAN_READY": 26
+  },
+  "far_goal": {
+    "result": "passed",
+    "reason": "Ground target reached and stopped",
+    "elapsed": 85.57015955499082,
+    "goal": [
+      3.1812815666,
+      3.5106241703
+    ],
+    "final_position": [
+      3.0576290153790313,
+      3.5756922769057886
+    ],
+    "endpoint_error": 0.13972763477822342,
+    "state_counts": {
+      "CANCELED": 3,
+      "WAIT_PLAN": 24,
+      "TRACKING": 1455,
+      "SUCCEEDED": 2
+    },
+    "reason_counts": {
+      "Explicit cancel; select a new target": 3,
+      "Stopped: TABV PLAN_READY": 20,
+      "Stopped: TABV WAIT_PLAN": 4,
+      "Following validated TABV ground trajectory": 1378,
+      "Rechecking last safe path during transient replan failure": 77,
+      "Ground target reached and stopped": 2
+    },
+    "armed": false,
+    "localization": "ground_sim",
+    "flat_floor_prior": true
+  },
+  "outage": {
+    "result": "passed",
+    "state": "WAIT_INPUT",
+    "ready": false,
+    "stop_latency": 0.807293934005429,
+    "linear": 0.0,
+    "angular": 0.0
+  },
+  "three_goal_and_wall_test": "passed"
+}

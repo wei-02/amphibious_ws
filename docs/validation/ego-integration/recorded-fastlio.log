@@ -1,0 +1,300 @@
+Multi thread started 
+p_pre->lidar_type 1
+~~~~/home/uav1/amphibious_ws/src/localization/FAST_LIO/ file opened
+[33m[WARN] [1793515886.398820638, 329.655750479]: No point, skip this scan!
+[0m
+[33m[WARN] [1793515887.011174086, 329.962888259]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.014700962, 329.962888259]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.018130268, 329.962888259]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.021499126, 329.967925177]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.024696652, 329.967925177]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.406156800, 330.159546370]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.406589159, 330.159546370]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.406968846, 330.159546370]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.407347700, 330.159546370]: No Effective Points! 
+[0m
+[33m[WARN] [1793515887.407763387, 330.159546370]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.012161561, 331.962756882]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.015722197, 331.962756882]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.019141551, 331.962756882]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.022298629, 331.967799512]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.025127797, 331.967799512]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.399574932, 332.154185977]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.400744616, 332.154185977]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.401672248, 332.154185977]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.402513094, 332.154185977]: No Effective Points! 
+[0m
+[33m[WARN] [1793515891.403324884, 332.159281504]: No Effective Points! 
+[0m
+[33m[WARN] [1793515892.599814447, 332.753370422]: No Effective Points! 
+[0m
+[33m[WARN] [1793515892.600536219, 332.753370422]: No Effective Points! 
+[0m
+[33m[WARN] [1793515892.601335976, 332.758425660]: No Effective Points! 
+[0m
+[33m[WARN] [1793515892.602032724, 332.758425660]: No Effective Points! 
+[0m
+[33m[WARN] [1793515892.602695712, 332.758425660]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.003867494, 332.954783271]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.009085471, 332.959819389]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.014601756, 332.964858563]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.019498032, 332.964858563]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.023604277, 332.964858563]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.796191593, 333.353273665]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.797176474, 333.353273665]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.798136234, 333.353273665]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.799058362, 333.353273665]: No Effective Points! 
+[0m
+[33m[WARN] [1793515893.799946249, 333.353273665]: No Effective Points! 
+[0m
+[33m[WARN] [1793515894.190375770, 333.549686301]: No Effective Points! 
+[0m
+[33m[WARN] [1793515894.192723521, 333.549686301]: No Effective Points! 
+[0m
+[33m[WARN] [1793515894.194994952, 333.554725699]: No Effective Points! 
+[0m
+[33m[WARN] [1793515894.197251150, 333.554725699]: No Effective Points! 
+[0m
+[33m[WARN] [1793515894.199507413, 333.554725699]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.003561825, 333.957866748]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.007443587, 333.957866748]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.011056737, 333.962908290]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.014370361, 333.962908290]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.017405037, 333.962908290]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.397836820, 334.154218536]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.398525632, 334.154218536]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.399101609, 334.154218536]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.399647731, 334.154218536]: No Effective Points! 
+[0m
+[33m[WARN] [1793515895.400168220, 334.154218536]: No Effective Points! 
+[0m
+[33m[WARN] [1793515896.601585169, 334.755863491]: No Effective Points! 
+[0m
+[33m[WARN] [1793515896.601987256, 334.755863491]: No Effective Points! 
+[0m
+[33m[WARN] [1793515896.602311102, 334.755863491]: No Effective Points! 
+[0m
+[33m[WARN] [1793515896.602611843, 334.755863491]: No Effective Points! 
+[0m
+[33m[WARN] [1793515896.602918088, 334.755863491]: No Effective Points! 
+[0m
+[33m[WARN] [1793515904.582755300, 338.744672910]: No Effective Points! 
+[0m
+[33m[WARN] [1793515904.583716820, 338.744672910]: No Effective Points! 
+[0m
+[33m[WARN] [1793515904.584609283, 338.749723476]: No Effective Points! 
+[0m
+[33m[WARN] [1793515904.585572756, 338.749723476]: No Effective Points! 
+[0m
+[33m[WARN] [1793515904.586465603, 338.749723476]: No Effective Points! 
+[0m
+[33m[WARN] [1793515905.807254035, 339.361126605]: No Effective Points! 
+[0m
+[33m[WARN] [1793515905.809104531, 339.361126605]: No Effective Points! 
+[0m
+[33m[WARN] [1793515905.810941490, 339.361126605]: No Effective Points! 
+[0m
+[33m[WARN] [1793515905.812728624, 339.361126605]: No Effective Points! 
+[0m
+[33m[WARN] [1793515905.814552623, 339.361126605]: No Effective Points! 
+[0m
+[33m[WARN] [1793515906.188096648, 339.548414178]: No Effective Points! 
+[0m
+[33m[WARN] [1793515906.190625107, 339.548414178]: No Effective Points! 
+[0m
+[33m[WARN] [1793515906.193065436, 339.553448680]: No Effective Points! 
+[0m
+[33m[WARN] [1793515906.195766826, 339.553448680]: No Effective Points! 
+[0m
+[33m[WARN] [1793515906.198255733, 339.553448680]: No Effective Points! 
+[0m
+[33m[WARN] [1793515906.999455007, 339.956226322]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.003827049, 339.956226322]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.007774669, 339.961261752]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.011253128, 339.961261752]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.014456638, 339.961261752]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.406673845, 340.157660440]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.408164719, 340.157660440]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.409583143, 340.162698158]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.411008895, 340.162698158]: No Effective Points! 
+[0m
+[33m[WARN] [1793515907.412355062, 340.162698158]: No Effective Points! 
+[0m
+[33m[WARN] [1793515908.619271168, 340.766863727]: No Effective Points! 
+[0m
+[33m[WARN] [1793515908.620173967, 340.766863727]: No Effective Points! 
+[0m
+[33m[WARN] [1793515908.621000445, 340.766863727]: No Effective Points! 
+[0m
+[33m[WARN] [1793515908.621837451, 340.766863727]: No Effective Points! 
+[0m
+[33m[WARN] [1793515908.622675546, 340.766863727]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.001125287, 340.958388492]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.007719735, 340.958388492]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.014108772, 340.963426722]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.019285148, 340.963426722]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.023828393, 340.968465160]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.817583513, 341.366313200]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.819853055, 341.366313200]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.822077125, 341.366313200]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.824220778, 341.366313200]: No Effective Points! 
+[0m
+[33m[WARN] [1793515909.826387631, 341.366313200]: No Effective Points! 
+[0m
+[33m[WARN] [1793515910.207194693, 341.557695676]: No Effective Points! 
+[0m
+[33m[WARN] [1793515910.210255289, 341.562734242]: No Effective Points! 
+[0m
+[33m[WARN] [1793515910.213202059, 341.562734242]: No Effective Points! 
+[0m
+[33m[WARN] [1793515910.216166718, 341.562734242]: No Effective Points! 
+[0m
+[33m[WARN] [1793515910.219170801, 341.562734242]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.014103733, 341.961846336]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.018963880, 341.966887030]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.023276337, 341.966887030]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.027128979, 341.966887030]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.030657775, 341.971924604]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.388870053, 342.148248967]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.390282813, 342.148248967]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.391607540, 342.153288845]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.392935659, 342.153288845]: No Effective Points! 
+[0m
+[33m[WARN] [1793515911.394283873, 342.153288845]: No Effective Points! 
+[0m
+[33m[WARN] [1793515912.610796374, 342.758512932]: No Effective Points! 
+[0m
+[33m[WARN] [1793515912.611669508, 342.758512932]: No Effective Points! 
+[0m
+[33m[WARN] [1793515912.612453106, 342.758512932]: No Effective Points! 
+[0m
+[33m[WARN] [1793515912.613242975, 342.758512932]: No Effective Points! 
+[0m
+[33m[WARN] [1793515912.614058477, 342.763557562]: No Effective Points! 
+[0m
+[33m[WARN] [1793515913.804204834, 343.357737525]: No Effective Points! 
+[0m
+[33m[WARN] [1793515913.806282790, 343.357737525]: No Effective Points! 
+[0m
+[33m[WARN] [1793515913.808159782, 343.357737525]: No Effective Points! 
+[0m
+[33m[WARN] [1793515913.810033542, 343.362772091]: No Effective Points! 
+[0m
+[33m[WARN] [1793515913.811761123, 343.362772091]: No Effective Points! 
+[0m
+[33m[WARN] [1793515916.691968955, 343.539199593]: catch sig 2[0m
+[31m[laserMapping-1] escalating to SIGTERM[0m
+... logging to /home/uav1/.ros/log/a2ed248a-d5c0-11f1-aa12-54ef33a0459f/roslaunch-uav1-desktop-1762690.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/fastlio_sim.launch
+[1mstarted roslaunch server http://localhost:39749/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /common/imu_topic: /iris_0/livox/imu
+ * /common/lid_topic: /iris_0/livox/lidar
+ * /common/time_offset_lidar_to_imu: 0.0
+ * /common/time_sync_en: False
+ * /feature_extract_enable: False
+ * /laserMapping/cube_side_length: 200.0
+ * /laserMapping/filter_size_map: 0.2
+ * /laserMapping/filter_size_surf: 0.2
+ * /laserMapping/runtime_pos_log_enable: False
+ * /mapping/acc_cov: 0.1
+ * /mapping/b_acc_cov: 0.0001
+ * /mapping/b_gyr_cov: 0.0001
+ * /mapping/det_range: 100.0
+ * /mapping/extrinsic_R: [1, 0, 0, 0, 1, 0...
+ * /mapping/extrinsic_T: [0.0, 0.0, 0.0]
+ * /mapping/extrinsic_est_en: False
+ * /mapping/fov_degree: 360
+ * /mapping/gyr_cov: 0.1
+ * /pcd_save/interval: -1
+ * /pcd_save/pcd_save_en: False
+ * /point_filter_num: 1
+ * /preprocess/blind: 0.5
+ * /preprocess/lidar_type: 1
+ * /preprocess/scan_line: 4
+ * /publish/dense_publish_en: False
+ * /publish/path_en: True
+ * /publish/scan_bodyframe_pub_en: True
+ * /publish/scan_publish_en: True
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    laserMapping (fast_lio/fastlio_mapping)
+
+[1mROS_MASTER_URI=http://localhost:11352[0m
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/fastlio_sim.launch http://localhost:11352
+[1mprocess[laserMapping-1]: started with pid [1762738][0m
+[laserMapping-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

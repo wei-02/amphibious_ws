@@ -1,0 +1,13 @@
+{
+  "scope": "dedicated Gazebo/PX4 instance 7, real simulated lidar/IMU and FAST-LIO",
+  "passed": false,
+  "takeoff_request": {
+    "success": true,
+    "message": "Accepted: prestream, OFFBOARD, arm, then slow vertical ascent"
+  },
+  "error": "RELEASED: FCU left armed OFFBOARD; never automatically reclaim control",
+  "last_status": [
+    "RELEASED: FCU left armed OFFBOARD; never automatically reclaim control"
+  ],
+  "lio_messages": 235
+}

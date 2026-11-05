@@ -1,0 +1,29 @@
+{
+  "stationary_window_wall_seconds": 45,
+  "maximum_planar_displacement_m": 0.005148973564299873,
+  "parking_fraction": 1.0,
+  "lio_z_min": -0.000986276762012478,
+  "lio_z_max": 0.19688567864835116,
+  "status": {
+    "planning_only": true,
+    "execution_enabled": false,
+    "input_ready": true,
+    "planner_state": "TARGET_GROUND_UNSUPPORTED",
+    "trajectory_fresh": false,
+    "last_traj_id": null,
+    "native_search_modes": {},
+    "obstacle_voxels": 873,
+    "input_fault": "",
+    "ground_supported_cells": 3,
+    "ground_blocked_cells": 35,
+    "ground_unknown_cells": 6362,
+    "base_support_available": false,
+    "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+  },
+  "armed": false,
+  "imu_acceleration_mean": [
+    0.006159097895798409,
+    -0.003234760286813384,
+    9.796998270686586
+  ]
+}

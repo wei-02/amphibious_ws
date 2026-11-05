@@ -1,0 +1,6 @@
+{
+  "upstream": "ZJU-FAST-Lab/Terrestrial-Aerial-Navigation",
+  "baseline_commit": "b95ee3169b606ead6246dde092a836918ef3ef2b",
+  "imported_from": "amphibious_tabv_v1 local reviewed snapshot",
+  "scope": "planning-only prefixed packages, no trajectory executor"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<robot name="amphibious" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:arg name="use_gazebo" default="true"/>
+  <xacro:arg
+    name="mounts_file"
+    default="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+
+  <xacro:property name="mounts" value="${xacro.load_yaml('$(arg mounts_file)')}"/>
+  <xacro:property name="mid360_mount" value="${mounts['mid360']}"/>
+  <xacro:property name="d435i_mount" value="${mounts['d435i']}"/>
+
+  <xacro:include filename="$(find amphibious_description)/urdf/components/common.xacro"/>
+  <xacro:include filename="$(find amphibious_description)/urdf/components/chassis.xacro"/>
+  <xacro:include filename="$(find amphibious_description)/urdf/components/ground_module.xacro"/>
+  <xacro:include filename="$(find amphibious_description)/urdf/sensors/mid360.xacro"/>
+  <xacro:include filename="$(find amphibious_description)/urdf/sensors/d435i.xacro"/>
+  <xacro:include filename="$(find amphibious_description)/urdf/gazebo.xacro"/>
+
+  <xacro:amphibious_chassis prefix="$(arg prefix)"/>
+  <xacro:amphibious_ground_module prefix="$(arg prefix)"/>
+  <xacro:mid360_sensor
+    parent="$(arg prefix)base_link"
+    prefix="$(arg prefix)"
+    xyz="${mid360_mount['xyz'][0]} ${mid360_mount['xyz'][1]} ${mid360_mount['xyz'][2]}"
+    rpy="${mid360_mount['rpy'][0]} ${mid360_mount['rpy'][1]} ${mid360_mount['rpy'][2]}"/>
+  <xacro:d435i_sensor
+    parent="$(arg prefix)base_link"
+    prefix="$(arg prefix)"
+    xyz="${d435i_mount['xyz'][0]} ${d435i_mount['xyz'][1]} ${d435i_mount['xyz'][2]}"
+    rpy="${d435i_mount['rpy'][0]} ${d435i_mount['rpy'][1]} ${d435i_mount['rpy'][2]}"/>
+
+  <xacro:if value="$(arg use_gazebo)">
+    <xacro:amphibious_simulation_properties prefix="$(arg prefix)"/>
+  </xacro:if>
+</robot>

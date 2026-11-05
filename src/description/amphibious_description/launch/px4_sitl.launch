@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 已验证的 PX4 SITL 入口；飞行兼容 SDF 与模块化 Xacro 并行保留。 -->
+    <arg name="ground_drive" default="false"/>
+    <arg name="px4_params_dir" default=""/>
+    <arg name="px4_work_dir" default="$(env AMPHIBIOUS_WS)/logs/sitl_iris_0"/>
+    <arg name="ground_config" default="$(find amphibious_description)/config/chassis.yaml"/>
+    <arg name="ground_option" default="$(eval '--ground-config ' + arg('ground_config') if arg('ground_drive') else '')"/>
+    <arg name="gui" default="true"/>
+    <arg name="verbose" default="false"/>
+    <arg name="paused" default="false"/>
+    <arg name="world" default="$(find amphibious_description)/worlds/hybrid_arena.world"/>
+    <arg name="px4_root" default="$(env AMPHIBIOUS_PX4_ROOT)"/>
+    <arg name="mounts" default="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+
+    <!-- 默认出生点位于 hybrid_arena 西南侧平地区域。 -->
+    <arg name="x" default="-3.0"/>
+    <arg name="y" default="-2.0"/>
+    <arg name="z" default="0.2"/>
+
+    <arg name="fcu_url" default="udp://:24540@localhost:34580"/>
+    <arg name="tcp_port" default="4560"/>
+    <param name="use_sim_time" value="true"/>
+
+    <include file="$(find gazebo_ros)/launch/empty_world.launch">
+        <arg name="world_name" value="$(arg world)"/>
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="verbose" value="$(arg verbose)"/>
+        <arg name="paused" value="$(arg paused)"/>
+    </include>
+
+    <group ns="iris_0">
+        <!-- Iris 仅表示 PX4 四旋翼机架/混控；Gazebo 外观和碰撞使用 amphibious.sdf。 -->
+        <env name="PX4_SIM_MODEL" value="iris"/>
+        <env name="PX4_ESTIMATOR" value="ekf2"/>
+        <param name="robotNamespace" value="iris_0"/>
+
+        <param name="model_description"
+               command="python3 $(find amphibious_description)/scripts/render_model.py
+                        --mounts $(arg mounts)
+                        --tcp-port $(arg tcp_port) $(arg ground_option)"/>
+
+        <node name="sitl_0"
+              pkg="amphibious_description"
+              type="px4_sitl.py"
+              output="screen"
+              args="$(arg px4_root)/runtime/px4_sitl_default/etc
+                    -s etc/init.d-posix/rcS
+                    -i 0
+                    -w $(arg px4_work_dir)
+                    -d">
+            <env name="PATH" value="$(eval (arg('px4_params_dir') + ':' if arg('px4_params_dir') else '') + env('PATH'))"/>
+        </node>
+
+        <node name="iris_0_spawn"
+              pkg="gazebo_ros"
+              type="spawn_model"
+              output="screen"
+              args="-sdf -param model_description -model iris_0
+                    -x $(arg x) -y $(arg y) -z $(arg z)"/>
+
+        <include file="$(find mavros)/launch/px4.launch">
+            <arg name="fcu_url" value="$(arg fcu_url)"/>
+            <arg name="gcs_url" value=""/>
+            <arg name="tgt_system" value="1"/>
+            <arg name="tgt_component" value="1"/>
+        </include>
+    </group>
+</launch>

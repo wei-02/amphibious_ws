@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- 只查看机械 URDF，不启动 Gazebo、PX4、传感器或控制节点。 -->
+    <param name="robot_description"
+           command="$(find xacro)/xacro
+                    $(find amphibious_description)/urdf/amphibious.urdf.xacro
+                    use_gazebo:=false"/>
+
+    <node name="robot_state_publisher"
+          pkg="robot_state_publisher"
+          type="robot_state_publisher"/>
+    <node name="joint_state_publisher"
+          pkg="joint_state_publisher_gui"
+          type="joint_state_publisher_gui"/>
+    <node name="rviz"
+          pkg="rviz"
+          type="rviz"
+          args="-d $(find amphibious_description)/rviz/model.rviz"/>
+</launch>

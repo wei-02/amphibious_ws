@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <arg name="gui" default="true"/>
+    <arg name="rviz" default="true"/>
+    <arg name="known_flat_ground" default="false"/>
+    <arg name="world" default="$(find amphibious_description)/worlds/hybrid_arena.world"/>
+    <arg name="takeoff_height" default="1.4"/>
+    <arg name="mission_file" default="$(find amphibious_bringup)/config/sim/tabv_fixed_mission.yaml"/>
+
+    <include file="$(find amphibious_bringup)/launch/simulation.launch">
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="world" value="$(arg world)"/>
+        <arg name="ground_drive" value="true"/>
+        <arg name="px4_params_dir" value="$(find amphibious_bringup)/config/sim/px4_hybrid_vision"/>
+        <arg name="px4_work_dir" value="$(env AMPHIBIOUS_WS)/logs/sitl_tabv_hybrid_iris_0"/>
+    </include>
+
+    <node name="ground_control" pkg="amphibious_control" type="ground_control.py" output="screen" required="true">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/common/ground_control.yaml"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+    </node>
+    <node name="mode_manager" pkg="amphibious_control" type="mode_manager.py" output="screen" required="true">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/common/modes.yaml"/>
+        <param name="flight_available" value="true"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+    </node>
+
+    <node name="tabv_sim_localization" pkg="amphibious_control" type="tabv_sim_localization.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+        <param name="pose_source" value="gazebo_sim"/>
+        <param name="source_frame" value="tabv_sim_world"/>
+        <param name="ground_clearance" value="0.1652"/>
+        <param name="ground_plane_constraint" value="false"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+    </node>
+
+    <include file="$(find amphibious_bringup)/launch/tabv_planner.launch">
+        <arg name="source_frame" value="tabv_sim_world"/>
+        <arg name="odometry_topic" value="/tabv/sim_sensor_odometry"/>
+        <arg name="cloud_topic" value="/tabv/sim_registered_cloud"/>
+        <arg name="ground_height_reference" value="false"/>
+        <arg name="ground_execution" value="true"/>
+        <arg name="ground_reference" value="search"/>
+        <arg name="known_flat_ground" value="$(arg known_flat_ground)"/>
+        <arg name="flat_prior_world" value="$(arg world)"/>
+        <arg name="rviz" value="false"/>
+    </include>
+    <param name="tabv_planner/search/support_margin" value="0.15"/>
+    <node name="tabv_ground" pkg="amphibious_control" type="tabv_ground.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+    </node>
+
+    <group ns="air">
+        <include file="$(find amphibious_bringup)/launch/tabv_planner.launch">
+            <arg name="topic_prefix" value="/tabv_air"/>
+            <arg name="source_frame" value="tabv_sim_world"/>
+            <arg name="odometry_topic" value="/tabv/sim_sensor_odometry"/>
+            <arg name="cloud_topic" value="/tabv/sim_registered_cloud"/>
+            <arg name="ground_height_reference" value="false"/>
+            <arg name="publish_tf" value="false"/>
+            <arg name="air_execution" value="true"/>
+            <arg name="require_ground_support" value="false"/>
+            <arg name="rviz_goal_height" value="$(arg takeoff_height)"/>
+            <arg name="minimum_motion_height" value="0.85"/>
+            <arg name="trajectory_minimum_height" value="1.1"/>
+            <arg name="rviz" value="false"/>
+        </include>
+        <rosparam command="load" ns="tabv_planner" file="$(find amphibious_bringup)/config/sim/tabv_hybrid_air.yaml"/>
+    </group>
+
+    <node name="tabv_flight" pkg="amphibious_control" type="ego_flight.py" output="screen" required="true">
+        <remap from="/Odometry" to="/tabv/sim_sensor_odometry"/>
+        <remap from="/cloud_registered" to="/tabv/sim_registered_cloud"/>
+        <remap from="/tabv/requested_goal" to="/tabv_air/requested_goal"/>
+        <remap from="/tabv/air_bspline" to="/tabv_air/air_bspline"/>
+        <remap from="/tabv/status" to="/tabv_air/status"/>
+        <param name="simulation_only" value="true"/>
+        <param name="source_frame" value="tabv_sim_world"/>
+        <param name="planner_source" value="tabv_air_sim"/>
+        <param name="shared_sim_frame" value="true"/>
+        <param name="minimum_tabv_height" value="0.85"/>
+        <param name="require_mode_authorization" value="true"/>
+        <param name="mission_watchdog" value="true"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+        <param name="takeoff_height" value="$(arg takeoff_height)"/>
+        <param name="hover_thrust" value="0.63"/>
+        <param name="takeoff_timeout" value="45.0"/>
+        <param name="takeoff_speed" value="0.5"/>
+        <param name="settle_before_land" value="true"/>
+        <param name="landing_speed" value="0.5"/>
+        <param name="max_radius" value="6.0"/>
+        <param name="max_height" value="2.2"/>
+        <param name="max_speed" value="0.8"/>
+        <param name="max_acceleration" value="1.0"/>
+        <param name="max_localization_disagreement" value="0.6"/>
+    </node>
+
+    <node name="tabv_sim_vision" pkg="amphibious_control" type="tabv_sim_vision.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+    </node>
+
+    <node name="tabv_fixed_mission" pkg="amphibious_control" type="tabv_fixed_mission.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+        <param name="mission_file" value="$(arg mission_file)"/>
+        <param name="takeoff_height" value="$(arg takeoff_height)"/>
+    </node>
+    <node if="$(arg rviz)" name="tabv_hybrid_rviz" pkg="rviz" type="rviz"
+          args="-d $(find amphibious_bringup)/rviz/tabv_hybrid.rviz">
+        <remap from="/cloud_registered" to="/tabv/sim_registered_cloud"/>
+    </node>
+</launch>

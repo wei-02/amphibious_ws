@@ -1,0 +1,6 @@
+search/ground_only: false
+sdf_map/ground_only: false
+search/flying_cost: 20.0
+search/flying_cost_base: 10.0
+manager/preserve_search_boundary: true
+fsm/retain_validated_segment: true

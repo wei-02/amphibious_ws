@@ -1,0 +1,165 @@
+hit: 0.619039
+miss: -0.619039
+min log: -1.99243
+max: 2.19722
+thresh log: 1.38629
+[FSM]: state: INIT
+no odom.
+wait for goal or trigger.
+[FSM]: state: INIT
+no odom.
+wait for goal or trigger.
+[FSM]: state: INIT
+no odom.
+wait for goal or trigger.
+[FSM]: from INIT to WAIT_TARGET
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+Triggered!
+[TRIG]: from WAIT_TARGET to GEN_NEW_TRAJ
+[47;30m
+[drone 0 replan 0]==============================================[0m
+iter=5,time(ms)=2.94984,rebound.
+[32miter(+1)=82,time(ms)=0.477,total_t(ms)=3.509,cost=0.109
+[0mplan_success=1
+Need to reallocate time.
+total time:[42m0.0041[0m,optimize:0.0037,refine:0.00043,avg_time=0.0041
+refine_success=1
+[FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+Triggered!
+[TRIG]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 1]==============================================[0m
+iter=5,time(ms)=2.5,rebound.
+[32miter(+1)=75,time(ms)=0.440,total_t(ms)=3.003,cost=0.113
+[0mplan_success=1
+Need to reallocate time.
+total time:[42m0.0036[0m,optimize:0.0032,refine:0.00042,avg_time=0.0038
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 2]==============================================[0m
+[32miter(+1)=27,time(ms)=0.132,total_t(ms)=0.132,cost=0.222
+[0mplan_success=1
+total time:[42m0.00025[0m,optimize:0.00025,refine:5.1e-06,avg_time=0.0026
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[WARN] [1793515864.506105]: 拒绝目标：定位或点云缺失、坐标系不匹配，或数据已超时。
+[WARN] [1793515868.010169]: 目标坐标系必须为 camera_init，不执行坐标系重命名或隐式变换。
+[WARN] [1793515868.510560]: 拒绝目标：坐标不是有限数值或超出配置地图边界。
+[WARN] [1793515871.514074]: 拒绝目标：定位或点云缺失、坐标系不匹配，或数据已超时。
+[INFO] [1793515873.016353]: 仅规划目标：(3.0, 0.0, 1.3)，坐标系 camera_init；未连接飞控。
+[INFO] [1793515873.217097]: 仅规划目标：(3.0, 0.0, 1.0)，坐标系 camera_init；未连接飞控。
+... logging to /home/uav1/.ros/log/96adf64a-d5c0-11f1-8673-54ef33a0459f/roslaunch-uav1-desktop-1762348.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/ego_sim.launch
+[1mstarted roslaunch server http://localhost:42369/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /ego_planner/bspline/limit_acc: 0.5
+ * /ego_planner/bspline/limit_ratio: 1.1
+ * /ego_planner/bspline/limit_vel: 0.5
+ * /ego_planner/fsm/emergency_time: 1.0
+ * /ego_planner/fsm/fail_safe: True
+ * /ego_planner/fsm/flight_type: 1
+ * /ego_planner/fsm/odom_twist_in_body: True
+ * /ego_planner/fsm/planning_horizen_time: 3.0
+ * /ego_planner/fsm/planning_horizon: 4.0
+ * /ego_planner/fsm/realworld_experiment: False
+ * /ego_planner/fsm/thresh_no_replan_meter: 0.5
+ * /ego_planner/fsm/thresh_replan_time: 1.0
+ * /ego_planner/fsm/use_goal_height: True
+ * /ego_planner/fsm/waypoint_num: 0
+ * /ego_planner/grid_map/cx: 323.3
+ * /ego_planner/grid_map/cy: 235.0
+ * /ego_planner/grid_map/depth_filter_margin: 2
+ * /ego_planner/grid_map/depth_filter_maxdist: 5.0
+ * /ego_planner/grid_map/depth_filter_mindist: 0.2
+ * /ego_planner/grid_map/depth_filter_tolerance: 0.15
+ * /ego_planner/grid_map/frame_id: camera_init
+ * /ego_planner/grid_map/fx: 384.4
+ * /ego_planner/grid_map/fy: 384.4
+ * /ego_planner/grid_map/ground_height: -1.0
+ * /ego_planner/grid_map/k_depth_scaling_factor: 1000.0
+ * /ego_planner/grid_map/local_map_margin: 10
+ * /ego_planner/grid_map/local_update_range_x: 5.5
+ * /ego_planner/grid_map/local_update_range_y: 5.5
+ * /ego_planner/grid_map/local_update_range_z: 4.5
+ * /ego_planner/grid_map/map_size_x: 30.0
+ * /ego_planner/grid_map/map_size_y: 30.0
+ * /ego_planner/grid_map/map_size_z: 6.0
+ * /ego_planner/grid_map/max_ray_length: 5.0
+ * /ego_planner/grid_map/min_ray_length: 0.3
+ * /ego_planner/grid_map/obstacles_inflation: 0.4
+ * /ego_planner/grid_map/p_hit: 0.65
+ * /ego_planner/grid_map/p_max: 0.9
+ * /ego_planner/grid_map/p_min: 0.12
+ * /ego_planner/grid_map/p_miss: 0.35
+ * /ego_planner/grid_map/p_occ: 0.8
+ * /ego_planner/grid_map/pose_type: 2
+ * /ego_planner/grid_map/resolution: 0.2
+ * /ego_planner/grid_map/show_occ_time: False
+ * /ego_planner/grid_map/skip_pixel: 2
+ * /ego_planner/grid_map/use_depth_filter: True
+ * /ego_planner/grid_map/visualization_truncate_height: 5.0
+ * /ego_planner/manager/control_points_distance: 0.4
+ * /ego_planner/manager/drone_id: 0
+ * /ego_planner/manager/feasibility_tolerance: 0.05
+ * /ego_planner/manager/max_acc: 0.5
+ * /ego_planner/manager/max_jerk: 2.0
+ * /ego_planner/manager/max_vel: 0.5
+ * /ego_planner/manager/planning_horizon: 4.0
+ * /ego_planner/manager/use_distinctive_trajs: False
+ * /ego_planner/optimization/dist0: 0.5
+ * /ego_planner/optimization/lambda_collision: 0.5
+ * /ego_planner/optimization/lambda_feasibility: 0.1
+ * /ego_planner/optimization/lambda_fitness: 1.0
+ * /ego_planner/optimization/lambda_smooth: 1.0
+ * /ego_planner/optimization/max_acc: 0.5
+ * /ego_planner/optimization/max_vel: 0.5
+ * /ego_planner/optimization/swarm_clearance: 0.5
+ * /ego_planner/prediction/lambda: 1.0
+ * /ego_planner/prediction/obj_num: 0
+ * /ego_planner/prediction/predict_rate: 1.0
+ * /planning_goal/frame: camera_init
+ * /planning_goal/goal_height: 1.0
+ * /planning_goal/map_max: [15.0, 15.0, 5.0]
+ * /planning_goal/map_min: [-15.0, -15.0, -1.0]
+ * /planning_goal/max_input_age: 2.0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    ego_planner (ego_planner/ego_planner_node)
+    planning_goal (amphibious_bringup/planning_goal.py)
+
+[1mROS_MASTER_URI=http://localhost:11351[0m
+]2;/home/uav1/amphibious_ws/src/bringup/amphibious_bringup/launch/ego_sim.launch http://localhost:11351
+[1mprocess[planning_goal-1]: started with pid [1762387][0m
+[1mprocess[ego_planner-2]: started with pid [1762388][0m
+[ego_planner-2] killing on exit
+[planning_goal-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

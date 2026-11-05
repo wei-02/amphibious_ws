@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- TABV mixed planning plus automatic ground/air execution. -->
+    <arg name="gui" default="true"/>
+    <arg name="rviz" default="true"/>
+    <arg name="world" default="$(find amphibious_description)/worlds/hybrid_arena.world"/>
+    <arg name="known_flat_ground" default="true"/>
+    <arg name="takeoff_height" default="0.5"/>
+
+    <include file="$(find amphibious_bringup)/launch/tabv_hybrid_shadow_sim.launch">
+        <arg name="px4_params_dir" value="$(find amphibious_bringup)/config/sim/px4_hybrid_vision"/>
+        <arg name="px4_work_dir" value="$(env AMPHIBIOUS_WS)/logs/sitl_tabv_hybrid_execute"/>
+        <arg name="gui" value="$(arg gui)"/>
+        <arg name="rviz" value="$(arg rviz)"/>
+        <arg name="world" value="$(arg world)"/>
+        <arg name="known_flat_ground" value="$(arg known_flat_ground)"/>
+    </include>
+
+    <node name="tabv_sim_vision" pkg="amphibious_control" type="tabv_sim_vision.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+    </node>
+
+    <node name="ground_control" pkg="amphibious_control" type="ground_control.py"
+          output="screen" required="true">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/common/ground_control.yaml"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+    </node>
+
+    <node name="mode_manager" pkg="amphibious_control" type="mode_manager.py"
+          output="screen" required="true">
+        <rosparam command="load" file="$(find amphibious_bringup)/config/common/modes.yaml"/>
+        <param name="flight_available" value="true"/>
+        <param name="pose_settle_timeout" value="12.0"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+    </node>
+
+    <node name="tabv_flight" pkg="amphibious_control" type="ego_flight.py"
+          output="screen" required="true">
+        <remap from="/Odometry" to="/tabv/sim_sensor_odometry"/>
+        <remap from="/cloud_registered" to="/tabv/sim_registered_cloud"/>
+        <param name="simulation_only" value="true"/>
+        <param name="source_frame" value="tabv_sim_world"/>
+        <param name="planner_source" value="tabv_hybrid"/>
+        <param name="shared_sim_frame" value="true"/>
+        <param name="require_mode_authorization" value="true"/>
+        <param name="mavros" value="/iris_0/mavros"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+        <param name="takeoff_height" value="$(arg takeoff_height)"/>
+        <param name="takeoff_speed" value="0.5"/>
+        <param name="hover_thrust" value="0.63"/>
+        <param name="takeoff_timeout" value="45.0"/>
+        <param name="settle_before_land" value="true"/>
+        <param name="landing_speed" value="0.5"/>
+        <param name="max_radius" value="8.0"/>
+        <param name="max_height" value="2.5"/>
+        <param name="max_speed" value="0.8"/>
+        <param name="max_acceleration" value="1.0"/>
+        <param name="max_localization_disagreement" value="0.6"/>
+    </node>
+
+    <node name="tabv_hybrid_executor" pkg="amphibious_control"
+          type="tabv_hybrid_executor.py" output="screen" required="true">
+        <param name="simulation_only" value="true"/>
+        <param name="plan_frame" value="tabv_map"/>
+        <param name="execution_frame" value="tabv_map"/>
+        <param name="source_frame" value="tabv_sim_world"/>
+        <param name="mounts" value="$(find amphibious_description)/config/sensor_mounts.yaml"/>
+        <param name="odometry_topic" value="/tabv/sim_sensor_odometry"/>
+        <param name="takeoff_height" value="$(arg takeoff_height)"/>
+        <param name="ground_speed" value="0.22"/>
+        <param name="ground_max_angular" value="0.85"/>
+        <param name="ground_turn_gain" value="2.2"/>
+        <param name="ground_lookahead" value="0.35"/>
+        <param name="plan_timeout" value="300.0"/>
+    </node>
+</launch>

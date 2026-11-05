@@ -1,0 +1,17 @@
+<package format="2">
+  <name>amphibious_bringup</name><version>0.1.0</version>
+  <description>Single workspace entry points and simulation/hardware profiles.</description>
+  <maintainer email="2693261942@qq.com">wei-02</maintainer><license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <exec_depend>rospy</exec_depend><exec_depend>rospkg</exec_depend>
+  <exec_depend>tf2_ros</exec_depend><exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend><exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>amphibious_description</exec_depend><exec_depend>rviz</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>livox_ros_driver2</exec_depend><exec_depend>tf</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>ego_planner</exec_depend>
+  <exec_depend>fast_lio</exec_depend>
+  <exec_depend>amphibious_control</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+</package>

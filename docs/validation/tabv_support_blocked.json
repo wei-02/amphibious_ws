@@ -1,0 +1,23 @@
+{
+  "scenario": "blocked",
+  "result": "passed",
+  "status": {
+    "planning_only": true,
+    "execution_enabled": false,
+    "input_ready": true,
+    "planner_state": "WAIT_GROUND_SUPPORT",
+    "trajectory_fresh": false,
+    "last_traj_id": null,
+    "native_search_modes": {},
+    "obstacle_voxels": 291,
+    "input_fault": "",
+    "ground_supported_cells": 793,
+    "ground_blocked_cells": 12,
+    "ground_unknown_cells": 5595,
+    "base_support_available": false,
+    "map_semantics": "3D obstacles plus conservative flat-ground support; ground unknown blocked, airborne unknown NOT certified"
+  },
+  "stale_input_clear": true,
+  "no_actuator_publishers": true,
+  "invalid_odometry_blocked": false
+}
